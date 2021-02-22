@@ -1,1 +1,1 @@
-Welcome to the admin2-projet wiki!
+Bienvenue dans admin2-projet wiki!
