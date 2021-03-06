@@ -2,9 +2,17 @@
 * VPS
 * Logiciel Docker
 * Image Docker d'un logiciel DNS
+* Image Docker d'un SOA
+* Image Docker d'un logiciel résolveur
 
 ## Solutions Disponibles
-La solutions serait de mettre en place un contenaire docker pouvant répondre à des requêtes spécifiques à sa zone. Ce contenaire fontionnant sur un VPS contiendra les ressources DNS pour les serveurs web, mail et VoIP de la société WoodyToys. Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
+La solutions serait de mettre en place un conteneur docker pour le dns, soa et résolveur. Ces conteneurs fonctionnant sur un VPS contiendront les ressources DNS pour les machines internes du réseau (SOA), les ressources DNS des
+
+
+
+Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
+
+
 
 ## Solution choisie
 La solution pour laquelle nous avons optée sera la solution Bind. Nous avons choisi bind puisque nous le connaisons bien et pour ce que le client demande, il suffit.
