@@ -21,4 +21,4 @@ La solution pour laquelle nous avons optée sera la solution Bind. Nous avons ch
 * Création du fichier de zone pour la zone du NS ainsi que la zone reverse,
 * Modification de bind.conf pour répondre que aux requêtes concernés.
 * Création d'un autre conteneur docker avec une image de bind
-* configurer le résolveur, les forwards dans le fichier name.conf
+* configurer le résolveur, les forwards dans le fichier named.conf
