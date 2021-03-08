@@ -18,7 +18,7 @@ Plusieurs logiciel pour le web sont disponibles : Apache, Nginx, Lamp, ...
 ## Solution choisie
 La solution pour laquelle nous avons optée sera la solution **Bind**. Nous avons choisi bind puisque nous le connaisons bien et pour ce que le client demande, il suffit. De plus bind est plus populaire que powerDNS (source : [bind9 vs powerDNS](https://stackshare.io/stackups/bind9-vs-powerdns))
 
-La solution pour laquelle nous avons optée sera la solution **Nginx**. Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde. 
+La solution pour laquelle nous avons optée sera la solution **Nginx**. Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde.  
 (source : [https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there](https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there))
 
 ## Étapes de la configuration
