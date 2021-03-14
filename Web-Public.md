@@ -23,7 +23,7 @@ source : (https://kinsta.com/fr/blog/nginx-vs-apache/) <br></br> (https://drupal
 Installez l'image:<br></br>
 $ docker pull nginx
 
-Exécutons un serveur Web de base en utilisant l'image officielle NGINX. Exécutez la commande suivante pour démarrer le conteneur.:<br></br>
+Exécutez un serveur Web de base en utilisant l'image officielle NGINX. Exécutez la commande suivante pour démarrer le conteneur.:<br></br>
 $ docker run -it --rm -d -p 8080:80 --name web nginx
 
 
