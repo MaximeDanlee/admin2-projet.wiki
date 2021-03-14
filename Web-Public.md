@@ -42,6 +42,6 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 * Mettre à jour les informations: <br></br>
   $ sudo apt-get update
 
-*entrer dans le contenair:<br></br>
-docker ps (pour avoir l ID)<br></br>
-docker exec -it (ID) bash
+* Entrer dans le contenair:<br></br>
+  docker ps (pour avoir l ID)<br></br>
+  docker exec -it (ID) bash
