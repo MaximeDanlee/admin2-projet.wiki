@@ -40,7 +40,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 
 
-* Créer fichier Dockerfile <br></br>
+*** Créer fichier Dockerfile <br></br>**
 `FROM ubuntu:latest  
  RUN apt update && apt upgrade -y && apt install -y nginx  
 
@@ -53,13 +53,13 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 `
 
-Dans le Dockerfile il faut :
+**Dans le Dockerfile il faut :**
 * installer ubuntu et nginx 
 * créer un fichier pour chaque site dans /etc/nginx/html
 * copier les fichiers html / css / ... dans le fichier du site
 * copier le fichier default.conf dans le fichier /etc/nginx/conf.d/default.conf
 
-Default.conf :
+**Default.conf :**
 
 server {
    listen       80;
