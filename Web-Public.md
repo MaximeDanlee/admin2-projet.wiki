@@ -35,9 +35,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 ## Étapes de la configuration
 
-* Configuration pour l'hebergement de www.woodytoys.be
-* Configuration pour l'hebergement de B2B
-* Configuration pour l'hebergement ERP (local woodytoys)
+
 
 * Mettre à jour les informations: <br></br>
   $ sudo apt-get update
@@ -46,11 +44,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
   docker ps (pour avoir l ID)<br></br>
   docker exec -it (ID) bash
 * création des repertoirs pour les sites:<br></br>
-  mkdir www<br></br>
-  cd www<br></br>
-  mkdir b2b<br></br>
-  touch b2b.html<br></br>
-  mkdir woodytoys<br></br>
-  touch woodytoys.html<br></br>
-  mkdir erp<br></br>
-  touch erp.html<br></br>
+* configuration du fichier conf pour les sites
+* Configuration pour l'hebergement de www.woodytoys.be
+* Configuration pour l'hebergement de B2B
+* Configuration pour l'hebergement ERP (local woodytoys)
