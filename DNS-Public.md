@@ -1,10 +1,15 @@
 ## Besoins techniques
-Le client demande à ce que ses clients et ses partenaires puissent accéder aux différents sites web mises en ligne par la société. Le lcient demand aussi que les employés puissent accéder à leur adresse de courrier électronique peu import où ces employés se trouvent. Pour répondre aux besoins du client, il faut mettre en place un serveur NS qui fera office de serveur ayant autorité sur la zone tl2-2.ephec-ti.be. . Ce serveur devra être accessible depuis internet.
+Le client souhaite 3 sites web différents.
 
-Pour ce faire, il faut :
-* VPS
-* Logiciel Docker
-* Image Docker d'un logiciel DNS
+La vente des produits s’effectue uniquement en B2B (revendeurs)
+
+La gestion des contacts clients, des commandes, des stocks et l’organisation de
+la production est gérée par un outil ERP Web uniquement accessible sur
+le réseau interne.
+
+L’entreprise dispose également d’un portail Web public
+présentant ses produits (www.woodytoys.be)
+
 
 ## Solutions Disponibles
 La solutions serait de mettre en place un conteneur docker pouvant répondre à des requêtes spécifiques à sa zone. Ce conteneur fonctionnant sur un VPS contiendra les ressources DNS pour les serveurs web, mail et VoIP de la société WoodyToys. Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
