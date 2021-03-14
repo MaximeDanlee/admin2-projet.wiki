@@ -5,19 +5,19 @@ Ceci est la documentation pour le serveur DNS public de la société "woodytoys"
 Les fichiers sont organisés de la façon suivante : 
 
 <pre>
-/<br>
-|<br>
---etc <br>
-    |<br>
-    --bind<br>
-         |<br>
-         --named.conf<br>
-         --named.conf.default_zones<br>
-         --named.conf.local<br>
-         --named.conf.options<br>
-         --zones<br>
-               |<br>
-               --db.tl2-2.ephec-ti.be<br>
+/
+|
+--etc
+    |
+    --bind
+         |
+         --named.conf
+         --named.conf.default_zones
+         --named.conf.local
+         --named.conf.options
+         --zones
+               |
+               --db.tl2-2.ephec-ti.be
 </pre>
 
 Les fichiers de configuration se trouvent donc dans le dossier "/etc/bind/" et les fichiers de zones se trouvent dans le dossier "/etc/bind/zones/".
