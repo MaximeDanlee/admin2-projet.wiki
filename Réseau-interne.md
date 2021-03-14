@@ -3,7 +3,7 @@
 * Logiciel Docker
 * Image Docker d'un SOA
 * Image Docker d'un résolveur
-* Image Docker avec apache pour le web interne
+* Image Docker avec Nginx pour le web interne
 
 ## Solutions Disponibles
 La solutions serait de mettre en place un conteneur docker pour le soa et résolveur. Ces conteneurs fonctionnant sur un VPS contiendront les ressources DNS pour les machines internes du réseau (SOA), les ressources DNS des TDLS et du SOA (résolveur), ...
