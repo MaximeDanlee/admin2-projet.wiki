@@ -6,7 +6,7 @@ Les fichiers sont organisés de la façon suivante :
 
 /
 |
---etc
+--etc [carriage return]
     |
     --bind
          |
