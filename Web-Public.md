@@ -1,10 +1,9 @@
 ## Besoins techniques
 Le client souhaite 3 sites web différents.
 * La vente des produits s’effectue uniquement en B2B (revendeurs)
-* La gestion des contacts clients, des commandes, des stocks et l’organisation de
-* La production est gérée par un outil ERP Web uniquement accessible sur
-le réseau interne.
-L’entreprise dispose également d’un portail Web public
+* La gestion des contacts clients, des commandes, des stocks et l’organisation de la production est gérée par un outil ERP Web uniquement accessible sur
+  le réseau interne.
+* L’entreprise dispose également d’un portail Web public
 présentant ses produits (www.woodytoys.be)
 
 
