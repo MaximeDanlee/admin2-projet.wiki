@@ -28,12 +28,14 @@ Dans le cas ou un nouveau serveur doit être ajouté et doit être accessible su
 
 Si on veut ajouter une zone dont le serveur fait authorité, il suffit d'aller dans le fichier "/etc/bind/named.conf.local" et d'ajouter la zone sous la forme suivante : 
 
+<pre>
 ------------------------------------------
 zone "nom.de.la.zone" {
     type master;
     file "chemin/vers/le/fichier/de/zone";
 };
 ------------------------------------------
+</pre>
 
 Dans le fichier de zone, dans la section SOA on retrouve différents nombres. Ces nombres sont importants pour les serveurs qui utilisent les ressources de ce serveur. Pour les modifier il suffit de les modifier dans le fichier et de redémarrer le processus bind du serveur dns. Ces nombres représentent, dnas l'ordre, les éléments suivants : 
 1. Serial : indique quelle est la verion du fichier de zone,
