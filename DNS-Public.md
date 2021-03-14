@@ -19,6 +19,7 @@ appache
 La solution pour laquelle nous avons optée sera la solution Nginx. Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde.
 
 
+
 ## Étapes de la configuration
 * Identifier les différentes machines dont le nom doit être traduit ainsi que rechercher leurs adresses IP,
 * Création d'un conteneur docker avec une image de bind qui écoute sur les ports udp et tcp 53,
