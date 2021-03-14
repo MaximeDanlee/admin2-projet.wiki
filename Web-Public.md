@@ -41,7 +41,8 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 
 *** Créer fichier Dockerfile <br></br>**
-`FROM ubuntu:latest  
+<pre>
+FROM ubuntu:latest  
  RUN apt update && apt upgrade -y && apt install -y nginx  
 
 
@@ -50,8 +51,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
  COPY ./B2B/index.html /etc/nginx/html/B2B/index.html  
  COPY ./default.conf /etc/nginx/conf.d/default.conf  
-
-`
+</pre>
 
 **Dans le Dockerfile il faut :**
 * installer ubuntu et nginx 
