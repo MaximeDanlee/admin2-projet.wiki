@@ -4,6 +4,7 @@ Ceci est la documentation pour le serveur DNS public de la société "woodytoys"
 ## Organisation
 Les fichiers sont organisés de la façon suivante : 
 
+<pre>
 /<br>
 |<br>
 --etc <br>
@@ -17,6 +18,7 @@ Les fichiers sont organisés de la façon suivante :
          --zones<br>
                |<br>
                --db.tl2-2.ephec-ti.be<br>
+</pre>
 
 Les fichiers de configuration se trouvent donc dans le dossier "/etc/bind/" et les fichiers de zones se trouvent dans le dossier "/etc/bind/zones/".
 
