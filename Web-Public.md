@@ -37,3 +37,12 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 ## Étapes de la configuration
 * Mettre à jour les informations: <br></br>
   $ sudo apt-get mise à jour
+
+
+* Configuration pour l'hebergement de www.woodytoys.be
+
+
+* Configuration pour l'hebergement de B2B
+
+
+* Configuration pour l'hebergement ERP (local woodytoys)
