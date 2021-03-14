@@ -61,7 +61,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 **Default.conf :**
 
-server {
+`server {
    listen       80;
    server_name  localhost;
 
@@ -107,7 +107,7 @@ server {
 }
 ~                                                                                                                                                                                   
 ~                                                                                                                                                                                   
-                                                                                                                                                                  1,1          Tout
+                                                                                                                                                                  1,1          Tout`
 
   
 
