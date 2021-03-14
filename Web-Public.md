@@ -40,7 +40,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 
 
-** Créer fichier Dockerfile <br></br>**
+ **Créer fichier Dockerfile** <br></br>
 <pre>
 FROM ubuntu:latest  
  RUN apt update && apt upgrade -y && apt install -y nginx  
