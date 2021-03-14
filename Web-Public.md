@@ -17,6 +17,11 @@ nginx
 appache
 
 
+## installation
+* mettre à jour
+  apt update -y && apt upgrade -y 
+* installation des requis
+  apt update && apt upgrade -y && DEBIAN_FRONTEND=noninteractive apt install -y apache2 php php-mysql nano
 
 ## Étapes de la configuration
 * mettre à jour apt update -y && apt upgrade -y 
