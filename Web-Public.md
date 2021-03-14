@@ -46,11 +46,11 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
   docker ps (pour avoir l ID)<br></br>
   docker exec -it (ID) bash
 * création des repertoirs pour les sites:<br></br>
-  mkdir www
-  cd www
-  mkdir b2b
-  touch b2b.html
-  mkdir woodytoys
-  touch woodytoys.html
-  mkdir erp
-  touch erp.html
+  mkdir www<br></br>
+  cd www<br></br>
+  mkdir b2b<br></br>
+  touch b2b.html<br></br>
+  mkdir woodytoys<br></br>
+  touch woodytoys.html<br></br>
+  mkdir erp<br></br>
+  touch erp.html<br></br>
