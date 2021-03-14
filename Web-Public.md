@@ -35,8 +35,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 
 ## Étapes de la configuration
 * Mettre à jour les informations: <br></br>
-  $ sudo apt-get mise à jour
-
+  $ sudo apt-get update
 
 * Configuration pour l'hebergement de www.woodytoys.be
 
