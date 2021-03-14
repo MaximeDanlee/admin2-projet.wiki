@@ -60,8 +60,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 * copier le fichier default.conf dans le fichier /etc/nginx/conf.d/default.conf
 
 **Default.conf :**
-
-`server {
+<pre> server {
    listen       80;
    server_name  localhost;
 
@@ -105,9 +104,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
    #    deny  all;
    #}
 }
-~                                                                                                                                                                                   
-~                                                                                                                                                                                   
-                                                                                                                                                                  1,1          Tout`
+~     </pre>
 
   
 
