@@ -23,9 +23,3 @@ appache
   apt update && apt upgrade -y && DEBIAN_FRONTEND=noninteractive apt install -y apache2 php php-mysql nano
 
 ## Étapes de la configuration
-* mettre à jour apt update -y && apt upgrade -y 
-* installation des requis apt update && apt upgrade -y && DEBIAN_FRONTEND=noninteractive apt install -y apache2 php php-mysql nano
-* Création du fichier de zone pour la zone du NS ainsi que la zone reverse,
-* Modification de bind.conf pour répondre que aux requêtes concernés et écouter que les ports udp/tcp 53.
-* Sécuriser l'accès au serveur,
-* Communication à l'hébergeur de la zone parent le record ressource du serveur NS.
