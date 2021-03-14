@@ -20,19 +20,18 @@ source : (https://kinsta.com/fr/blog/nginx-vs-apache/) <br></br> (https://drupal
 
 
 ## Installation
-Installez le EPEL repository:<br></br>
-$ sudo yum install epel-release
+Installez l'image:<br></br>
+$ docker pull nginx
 
-Update du repository:<br></br>
-$ sudo yum update
+Exécutons un serveur Web de base en utilisant l'image officielle NGINX. Exécutez la commande suivante pour démarrer le conteneur.:<br></br>
+$ docker run -it --rm -d -p 8080:80 --name web nginx
 
-Installez NGINX Open Source:<br></br>
-$ sudo yum install nginx
 
 Vérification de l'installation:<br></br>
 $ sudo nginx -v
 <br></br>
-source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/)
+source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/) 
+         (https://www.docker.com/blog/how-to-use-the-official-nginx-docker-image/)
 
 ## Étapes de la configuration
 * Mettre à jour les informations: <br></br>
