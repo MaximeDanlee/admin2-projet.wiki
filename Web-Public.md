@@ -20,6 +20,21 @@ source : (https://kinsta.com/fr/blog/nginx-vs-apache/) <br></br> (https://drupal
 
 
 ## installation
+Install the EPEL repository:
 
+$ sudo yum install epel-release
+Update the repository:
+
+$ sudo yum update
+Install NGINX Open Source:
+
+$ sudo yum install nginx
+Verify the installation:
+
+$ sudo nginx -v
+nginx version: nginx/1.6.3
+
+
+source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/)
 
 ## Étapes de la configuration
