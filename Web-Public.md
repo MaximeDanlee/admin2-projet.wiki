@@ -29,7 +29,11 @@ $ docker run -it --rm -d -p 8080:80 --name web nginx
 
 Vérification de l'installation:<br></br>
 $ sudo nginx -v
-<br></br>
+
+*entrer dans le contenair:<br></br>
+docker ps (pour avoir l ID)
+docker exec -it (ID) bash
+
 source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/) 
          (https://www.docker.com/blog/how-to-use-the-official-nginx-docker-image/)
 
