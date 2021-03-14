@@ -19,7 +19,7 @@ appache
 
 
 ## Étapes de la configuration
-* Identifier les différentes machines dont le nom doit être traduit ainsi que rechercher leurs adresses IP,
+* mettre à jour apt update -y && apt upgrade -y 
 * Création d'un conteneur docker avec une image de bind qui écoute sur les ports udp et tcp 53,
 * Création du fichier de zone pour la zone du NS ainsi que la zone reverse,
 * Modification de bind.conf pour répondre que aux requêtes concernés et écouter que les ports udp/tcp 53.
