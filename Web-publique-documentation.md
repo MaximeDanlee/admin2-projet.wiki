@@ -26,7 +26,7 @@ Rajouter dans le Dockerfile
 
 <pre>
 ------------------------------------------
-location /nom du dossier {
+location /nom du dossier/ {
        root   /etc/nginx/html/nom du dossier;
        index  index.html index.htm;
    }
