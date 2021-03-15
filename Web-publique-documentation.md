@@ -11,8 +11,8 @@ Les fichiers sont organisés de la façon suivante :
          | --html
          |    |--B2B
          |          | --index.html
-         |     |--wwww
+         |    |--wwww
          |          | --index.html
          | -- conf.d
-               | --default.conf
+              | --default.conf
 </pre>
