@@ -9,10 +9,10 @@
 * [Securité]()
 
 **Web Public**
-* [Analyse]()
-* [Configuration]()
-* [Documentation]()
-* [Securité]()
+* [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
+* [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
+* [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
 
 **Réseau interne**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne)
