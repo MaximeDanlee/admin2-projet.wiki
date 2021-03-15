@@ -32,3 +32,6 @@ location /nom du dossier/ {
    }
 ------------------------------------------
 </pre>
+
+##  Trouver erreur serveur Nginx:
+sudo cat /var/log/nginx/error.log
