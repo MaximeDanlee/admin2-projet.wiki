@@ -64,7 +64,8 @@ COPY ./default.conf /etc/nginx/conf.d/default.conf
 * copier le fichier default.conf dans le fichier /etc/nginx/conf.d/default.conf
 
 **Default.conf :**
-<pre> server {
+<pre> 
+server {
    listen       80;
    server_name  localhost;
 
@@ -72,9 +73,15 @@ COPY ./default.conf /etc/nginx/conf.d/default.conf
    #access_log  /var/log/nginx/log/host.access.log  main;
 
    location / {
+       root   /etc/nginx/html/www;
+       index  index.html index.htm;
+   }
+
+   location /b2b/ {
        root   /etc/nginx/html/B2B;
        index  index.html index.htm;
    }
+
 
    #error_page  404              /404.html;
 
@@ -108,7 +115,7 @@ COPY ./default.conf /etc/nginx/conf.d/default.conf
    #    deny  all;
    #}
 }
-~     </pre>
+~        </pre>
 
   
 
