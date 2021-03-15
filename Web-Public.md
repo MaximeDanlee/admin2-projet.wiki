@@ -8,7 +8,8 @@ présentant ses produits (www.woodytoys.be)
 
 
 ## Solutions Disponibles
-* Appache : Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache.
+* Appache : Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache, Appache est concu pour prendre en charge plusieurs modules lui donnant des fonctionnalités en plus: intepretation de language , serveur proxy, configuration de serveur.
+ 
 * Ngnix : NGINX Open Source ou NGINX est un logiciel libre de serveur Web ainsi qu'un proxy inverse.
 
 ## Solution choisie
