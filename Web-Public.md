@@ -6,6 +6,8 @@ Le client souhaite 3 sites web différents.
 * L’entreprise dispose également d’un portail Web public
 présentant ses produits (www.woodytoys.be)
 
+les webs serveurs seront hébergés depuis Nginx, 
+
 
 ## Solutions Disponibles
 * Appache : Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache, Appache est concu pour prendre en charge plusieurs modules lui donnant des fonctionnalités en plus: intepretation de language , serveur proxy, configuration de serveur.
