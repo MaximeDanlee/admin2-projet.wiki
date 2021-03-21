@@ -4,7 +4,7 @@
 
 **DNS Public**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public)
-* [Configuration]()
+* [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public---Configuration)
 * [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public---Documentation)
 * [Securité]()
 
