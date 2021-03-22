@@ -1,4 +1,5 @@
 ## Besoins techniques
+Traduction du CDC en besoins techniques.
 Le client souhaite 3 sites web différents.
 * La vente des produits s’effectue uniquement en B2B (revendeurs)
 * La gestion des contacts clients, des commandes, des stocks et l’organisation de la production est gérée par un outil ERP Web uniquement accessible sur
@@ -9,13 +10,15 @@ présentant ses produits (www.woodytoys.be)
 les webs serveurs seront hébergés depuis Nginx, 
 
 
-## Solutions Disponibles
+## Identification et comparaison des solutions disponibles
 * Appache : Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache, Appache est conçu pour prendre en charge plusieurs modules lui donnant des fonctionnalités en plus: interprétation de langage , serveur proxy, configuration de serveur.
  
 * Ngnix : NGINX Open Source ou NGINX est un logiciel libre de serveur Web ainsi qu'un proxy inverse.
 
 ## Solution choisie
 La solution pour laquelle nous avons optée sera la solution Nginx.
+Nginx est réputé pour ses performances et sa faible consommation mémoir. Cela vient de son architecture : au lieu de dédier un processus ou un thread pour traiter chaque requête, il utilise un modèle événementiel. Cela lui permet notamment de tenir un grand nombre de connexions simultanées sans voir sa consommation mémoire s'envoler, des sites populaire comme github, wordpress l'ont choisi pour cette raison.
+
 Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde, même si Nginx n’a pas de système de configuration comme Apache donc, bien qu’il soit beaucoup plus efficace et rapide, ce dernier est moins modulable.
 
 source : (https://kinsta.com/fr/blog/nginx-vs-apache/) <br></br> (https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there](https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there))
