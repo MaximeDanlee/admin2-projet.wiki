@@ -22,8 +22,19 @@ serveur de messagerie électronique pour linux et autre dérivés d'Unix, il per
 ## Comparatif : 
 Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendMAIL a fait ses preuves, l'inconvénient est son mode de configuration. Toutes les fonctions de messagerie sont réalisées par un seul programme.
 
-| salut | bob | yo |
-|:-:|:-:|:-:|
+| Mail | Postfix| Sendmail | Exim |
+|:-:|:-:|:-:| :-: |
+| prise en charge du OS | multiplateforme | multiplateforme | unix |
+| avantages | - Orientation sécurité
+- Excellente documentation
+- Vitesse de mise en file d'attente élevée 
+- Compatibilité Sendmail
+- Développement actif
+- Facile à configurer | - Portabilité
+- Flexibilité
+- Configurabilité | - Compatibilité Sendmail
+- Énorme communauté de soutien
+- Évolutivité |
 Agent de transfert de courrier	Postfix	Envoyer un mail	Exim
 
 ## Solution choisit :
