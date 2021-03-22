@@ -31,10 +31,11 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 
 
 ## Solution choisit :
-Postfix car container très complet , facile à utiliser et simple à maitenir.
+Postfix car container très complet , facile à utiliser et simple à maintenir, ce qui est facile à comprendre est aussi facile à sécuriser,
 source(http://www.postfix.org/)
 
 ## Installation : 
+
 
 ## configuration : 
 
