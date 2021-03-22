@@ -1,13 +1,6 @@
 ## Besoins techniques
 Traduction du CDC en besoins techniques.
-Le client souhaite 3 sites web différents.
-* La vente des produits s’effectue uniquement en B2B (revendeurs)
-* La gestion des contacts clients, des commandes, des stocks et l’organisation de la production est gérée par un outil ERP Web uniquement accessible sur
-  le réseau interne.
-* L’entreprise dispose également d’un portail Web public
-présentant ses produits (www.woodytoys.be)
-
-les webs serveurs seront hébergés depuis Nginx, 
+Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be",le troisième site devra être accessible par l'intérieur par '' pour les employés de woodytoys.
 
 
 ## Identification et comparaison des solutions disponibles
