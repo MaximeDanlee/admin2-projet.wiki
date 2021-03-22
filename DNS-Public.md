@@ -13,9 +13,9 @@ La solution pour laquelle nous avons optée sera la solution **Bind**. Nous avon
 
 ## Étapes de la configuration
 * Identifier les différentes machines dont le nom doit être traduit ainsi que rechercher leurs adresses IP,
-* Création d'un conteneur docker avec une image de bind qui écoute sur les ports udp et tcp 53,
+* Installation d'un serveur Bind
 * Création du fichier de zone pour la zone du NS,
-* Communiquer la configuration pour la déléguation à l'administrateur de la zone parente,
+* Communiquer la configuration pour la délégation à l'administrateur de la zone parente,
 * Modification de bind.conf pour répondre que aux requêtes concernés et écouter que les ports udp/tcp 53.
 * Sécuriser l'accès au serveur,
 * Communication à l'hébergeur de la zone parent le record ressource du serveur NS.
