@@ -25,10 +25,9 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 <table>
 <td> Prise en charge du systeme </td>
 <td>Postfix</td><tr>Postfix</tr>
- 
-<tr>Sendmail</tr>
+<td>Sendmail</td>
+<td>Exim</td>
 
-<tr>Exim</tr>
 
 </table>
 
