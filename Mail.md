@@ -25,7 +25,10 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 | Mail | Postfix| Sendmail | Exim |
 |:-:|:-:|:-:| :-: |
 | prise en charge du OS | multiplateforme | multiplateforme | unix |
-| avantages | Orientation sécurité, Excellente documentation, Vitesse de mise en file d'attente élevée, Facile à configurer | Portabilité, Flexibilité, Configurabilité | - Compatibilité Sendmail, Énorme communauté de soutien, Évolutivité |
+| avantages | Orientation sécurité, Excellente documentation, Vitesse de mise en file d'attente élevée, Facile à configurer | Portabilité, Flexibilité, Configurabilité | Compatibilité Sendmail, Énorme communauté de soutien, Évolutivité |
+| incovenients | difficile à personaliser| difficile a personaliser, faible mecanisme de sécurité | complexité,vitesse de fonctionnement de la file d'attente lente |
+| conclusion | Postfix fournit des tonnes de paramètres et d'options et présente une architecture orientée sécurité. Bien que de nombreux milters (filtres de courrier) puissent être utilisés avec Postfix prêts à l'emploi, vous devrez apprendre à modifier la logique en les utilisant | Sendmail n'est pas mort mais il est sur le point de mourrir, sa part de marché est passé de 80% à 4% de tous les serveurs de messagerie publics en ligne sur internet | Exim est comme un framework avec son propre langage d'application pour effectuer des configurations complexes. Il dispose d'une logique avancée de traitement du courrier en plusieurs étapes qui convient aux cas complexes |
+
 
 ## Solution choisit :
 Postfix car container très complet , facile à utiliser et simple à maitenir.
