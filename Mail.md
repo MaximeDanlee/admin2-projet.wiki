@@ -25,6 +25,7 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 <table>
 <tr>teste
 </tr>
+<td>lol</td>
 </table>
 
 Agent de transfert de courrier	Postfix	Envoyer un mail	Exim
