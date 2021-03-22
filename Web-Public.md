@@ -2,6 +2,9 @@
 Traduction du CDC en besoins techniques.
 Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be",le troisième site devra être accessible par l'intérieur par '' pour les employés de woodytoys.
 
+Pour la configuratuon des serveur web, nous avons directory contenant chacune les page web des sites.
+Dans les fichiers config, nous configureront la localisation des pages web.
+
 
 ## Identification et comparaison des solutions disponibles
 * Appache : Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache, Appache est conçu pour prendre en charge plusieurs modules lui donnant des fonctionnalités en plus: interprétation de langage , serveur proxy, configuration de serveur.
