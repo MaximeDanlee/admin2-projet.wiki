@@ -35,6 +35,7 @@ Postfix car container très complet , facile à utiliser et simple à maintenir,
 source(http://www.postfix.org/)
 
 ## Installation : 
+pull l'image docker : sudo docker pull tvial/docker-mailserver:lastest
 
 
 ## configuration : 
