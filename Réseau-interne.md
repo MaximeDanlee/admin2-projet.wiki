@@ -4,7 +4,7 @@
 * Nginx pour le web interne
 
 ## Solutions Disponibles
-La solutions serait de mettre en place un soa et résolveur. 
+La solutions serait de mettre en place un soa, résolveur et un serveur web.
 
 Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
 
