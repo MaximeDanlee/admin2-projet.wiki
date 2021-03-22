@@ -16,7 +16,7 @@
 
 **Réseau interne**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne)
-* [Configuration]()
+* [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne-configuration)
 * [Documentation]()
 * [Securité]()
 
