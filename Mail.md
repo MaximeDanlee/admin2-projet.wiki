@@ -23,8 +23,7 @@ serveur de messagerie électronique pour linux et autre dérivés d'Unix, il per
 Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendMAIL a fait ses preuves, l'inconvénient est son mode de configuration. Toutes les fonctions de messagerie sont réalisées par un seul programme.
 
 <table>
-<tr>teste
-</tr>
+<tr>Postfix</tr><tr>Sendmail</tr><tr>Exim</tr
 <td>lol</td>
 </table>
 
