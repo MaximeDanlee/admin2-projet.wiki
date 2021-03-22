@@ -10,7 +10,7 @@ La solution serait de mettre en place un logiciel pouvant répondre à des requ�
 
 ## Solution choisie
 La solution pour laquelle nous avons optée sera la solution **Bind**. Nous avons choisi bind car il propose une large gamme de fonctionnalités pour le DNS. <br><br>
-Le point fort de Bind par rapport à PowerDNS est qu’il est utilisée par nombreux personnes. Ceci présente d’abord un avantage au niveau de la documentation et de l’aide en ligne ce qui fait une grosse différence lors d’un dépannage. Un autre avantage est que, grâce aux nombreux utilisateurs de Bind, un but, dans le domaine de la sécurité ou autre, est très vite communiqué et résolu grâce aux mises à jour fréquentes de Bind. <br>Enfin, bind est un logiciel développé à long terme qui est donc mature et stable ce qui rend les bugs du logiciel Bind en question très rares. (source : [bind9 vs powerDNS](https://stackshare.io/stackups/bind9-vs-powerdns))
+Le point fort de Bind par rapport à PowerDNS est qu’il est utilisée par nombreux personnes. Ceci présente d’abord un avantage au niveau de la documentation et de l’aide en ligne ce qui fait une grosse différence lors d’un dépannage. <br>Un autre avantage est que, grâce aux nombreux utilisateurs de Bind, un but, dans le domaine de la sécurité ou autre, est très vite communiqué et résolu grâce aux mises à jour fréquentes de Bind. <br>Enfin, bind est un logiciel développé à long terme qui est donc mature et stable ce qui rend les bugs du logiciel Bind en question très rares. (source : [bind9 vs powerDNS](https://stackshare.io/stackups/bind9-vs-powerdns))
 
 ## Étapes de la configuration
 * Identifier les différentes machines dont le nom doit être traduit ainsi que rechercher leurs adresses IP,
