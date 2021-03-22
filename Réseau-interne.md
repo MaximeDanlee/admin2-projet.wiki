@@ -25,11 +25,13 @@ BIND :
 * Installation de Bind 
 * Création du fichier de zone pour la zone du NS ainsi que la zone reverse,
 * Modification de bind.conf pour répondre que aux requêtes concernés.
-* --------------------------------------------------------------------------
+* 
 * installation d'un autre serveur Bind
 * configurer le résolveur, les forwards dans le fichier named.conf
 
 
 Nginx:
 * Installation d'un serveur Nginx
+* Création d'un fichier erp dans le répertoire html du serveur Nginx
+* Modification du fichier défault.conf pour rajouter un site.
 
