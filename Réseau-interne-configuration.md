@@ -28,8 +28,8 @@
          --named.conf.options             // autoriser les clients
          --zones
                |
-               -- woodytoys.be
-               -- 0.168.192.in-addr.arpa
+               -- woodytoys.be            // dns : RR
+               -- 0.168.192.in-addr.arpa  // reverse
 
 </pre>
 
