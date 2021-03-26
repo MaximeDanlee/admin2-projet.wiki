@@ -40,27 +40,17 @@
 
 # Etat d'avancement et de fonctionnement du prototype
 ## résolveur :
+les fichiers de configuration du résolveur ont été créer mais des adresses ip temporaire ont été mise.
+
 - [x] named.conf.local : fichier de forward vers le soa.
 - [x] named.conf.options : fichier pour autoriser certain réseau.
 - [x] named.conf.default_zones : fichier de forward vers la racine "."
 
 
 ## SOA :
-fichier de forward avec les zones par défault (racine) et le soa créé.
-fichier option pour autoriser que certaine personne créé.
+les fichiers de configuration du résolveur ont été créer mais des adresses ip temporaire ont été mise.
 
-## Service 3 :
-En cours de configuration
-
-Etc.
-
-# Organisation du travail
-Description du mode de fonctionnement
-
-## Bilan 1 au XX/XX
-Qu'est ce qui fonctionne dans notre méthode de travail? Qu'est ce qui ne fonctionne pas? Que modifie-t'on pour la suite
-
-## Bilan 2 au XX/XX
-Qu'est ce qui fonctionne? Qu'est ce qui ne fonctionne pas? Les mesures prises la dernière fois sont-elles efficaces? Que modifie-t'on pour la suite
-
-Etc.
+- [x] named.conf.local : fichier indiquant le fichier de zone.
+- [x] named.conf.options : fichier pour autoriser certain réseau.
+- [x] woodytoys.be : dns, RR de la zone
+- [x] 0.168.192.in-addr.arpa : reverse 
