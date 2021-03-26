@@ -75,3 +75,12 @@ les fichiers de configuration du résolveur ont été créer mais des adresses i
 - [x] 0.168.192.in-addr.arpa : reverse 
 
 état : Modifier les fichiers du résolveur pour n'accepter que certaine adresse ip.
+
+## Web interne :
+Le fichier des roots (default.conf) a été créé.
+
+- [x] default.conf
+- [x] erp/index.php
+- [ ] base de données
+
+état : La base de données n'a pas encore été mise en place.
