@@ -61,7 +61,7 @@
 les fichiers de configuration du résolveur ont été créer mais des adresses ip temporaire ont été mise.
 
 - [x] named.conf.local : fichier de forward vers le soa.
-- [x] named.conf.options : fichier pour autoriser certain réseau.
+- [ ] named.conf.options : fichier pour autoriser certain réseau.
 - [x] named.conf.default_zones : fichier de forward vers la racine "."
 
 état : Modifier les fichiers du résolveur pour n'accepter que certaine adresse ip.
@@ -70,7 +70,7 @@ les fichiers de configuration du résolveur ont été créer mais des adresses i
 les fichiers de configuration du résolveur ont été créer mais des adresses ip temporaire ont été mise.
 
 - [x] named.conf.local : fichier indiquant le fichier de zone.
-- [x] named.conf.options : fichier pour autoriser certain réseau.
+- [ ] named.conf.options : fichier pour autoriser certain réseau.
 - [x] woodytoys.be : dns, RR de la zone
 - [x] 0.168.192.in-addr.arpa : reverse 
 
