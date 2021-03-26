@@ -41,10 +41,8 @@
 # Etat d'avancement et de fonctionnement du prototype
 ## résolveur :
 - [x] named.conf.local : fichier de forward vers le soa.
-- [x]  named.conf.options : fichier pour autoriser certain réseau.
+- [x] named.conf.options : fichier pour autoriser certain réseau.
 - [x] named.conf.default_zones : fichier de forward vers la racine "."
-
-fichier option pour autoriser que certaine personne créé.
 
 
 ## SOA :
