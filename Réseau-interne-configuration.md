@@ -43,7 +43,7 @@
     --nginx
          |
          | --html
-         |    |--ERP
+         |    |--erp
          |          | --index.html
          |    
          | -- conf.d
