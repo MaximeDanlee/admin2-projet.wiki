@@ -26,7 +26,7 @@
          --named.conf                     // include tout les named.conf
          --named.conf.local               // ajouter nouvelle zone
          --named.conf.options             // autoriser les clients
-         --zones
+         --master
                |
                -- woodytoys.be            // dns : RR
                -- 0.168.192.in-addr.arpa  // reverse
