@@ -18,7 +18,7 @@
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne)
 * [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne-configuration)
 * [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne-documentation)
-* [Securité]()
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne-s%C3%A9curit%C3%A9)
 
 **Mail**
 * [Analyse]()
