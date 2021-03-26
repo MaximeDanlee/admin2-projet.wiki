@@ -33,6 +33,24 @@
 
 </pre>
 
+## Web interne
+
+<pre>
+/
+|
+--etc
+    |
+    --nginx
+         |
+         | --html
+         |    |--ERP
+         |          | --index.html
+         |    
+         | -- conf.d
+              | --default.conf
+
+</pre>
+
 # Workflow de développement
 1. Développement en local
 2. Push sur le github
