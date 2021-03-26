@@ -1,13 +1,7 @@
-Organisation des configurations
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant).
+# Coming soon ...
 
-Ils ont organisés de la manière suivante :
-
-Les utilisateurs sont définis dans le fichier xxx.cfg
-Le service principal est configuré dans le fichier yyy.cfg
-...
-...
 Maintenance
+
 Procédure pour mettre à jour le(s) logiciel(s) serveur
 <Liste des commandes avec explication de chaque étape>
 
