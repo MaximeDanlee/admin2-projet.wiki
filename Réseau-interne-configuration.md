@@ -34,14 +34,22 @@
 </pre>
 
 # Workflow de développement
-Explication + schéma de toutes les étapes depuis l'édition d'un fichier de configuration en local jusqu'au déploiement dans un container sur un VPS.
+1. Développement en local
+2. Push sur le github
+3. Mise en place sur le vps (À voir quand on aura accès au vps)
 
 # Etat d'avancement et de fonctionnement du prototype
-## Service 1 :
-Configuré et testé, documentation encore à faire
+## résolveur :
+- [x] named.conf.local : fichier de forward vers le soa.
+- []  named.conf.options : fichier pour autoriser certain réseau.
+- [x] named.conf.default_zones : fichier de forward vers la racine "."
 
-## Service 2 :
-Configuré, mais bug en cours de résolution : Les utilisateurs internes ne peuvent pas utiliser le service.
+fichier option pour autoriser que certaine personne créé.
+
+
+## SOA :
+fichier de forward avec les zones par défault (racine) et le soa créé.
+fichier option pour autoriser que certaine personne créé.
 
 ## Service 3 :
 En cours de configuration
