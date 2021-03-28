@@ -6,7 +6,13 @@ il est assez difficile de pouvoir contrer toutes les failles et problèmes de s�
 * hack des VPS lors des logins
 * des Malwares
 * attaques DDOS
-* mail fishing
+* mail phishing
 
 
 ## Contre-mesures mises en place
+
+* limiter les nombres de tentatives pour les mot-de-passes
+  ou contrôle humain contre les robots
+* mise en place SSH
+* utilisation de FAIL2BAN
+* mise d'un système contre les mails spam
