@@ -16,3 +16,4 @@ il est assez difficile de pouvoir contrer toutes les failles et problèmes de s�
 * mise en place SSH
 * utilisation de FAIL2BAN
 * mise d'un système contre les mails spam
+* OVH a un système (anti-ddos) à qui permet de détecter les attaques DDOS et de les rediriger (VAC, aspiration)
