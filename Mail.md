@@ -6,6 +6,7 @@ L'entreprise fournit à chaque employés une adresse mail générique(contact@wo
 La configuration sera faite sur un container 'mailserver', qui contiendra un service postfix voir d'autres service utile.
 
 ## Solution disponible : 
+
 Postfix:
 est facile à administrer, sécurisé et tente d être rapide. L'extérieure a une certaine ressemblance à du Sendmail, mais l'intérieure est complètement diffèrent.
 
@@ -31,10 +32,12 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 
 
 ## Solution choisit :
+
 Postfix car container très complet , facile à utiliser et simple à maintenir, ce qui est facile à comprendre est aussi facile à sécuriser,
 source(http://www.postfix.org/)
 
 ## Installation : 
+
 pull l'image docker : sudo docker pull tvial/docker-mailserver:lastest
 
 ## configuration : 
