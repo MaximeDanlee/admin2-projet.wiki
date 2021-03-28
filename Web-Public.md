@@ -1,5 +1,5 @@
 ## Besoins techniques
-Traduction du CDC en besoins techniques.
+# Traduction du CDC en besoins techniques.
 Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "www.b2b.woodytoys.be",le troisième site devra être accessible par l'intérieur par 'www.intra.woodytoys.be' pour les employés de woodytoys. Donc 2 sites public et un intra.
 
 Pour la configuration des serveurs web nous auront un serveur Nginx, nous avons 3 directory contenant chacune les pages web des sites.
