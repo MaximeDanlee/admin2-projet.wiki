@@ -1,4 +1,5 @@
 ## Analyse de sécurité
+
 Le but de la sécurisation est de protéger les données importantes, contre la liste énumérer ci dessous.
 il est assez difficile de pouvoir contrer toutes les failles et problèmes de sécurité que nous pouvons rencontrer.
 
@@ -17,3 +18,5 @@ il est assez difficile de pouvoir contrer toutes les failles et problèmes de s�
 * utilisation de FAIL2BAN
 * mise d'un système contre les mails spam
 * OVH a un système (anti-ddos) à qui permet de détecter les attaques DDOS et de les rediriger (VAC, aspiration)
+
+## Configuration
