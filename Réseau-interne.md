@@ -35,6 +35,6 @@ Nginx :
 * Installation d'un serveur Nginx
 * Création d'un fichier erp dans le répertoire html du serveur Nginx
 * Modification du fichier défault.conf pour rajouter un site.
-* création de la base de données
+* Création de la base de données
 
 
