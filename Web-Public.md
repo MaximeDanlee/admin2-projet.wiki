@@ -46,7 +46,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 ## Étapes de la configuration
 
 
-** Étape de configuration :**
+**Étape de configuration :**
 * installer ubuntu et nginx 
 * créer un fichier pour chaque site dans /etc/nginx/html
 * copier les fichiers html / css / ... dans le fichier du site
