@@ -51,6 +51,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 * créer un fichier pour chaque site dans /etc/nginx/html
 * copier les fichiers html / css / ... dans le fichier du site
 * copier le fichier default.conf dans le fichier /etc/nginx/conf.d/default.conf
+* création de la base de données
 
 **Default.conf :**
 <pre> 
