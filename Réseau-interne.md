@@ -22,11 +22,12 @@ La solution pour laquelle nous avons optée pour le serveur web sera la solution
 ## Étapes de la configuration
 BIND :
 
-* Installation de Bind 
-* Création du fichier de zone pour la zone du NS ainsi que la zone reverse,
-* Modification de bind.conf pour répondre que aux requêtes concernés.
+* Installation de Bind (pour le SOA)
+* Création du fichier de zone pour la zone du NS ainsi que la zone reverse
+* Création du fichier de named.conf.local pour ajouter le chemin du fichier de zone
+* Modification de named.conf.option pour répondre que aux requêtes concernées.
 * 
-* installation d'un autre serveur Bind
+* installation d'un autre serveur Bind (pour le résolveur)
 * configurer le résolveur, les forwards dans le fichier named.conf
 
 
