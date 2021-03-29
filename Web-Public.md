@@ -2,7 +2,7 @@
 ### Traduction du CDC en besoins techniques.
 Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be"
 
-Pour la configuration des serveurs web nous auront un serveur Nginx, nous avons 2 répertoires contenant chacune les pages web des sites.
+Pour la configuration des serveurs web nous auront un serveur Nginx, nous avons 2 répertoires contenant chacun les pages web des sites.
 Dans les fichiers config, nous configurerons la localisation des pages web.
 
 
