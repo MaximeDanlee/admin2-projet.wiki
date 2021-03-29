@@ -46,25 +46,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 ## Étapes de la configuration
 
 
-
- **Créer fichier Dockerfile** <br></br>
-<pre>
-FROM ubuntu:latest
-RUN apt update && apt upgrade -y && apt install -y nginx
-
-
-RUN mkdir /etc/nginx/html
-RUN mkdir /etc/nginx/html/B2B
-RUN mkdir /etc/nginx/html/www
-
-COPY ./B2B/index.html /etc/nginx/html/B2B/index.html
-COPY ./www/index.html /etc/nginx/html/www/index.html
-
-COPY ./default.conf /etc/nginx/conf.d/default.conf
-
-</pre>
-
-**Dans le Dockerfile il faut :**
+** Étape de configuration :**
 * installer ubuntu et nginx 
 * créer un fichier pour chaque site dans /etc/nginx/html
 * copier les fichiers html / css / ... dans le fichier du site
