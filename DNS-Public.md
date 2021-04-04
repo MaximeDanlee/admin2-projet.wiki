@@ -10,7 +10,7 @@ La solution serait de mettre en place un logiciel pouvant répondre à des requ�
 
 ## Solution choisie
 ### Comparatif
-| _Critères_          | Bind9            | PowerDNS         | Autre            |
+| _Critères_          | Bind9            | PowerDNS         | Unbound          |
 | :------------------ | :--------------: | :--------------: | :--------------: |
 | **Fonctionalités**  |                  |                  |                  |
 | **Popularité**      |                  |                  |                  |
