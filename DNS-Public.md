@@ -10,15 +10,15 @@ La solution serait de mettre en place un logiciel pouvant répondre à des requ�
 
 ## Solution choisie
 ### Comparatif
-| Critères        | Bind9           | PowerDNS        | Autre           |
-| :-------------- | :-------------- | :-------------- | :-------------- |
-| Fonctionalités  |                 |                 |                 |
-| Popularité      |                 |                 |                 |
-| Prix            |                 |                 |                 |
-| Sécurité        |                 |                 |                 |
-| Documentation   |                 |                 |                 |
-| Aide en ligne   |                 |                 |                 |
-| Performances    |                 |                 |                 |
+| _Critères_          | Bind9            | PowerDNS         | Autre            |
+| :------------------ | :--------------: | :--------------: | :--------------: |
+| **Fonctionalités**  |                  |                  |                  |
+| **Popularité**      |                  |                  |                  |
+| **Prix**            |                  |                  |                  |
+| **Sécurité**        |                  |                  |                  |
+| **Documentation**   |                  |                  |                  |
+| **Aide en ligne**   |                  |                  |                  |
+| **Performances**    |                  |                  |                  |
 
 ### Choix Final
 La solution pour laquelle nous avons optée sera la solution **Bind**. Nous avons choisi bind car il propose une large gamme de fonctionnalités pour le DNS. <br><br>
