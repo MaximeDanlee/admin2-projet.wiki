@@ -12,13 +12,13 @@ La solution serait de mettre en place un logiciel pouvant répondre à des requ�
 ### Comparatif
 | _Critères_          | Bind9            | PowerDNS         | Unbound          |
 | :------------------ | :--------------: | :--------------: | :--------------: |
-| **Fonctionalités**  |                  |                  |                  |
-| **Popularité**      |                  |                  |                  |
-| **Prix**            |                  |                  |                  |
-| **Sécurité**        |                  |                  |                  |
-| **Documentation**   |                  |                  |                  |
-| **Aide en ligne**   |                  |                  |                  |
-| **Performances**    |                  |                  |                  |
+| **Fonctionalités**  | SOA (Server of Authority)<br>Résolveur | SOA (Server of Authority)<br>Résolveur<br>dnsdist (égaliseur de charges) | SOA (Server of Authority) mais limité<br>Résolveur | 
+| **Popularité**      | Logiciel DNS le plus répandu<br>et  recommandé par ses<br>utilisateurs | Assez populaire et recommandé | Populaire et très recommandé<br> pour des projets spécifiques |
+| **Prix**            | Gratuit | Gratuit | Gratuit |
+| **Sécurité**        | DNSSEC | DNSSEC | DNSSEC |
+| **Documentation**   | Documentation disponbible en <br>ligne et très complète | Documentation disponbible en <br>ligne et très complète | Documentation disponbible en <br>ligne et très complète |
+| **Aide en ligne**   | Beacoup de chances de<br>trouver une solution<br>en ligne dnas le cas d'un<br>problème grâce à la popularité<br>de Bind | Aide en ligne disponible<br>mais plus difficile de<br>trouver ce qu'on cherche<br><br>(Pour des simples<br>problèmes, 6-7 fois moins de résultats<br>sur Google par rapport à Bind) | Aide en ligne disponible<br>mais plus difficile de<br>trouver ce qu'on cherche<br><br>(Pour des simples<br>problèmes, on trouve<br>4-5 fois moins de résultats<br>sur Google par rapport à Bind) |
+| **Commentaires**    | Grâce à sa grande popularité, un bug<br>sera vite reamarqué et corrigé.<br><br>Configuration assez compliquée.<br><br>Utile aussi bien pour des<br>petits projets que pour des grands projets.<br><br>Le standard des logiciels DNS.<br><br>Pas le plus performant. | Logiciel ancien et mature.<br><br>PowerDNS vient avec plein de back-ends<br>différents et de fonctionnalités avancés<br>qui facilitent son utilisation<br>et la maintenance.<br><br>Logiciel très flexible. | Logiciel léger et performant.<br><br>Très recommandé en tant<br>que résolveur local.<br><br>Déconseillé en tant que SOA. |
 
 ### Choix Final
 La solution pour laquelle nous avons optée sera la solution **Bind**. Nous avons choisi bind car il propose une large gamme de fonctionnalités pour le DNS. <br><br>
