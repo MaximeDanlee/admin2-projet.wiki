@@ -14,4 +14,4 @@ C'est sur cette réseau que les employers se trouveront. Le réseau n'est pas di
 * **La direction** qui inclut la secretaire,
 * **Les services commerciaux**,
 * **Les comptables**,
-* **L'atelier** avec ces ouvriers.
+* **L'atelier** avec les ouvriers.
