@@ -1,7 +1,7 @@
 # Home
 
 ## Schéma
-![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/shema_admin.png)
+![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/schema_admin.png)
 
 ### Zone DMZ, tl2-2.ephec-ti.be.
 La zone DMZ est composée de 5 serveurs différents (ns, mail, www, b2b, voip). Tous ces serveurs sont accessibles depuis internet. La machine 'b2b' sera munie d'une base de données qui sera accessible uniquement par la machine 'b2b'. Le serveur ayany autorité sur cette zone est la machine 'ns'.
