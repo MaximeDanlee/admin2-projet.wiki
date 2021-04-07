@@ -1,5 +1,5 @@
 ## Besoins techniques
-Le client souhaite un site web public pour les clients potentiels, un second site web interne pour ces employés et un troisième site pour ces revendeurs.
+Le client demande un site web public pour les clients potentiels, un second site web interne pour ces employés et un troisième site pour ces revendeurs.
 
 ### Traduction du CDC en besoins techniques.
 Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be"
