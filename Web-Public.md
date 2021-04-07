@@ -1,8 +1,10 @@
 ## Besoins techniques
-Le client demande un site web public pour les clients potentiels, un second site web interne pour ces employés et un troisième site pour ces revendeurs.
+Le client demande un site web public pour les clients potentiels, un second site web pour ces revendeurs et un réseau interne pour ces employées permettant de gérer l'outil ERP depuis l'entreprise.
 
 ### Traduction du CDC en besoins techniques.
 Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be"
+
+Le réseau interne sera hébergé avec PHP et pour la base de données MYSQL.
 
 Pour la configuration des serveurs web nous auront un serveur Nginx, nous avons 2 répertoires contenant chacun les pages web des sites.
 Dans les fichiers config, nous configurerons la localisation des pages web.
