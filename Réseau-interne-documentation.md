@@ -1,22 +1,22 @@
 # Test des services commandes :
-## Résolveur:
+### Résolveur:
 - named-checkconf /etc/bind/named.conf
-## SOA:
+### SOA:
 - named-checkconf /etc/bind/named.conf
 - named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern
-## Web:
+### Web:
 - nginx -t
 - php-fpm7.4 -t 
 
 # Démarrage des services , commandes : 
-## Résolveur:
+### Résolveur:
 - named -c /etc/bind/named.conf -g 
-## SOA:
+### SOA:
 - named -g
-## Web:
+### Web:
 - service nginx start
 - service php7.4-fpm start
-## Mysql : 
+### Mysql : 
 - service mysql start
 
  
