@@ -42,9 +42,9 @@
 Logs :
 - /var/log/nginx 
 - /var/log/php
-- /var/log/mysql 
-Pour le serveur Mysql : 
-Vérifier que vous autorisez les connexions à distance dans le fichier ("/etc/mysql/mysql.conf.d/mysqld.cnf", bind adress : 0.0.0.0)
-Pour le serveur nginx: 
-Vérifier le fichier "/etc/nginx/nginx.conf"
+- /var/log/mysql  
+Pour le serveur Mysql :  
+Vérifier que vous autorisez les connexions à distance dans le fichier ("/etc/mysql/mysql.conf.d/mysqld.cnf", bind adress : 0.0.0.0)  
+Pour le serveur nginx:   
+Vérifier le fichier "/etc/nginx/nginx.conf"  
 
