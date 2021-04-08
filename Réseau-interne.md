@@ -2,6 +2,7 @@
 * SOA
 * résolveur
 * Nginx pour le web interne
+* Une base de données
 
 ## Solutions Disponibles
 La solutions serait de mettre en place un soa, résolveur et un serveur web.
