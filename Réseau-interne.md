@@ -46,8 +46,8 @@ La solution pour laquelle nous avons opté pour le serveur web sera la solution 
 <thead>
 <tr>
 <th>#</th>
-<th>BIND</th>
-<th>PowerDNS</th>
+<th>Nginx</th>
+<th>Apache</th>
 </tr>
 </thead>
 
