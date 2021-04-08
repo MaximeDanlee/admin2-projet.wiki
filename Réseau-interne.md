@@ -42,6 +42,24 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 La solution pour laquelle nous avons opté pour le serveur web sera la solution **Nginx**. Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde.  
 (source : [https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there](https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there))
 
+<table border="1" >
+<thead>
+<tr>
+<th>#</th>
+<th>BIND</th>
+<th>PowerDNS</th>
+</tr>
+</thead>
+
+<body>
+<tr>
+<td>Popularité</td>
+<td>Plus mature donc plus de documentation</td>
+<td>PowerDNS est en expansion</td>
+</tr>
+</body>
+</table>
+<hr>
 
 La solution pour laquelle nous avons opté pour la base de données sera la solution **mysql**. Contrairement à Sqlite, Mysql est plus populaire et plus simple à utiliser, de plus Mysql permet de mettre en place un niveau de sécurité du mot de passe root. Sqlite n'a pas de gestion d'utilisateurs, sachant que dans ce projet nous utilisons plusieurs sites web pour une seule base de données, la gestion des utilisateurs peut être un atout. 
 
