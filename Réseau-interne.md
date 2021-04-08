@@ -74,16 +74,21 @@ La solution pour laquelle nous avons opté pour la base de données sera la solu
 <thead>
 <tr>
 <th>#</th>
-<th>BIND</th>
-<th>PowerDNS</th>
+<th>Mysql</th>
+<th>Sqlite</th>
 </tr>
 </thead>
 
 <body>
 <tr>
 <td>Popularité</td>
-<td>Plus mature donc plus de documentation</td>
-<td>PowerDNS est en expansion</td>
+<td>Plus mature donc plus de documentation et plus simple a utiliser</td>
+<td>Moins populaire</td>
+</tr>
+<tr>
+<td>Sécurité</td>
+<td>Niveau de sécurité du mot de passe</td>
+<td>Sqlite n'a pas de gestion des utilisateurs</td>
 </tr>
 </body>
 </table>
