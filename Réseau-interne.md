@@ -12,6 +12,9 @@ Plusieurs logiciel pour le DNS sont disponibles : Bind, PowerDNS, djbDNS, ...
 Plusieurs logiciel pour le web sont disponibles : Apache, Nginx, Lamp, ...
 
 
+Plusieurs logiciel pour la base de données sont disponibles : mysql, sqlite, ...
+
+
 ## Solution choisie
 La solution pour laquelle nous avons optée sera la solution **Bind**. Pour ce que le client demande, il suffit. De plus bind est plus mature que powerDNS donc on peut retrouver plus de documentation sur celui-ci.
 
@@ -19,6 +22,11 @@ La solution pour laquelle nous avons optée sera la solution **Bind**. Pour ce q
 
 La solution pour laquelle nous avons optée pour le serveur web sera la solution **Nginx**. Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde.  
 (source : [https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there](https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there))
+
+
+La solution pour laquelle nous avons optée pour la base de données sera la solution **mysql**. Contrairement à Sqlite, Mysql est plus populaire et plus simple à utiliser, de plus Mysql permet de mettre en place un niveau de sécurité du mot de passe root. Sqlite n'a pas de gestion d'utilisateurs, sachant que dans ce projet nous utilisons plusieurs site web pour une seule base de données, la gestion des utilisateurs peut être un atout. 
+
+[source :](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems)
 
 ## Étapes de la configuration
 BIND :
