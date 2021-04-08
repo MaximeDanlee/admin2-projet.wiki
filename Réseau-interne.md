@@ -36,20 +36,12 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>1.</td>
 <td>/facture</td>
 <td>GET</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/factures</td>
-<td>200 OK</td>
-<td>Obtenez toutes les données des factures enregistré</td>
 </tr>
 
 <tr>
 <td>2.</td>
 <td>/facture/{id}</td>
 <td>GET</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/facture/{id}</td>
-<td>200 OK</td>
-<td>Obtenez  les données d'une facture enregistrée via son ID</td>
 </tr>
 
 <tr>
@@ -57,9 +49,7 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>/facture/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/facture/ajout</td>
-<td>201 CREATED</td>
-<td>Ajoutez une facture dans la base de données</td>
+
 </tr>
 
 
