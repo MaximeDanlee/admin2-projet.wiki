@@ -42,8 +42,16 @@ BIND :
 
 Nginx :
 * Installation d'un serveur Nginx
+* Installation de php 
+* Installation de mysql
 * Création d'un fichier erp dans le répertoire html du serveur Nginx
-* Modification du fichier défault.conf pour rajouter un site.
+* Modification du fichier nginx.conf pour rajouter un site.
+
+Mysql : 
+* Installation de mysql
+* Mise en place d'un mot de passe 
 * Création de la base de données
+* Création des tables et des utilisateurs
+* Modification du fichier "/etc/mysql/mysql.conf.d/mysqld.cnf" pour permettre la connexion a distance sur le serveur Mysql.
 
 
