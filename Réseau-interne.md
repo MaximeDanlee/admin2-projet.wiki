@@ -21,17 +21,13 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <table border="1" >
 <thead>
 <tr>
-
 <th>#</th>
-
 <th>BIND</th>
-
 <th>PowerDNS</th>
-
 </tr>
 </thead>
-<body>
 
+<body>
 <tr>
 <td>Popularité</td>
 <td>Plus mature donc plus de documentation</td>
@@ -39,7 +35,7 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 </tr>
 </body>
 </table>
-
+<hr>
 
 (source : [bind9 vs powerDNS](https://stackshare.io/stackups/bind9-vs-powerdns))
 
@@ -50,6 +46,25 @@ La solution pour laquelle nous avons opté pour le serveur web sera la solution 
 La solution pour laquelle nous avons opté pour la base de données sera la solution **mysql**. Contrairement à Sqlite, Mysql est plus populaire et plus simple à utiliser, de plus Mysql permet de mettre en place un niveau de sécurité du mot de passe root. Sqlite n'a pas de gestion d'utilisateurs, sachant que dans ce projet nous utilisons plusieurs sites web pour une seule base de données, la gestion des utilisateurs peut être un atout. 
 
 (source : [https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems))
+
+<table border="1" >
+<thead>
+<tr>
+<th>#</th>
+<th>BIND</th>
+<th>PowerDNS</th>
+</tr>
+</thead>
+
+<body>
+<tr>
+<td>Popularité</td>
+<td>Plus mature donc plus de documentation</td>
+<td>PowerDNS est en expansion</td>
+</tr>
+</body>
+</table>
+<hr>
 
 ## Étapes de la configuration
 BIND :
