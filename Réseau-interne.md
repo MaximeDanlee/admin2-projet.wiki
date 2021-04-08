@@ -1,7 +1,7 @@
 ## Besoins techniques
 * SOA
 * résolveur
-* Nginx pour le web interne
+* un serveur web
 * Une base de données
 
 ## Solutions Disponibles
