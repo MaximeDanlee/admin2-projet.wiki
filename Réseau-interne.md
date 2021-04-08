@@ -28,10 +28,6 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 
 <th>PowerDNS</th>
 
-<td>Code retour</th>
-
-<th>Description</th>
-
 </tr>
 </thead>
 <body>
@@ -66,25 +62,6 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>Ajoutez une facture dans la base de données</td>
 </tr>
 
-<tr>
-<td>4.</td>
-<td>/facture/modifier/{id}</td>
-<td>PUT</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/Facture/modifier/{id}</td>
-<td>200 OK</td>
-<td>Modifier (mettre à jour) une facture via son ID</td>
-</tr>
-
-<tr>
-<td>5.</td>
-<td>/facture/supprimer/{id}</td>
-<td>DELETE</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/facture/supprimer/{id}</td>
-<td>200 OK</td>
-<td>Supprimer une facture via son ID</td>
-</tr>
 
 </body>
 </table>
