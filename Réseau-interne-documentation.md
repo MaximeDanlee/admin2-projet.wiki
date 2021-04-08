@@ -29,6 +29,7 @@
 
 # Logs :
 - /var/log/nginx 
+- /var/log/php
 - /var/log/mysql 
 
 # Troubleshooting
@@ -39,14 +40,4 @@
   "named-checkconf /etc/bind/named.conf"   
 3.2 Si cela fonctionne pas le problème vient du SOA, il faut donc vérifier le named.conf et le fichier de zone avec les commandes:   
   "named-checkconf /etc/bind/named.conf"   
-  "named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern"  
-
-### Résolveur:
-- 
-### SOA:
-- named -g
-### Web:
-- service nginx start
-- service php7.4-fpm start
-### Mysql : 
-- service mysql start
+  "named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern"
