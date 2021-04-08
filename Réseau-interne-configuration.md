@@ -46,8 +46,8 @@
          |    |--erp
          |          | --index.html
          |    
-         | -- conf.d
-              | --default.conf
+         nginx.conf
+           
 
 </pre>
 
@@ -63,6 +63,7 @@ les fichiers de configuration du résolveur ont été créer mais des adresses i
 - [x] named.conf.local : fichier de forward vers le soa.
 - [ ] named.conf.options : fichier pour autoriser certain réseau.
 - [x] named.conf.default_zones : fichier de forward vers la racine "."
+- [ ] Sécurité supplémentaire.
 
 état : Modifier les fichiers du résolveur pour n'accepter que certaine adresse ip.
 
@@ -73,14 +74,13 @@ les fichiers de configuration du résolveur ont été créer mais des adresses i
 - [ ] named.conf.options : fichier pour autoriser certain réseau.
 - [x] woodytoys.be : dns, RR de la zone
 - [x] 0.168.192.in-addr.arpa : reverse 
+- [ ] Sécurité supplémentaire.
 
 état : Modifier les fichiers du résolveur pour n'accepter que certaine adresse ip.
 
 ## Web interne :
-Le fichier des roots (default.conf) a été créé.
+Le fichier des serveurs (nginx.conf) a été créé.
 
-- [x] default.conf
+- [x] nginx.conf
 - [x] erp/index.php
-- [ ] base de données
-
-état : La base de données n'a pas encore été mise en place.
+- [x] base de données
