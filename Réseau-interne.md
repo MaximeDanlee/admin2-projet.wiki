@@ -37,20 +37,6 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>Plus mature donc plus de documentation</td>
 <td>PowerDNS est en expansion</td>
 </tr>
-
-<tr>
-<td>2.</td>
-<td>/facture/{id}</td>
-<td>GET</td>
-</tr>
-
-<tr>
-<td>3.</td>
-<td>/facture/ajout</td>
-<td>POST</td>
-</tr>
-
-
 </body>
 </table>
 
