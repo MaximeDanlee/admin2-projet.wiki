@@ -33,7 +33,7 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <body>
 
 <tr>
-<td>1.</td>
+<td>Popularité</td>
 <td>Plus mature donc plus de documentation</td>
 <td>PowerDNS est en expansion</td>
 </tr>
