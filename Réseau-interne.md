@@ -53,9 +53,14 @@ La solution pour laquelle nous avons opté pour le serveur web sera la solution 
 
 <body>
 <tr>
-<td>Popularité</td>
-<td>Plus mature donc plus de documentation</td>
-<td>PowerDNS est en expansion</td>
+<td>Performance</td>
+<td>Moins gourmand en consommation de mémoire</td>
+<td>Plus gourmand</td>
+</tr>
+<tr>
+<td>Requête</td>
+<td>travaille en asynchrone permet de traiter plus de requêtes à la seconde.</td>
+<td>travaille en synchrone permet de traiter moins de requêtes à la seconde.</td>
 </tr>
 </body>
 </table>
