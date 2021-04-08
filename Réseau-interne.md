@@ -24,13 +24,9 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 
 <th>#</th>
 
-<th>Route</th>
+<th>BIND</th>
 
-<th>Méthode</th>
-
-<th>Type</th>
-
-<th>  Route complète </th>
+<th>PowerDNS</th>
 
 <td>Code retour</th>
 
