@@ -1,4 +1,26 @@
-# Coming soon ...
+# Test des services commandes :
+## Résolveur:
+- named-checkconf /etc/bind/named.conf
+## SOA:
+- named-checkconf /etc/bind/named.conf
+- named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern
+## Web:
+- nginx -t
+- php-fpm7.4 -t 
+
+# Démarrage des services , commandes : 
+## Résolveur:
+- named -c /etc/bind/named.conf -g 
+## SOA:
+- named -g
+## Web:
+- service nginx start
+- service php7.4-fpm start
+## Mysql : 
+- service mysql start
+
+ 
+
 
 Maintenance
 
