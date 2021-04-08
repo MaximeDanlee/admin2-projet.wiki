@@ -26,7 +26,7 @@ La solution pour laquelle nous avons optée pour le serveur web sera la solution
 
 La solution pour laquelle nous avons optée pour la base de données sera la solution **mysql**. Contrairement à Sqlite, Mysql est plus populaire et plus simple à utiliser, de plus Mysql permet de mettre en place un niveau de sécurité du mot de passe root. Sqlite n'a pas de gestion d'utilisateurs, sachant que dans ce projet nous utilisons plusieurs site web pour une seule base de données, la gestion des utilisateurs peut être un atout. 
 
-[source :](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems)
+[source : https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems)
 
 ## Étapes de la configuration
 BIND :
