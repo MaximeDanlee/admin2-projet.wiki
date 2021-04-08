@@ -48,8 +48,6 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>3.</td>
 <td>/facture/ajout</td>
 <td>POST</td>
-<td>JSON</td>
-
 </tr>
 
 
