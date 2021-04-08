@@ -34,12 +34,12 @@
 # Troubleshooting
 1. D'abord vérifier si l'on peut ping chaque serveur avec la commande **ping**.
 2. Tester la commande "dig www.woodytoys.intern" avec l'host
-3. Si cela ne fonctionne pas test la commande dig @172.16.128.2 www.woodytoys.intern"
-3.1 Si cela fonctionne le problème vient du résolveur, il faut donc vérifier les forwards du résolveur avec la commande:
-- "named-checkconf /etc/bind/named.conf"
-3.2 Si cela fonctionne pas le problème vient du SOA, il faut donc vérifier le named.conf et le fichier de zone avec les commandes: 
-- named-checkconf /etc/bind/named.conf
-- named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern
+3. Si cela ne fonctionne pas test la commande dig @172.16.128.2 www.woodytoys.intern"  
+3.1 Si cela fonctionne le problème vient du résolveur, il faut donc vérifier les forwards du résolveur avec la commande:  
+- "named-checkconf /etc/bind/named.conf"  
+3.2 Si cela fonctionne pas le problème vient du SOA, il faut donc vérifier le named.conf et le fichier de zone avec les commandes:   
+- named-checkconf /etc/bind/named.conf  
+- named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern  
 
 ### Résolveur:
 - 
