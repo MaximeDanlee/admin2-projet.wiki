@@ -12,7 +12,7 @@
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
 * [Configuration]()
 * [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-publique-documentation)
-* [Securité]()
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Publique--S%C3%A9curit%C3%A9)
 
 **Réseau interne**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/R%C3%A9seau-interne)
