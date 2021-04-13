@@ -6,7 +6,7 @@
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public)
 * [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public---Configuration)
 * [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public---Documentation)
-* [Securité]()
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public---S%C3%A9curisation)
 
 **Web Public**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
