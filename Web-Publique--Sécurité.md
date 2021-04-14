@@ -30,3 +30,7 @@ Pour protéger les configurations du serveur web et les fichiers du site web (fr
 
 ### Interdire l'accès au site pour des non-humains
 Pour bloquer les attaques de déni de service distribué, l'accès au site par des entités non humaines sera interdit. Ceci sera fait grâce au fichier de configuration de bind. Ce dernier reverra le code "403 - Forbidden" au client qui (non-humain) qui essaye d'accéder au site .
+
+# Sourcees
+* https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
+* https://www.howtoforge.com/tips-and-tricks-to-secure-your-nginx-web-server/#prevent-information-disclosure
