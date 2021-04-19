@@ -40,14 +40,14 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 
 ## Solution choisit :
 
-Postfix car container très complet , facile à utiliser et simple à maintenir, ce qui est facile à comprendre est aussi facile à sécuriser,
+Postfix car il y a beaucoup de documentation ce qui rend  la configuration plus claire et facile se qui permet d'avoir une meilleure sécurité(serveur messagerie orienté sécurité).
+
 source(http://www.postfix.org/)
 
-## Installation : 
 
-pull l'image docker : sudo docker pull tvial/docker-mailserver:lastest
 
-## configuration : 
+
+## Etapes de configuration : 
 
 
 
