@@ -1,9 +1,16 @@
-## Besoins techniques
+## Traduction CDC
 
 L'entreprise fournit à chaque employés une adresse mail générique(contact@woodytoys.be) redirigé chez le secretaria,(b2b@woodytoys.be) redirigé sur les commerciaux, ce mail permettra aux clients de les utiliser
 à domicile ainsi qu'à l'étranger.
 
 La configuration sera faite sur un container 'mailserver', qui contiendra un service postfix voir d'autres service utile.
+
+## Besoins techniques
+
+* POP et IMAP
+* Serveur SMTP
+* Configurer le SOA externe pour les mails
+* donner les emails aux employés
 
 ## Solution disponible : 
 
