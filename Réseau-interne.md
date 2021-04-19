@@ -33,6 +33,11 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>Plus mature donc plus de documentation</td>
 <td>PowerDNS est en expansion</td>
 </tr>
+<tr>
+<td>Prix</td>
+<td>Gratuit</td>
+<td>Gratuit</td>
+</tr>
 </body>
 </table>
 
@@ -56,6 +61,11 @@ La solution pour laquelle nous avons opté pour le serveur web sera la solution 
 <td>Performance</td>
 <td>Moins gourmand en consommation de mémoire</td>
 <td>Plus gourmand</td>
+</tr>
+<tr>
+<td>Prix</td>
+<td>Gratuit</td>
+<td>Gratuit</td>
 </tr>
 <tr>
 <td>Requête</td>
@@ -89,6 +99,11 @@ La solution pour laquelle nous avons opté pour la base de données sera la solu
 <td>Sécurité</td>
 <td>Niveau de sécurité du mot de passe</td>
 <td>Sqlite n'a pas de gestion des utilisateurs</td>
+</tr>
+<tr>
+<td>Prix</td>
+<td>Gratuit</td>
+<td>Gratuit</td>
 </tr>
 </body>
 </table>
