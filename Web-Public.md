@@ -66,6 +66,14 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 * copier les fichiers html / css / ... dans le fichier du site
 * copier le fichier default.conf dans le fichier /etc/nginx/conf.d/default.conf
 * création de la base de données
+* configurer apache :
+   * adresses et ports
+
+* installer et configurer le serveur MySQL
+   * mettre/changer mot de passe
+   * enlever l'accès anonyme
+   * enlever l'accès root depuis d'autre utilisateur
+
 
 **Default.conf :**
 <pre> 
