@@ -1,14 +1,20 @@
+### Traduction du CDC en besoins techniques.
+Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be"
+
+
 ## Besoins techniques
 Le client demande un site web public pour les clients potentiels, un second site web pour ces revendeurs et un réseau interne pour ces employées permettant de gérer l'outil ERP depuis l'entreprise.
 
-### Traduction du CDC en besoins techniques.
-Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woodytoys.be",un second site connecté a une base de donnée pour ces revendeur, ce site sera accessible par "b2b.woodytoys.be"
+* configuration du site www.woodytoys.be
+* configuration du site b2b.woodytoys.be
+* configuration d'un serveur web php pour les pages web
+* création de la bdd
+* configuration de la bdd 
 
 Le réseau interne sera hébergé avec PHP et pour la base de données MYSQL.
 
 Pour la configuration des serveurs web nous auront un serveur Nginx, nous avons 2 répertoires contenant chacun les pages web des sites.
 Dans les fichiers config, nous configurerons la localisation des pages web.
-
 
 ## Identification et comparaison des solutions disponibles
 * Appache : Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache, Appache est conçu pour prendre en charge plusieurs modules lui donnant des fonctionnalités en plus: interprétation de langage , serveur proxy, configuration de serveur.
