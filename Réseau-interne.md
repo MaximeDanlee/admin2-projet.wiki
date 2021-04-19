@@ -102,7 +102,7 @@ La solution pour laquelle nous avons opté pour la base de données sera la solu
 </tr>
 <tr>
 <td>Prix</td>
-<td>Gratuit</td>
+<td>Gratuit (sauf utilisation commercial)</td>
 <td>Gratuit</td>
 </tr>
 </body>
