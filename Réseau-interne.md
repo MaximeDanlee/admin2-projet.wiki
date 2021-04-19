@@ -35,10 +35,10 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 </tr>
 </body>
 </table>
-<hr>
+
 
 (source : [bind9 vs powerDNS](https://stackshare.io/stackups/bind9-vs-powerdns))
-
+<hr>
 La solution pour laquelle nous avons opté pour le serveur web sera la solution **Nginx**. Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et le fait qu'il travaille en asynchrone permet de traiter plus de requêtes à la seconde.  
 (source : [https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there](https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there))
 
