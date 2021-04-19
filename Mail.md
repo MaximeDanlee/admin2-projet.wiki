@@ -48,8 +48,10 @@ source(http://www.postfix.org/)
 
 
 ## Etapes de configuration : 
-
-
+* installer Postfix
+* installer dovecot (serveur permettant d'implémenter les protocoles POP et IMAP)
+* création des mails pour les employés
+* configuration du serveur pour rendre les emails dispo
 
 
 
