@@ -75,6 +75,16 @@ La solution pour laquelle nous avons opté pour le serveur web sera la solution 
 <td>travaille en asynchrone permet de traiter plus de requêtes à la seconde.</td>
 <td>travaille en synchrone permet de traiter moins de requêtes à la seconde.</td>
 </tr>
+<tr>
+<td>Popularité</td>
+<td>Très populaire, beaucoup de documentation</td>
+<td>support tous les systèmes UNIX et Windows partiellement</td>
+</tr>
+<tr>
+<td>Requête</td>
+<td>support Unix Linux et Windows</td>
+<td>support tous les systèmes UNIX et Windows partiellement</td>
+</tr>
 </body>
 </table>
 <hr>
