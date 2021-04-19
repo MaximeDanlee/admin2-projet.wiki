@@ -42,6 +42,8 @@ Le serveur de messagerie classique sur les serveurs est le Sendmail, masis SendM
 
 Postfix car il y a beaucoup de documentation ce qui rend  la configuration plus claire et facile se qui permet d'avoir une meilleure sécurité(serveur messagerie orienté sécurité).
 
+Nous utiliserons uassi le service dovecot qui est un serveur IMAP et POP open-source pour les systemes d'exploitation de type UNIX, c'est un serveur de messagerie léger rapide et facile à configuer
+
 source(http://www.postfix.org/)
 
 
