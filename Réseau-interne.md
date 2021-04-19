@@ -38,6 +38,9 @@ La solution pour laquelle nous avons opté sera la solution **Bind**. Pour ce qu
 <td>Gratuit</td>
 <td>Gratuit</td>
 </tr>
+<tr>
+<td>Voir dns public</td>
+</tr>
 </body>
 </table>
 
