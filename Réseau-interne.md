@@ -77,13 +77,13 @@ La solution pour laquelle nous avons opté pour le serveur web sera la solution 
 </tr>
 <tr>
 <td>Popularité</td>
+<td>moins populaire, beaucoup de documentation</td>
 <td>Très populaire, beaucoup de documentation</td>
-<td>support tous les systèmes UNIX et Windows partiellement</td>
 </tr>
 <tr>
-<td>Requête</td>
-<td>support Unix Linux et Windows</td>
+<td>Support</td>
 <td>support tous les systèmes UNIX et Windows partiellement</td>
+<td>support Unix Linux et Windows</td>
 </tr>
 </body>
 </table>
