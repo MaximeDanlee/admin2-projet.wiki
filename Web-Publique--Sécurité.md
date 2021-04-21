@@ -35,3 +35,9 @@ Pour bloquer les attaques de déni de service distribué, l'accès au site par d
 * https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
 * https://www.howtoforge.com/tips-and-tricks-to-secure-your-nginx-web-server/#prevent-information-disclosure
 * https://certbot.eff.org/lets-encrypt/debianbuster-nginx
+<br><br>
+## Sources Importantes pour le HTTPS
+* https://pentacent.medium.com/nginx-and-lets-encrypt-with-docker-in-less-than-5-minutes-b4b8a60d3a71
+* https://www.cloudbooklet.com/how-to-install-nginx-and-lets-encrypt-with-docker-ubuntu-20-04/
+<br>
+Utiliser la combination des sources pour générer le certificat ssl et activer HTTPS sur nginX.
