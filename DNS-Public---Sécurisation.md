@@ -16,3 +16,5 @@ Une attaque DDos ("Distributed Denial of Service") est une attaque facile à met
 <br><br>
 Empêcher le serveur DNS à repondre à des requêtes récursives. De cette façon le serveur répondra que aux requêtes concernant la zone pour laquelle il a autorité. Ceci réduit les chances d'être victime d'une attaque DDOS.
 
+## Sources
+* https://geekflare.com/dns-security-test/
