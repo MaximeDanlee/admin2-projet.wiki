@@ -18,3 +18,4 @@ Empêcher le serveur DNS à repondre à des requêtes récursives. De cette faç
 
 ## Sources
 * https://geekflare.com/dns-security-test/
+* https://www.internetsociety.org/resources/deploy360/2012/step-by-step-how-to-use-a-dnssec-ds-record-to-link-a-registar-to-a-dns-hosting-provider-4/
