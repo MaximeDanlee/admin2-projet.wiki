@@ -32,3 +32,8 @@ Le point fort de Bind par rapport à PowerDNS est qu’il est utilisée par nomb
 * Modification de bind.conf pour répondre que aux requêtes concernés et écouter que les ports udp/tcp 53.
 * Sécuriser l'accès au serveur,
 * Communication à l'hébergeur de la zone parent le record ressource du serveur NS.
+
+# Sources
+* https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/
+* https://stackshare.io/bind9
+* https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software#BIND
