@@ -14,5 +14,5 @@ C'est sur cette réseau que les employers se trouveront. Le Réseau est protég�
 * **La direction** qui inclut la secretaire,
 * **Les services commerciaux**,
 * **Les comptables**,
-* **L'atelier** avec les ouvriers.
+* **L'atelier** avec les ouvriers. <br>
 Ce réseau a été découpé pour permettre une meilleure gestion d'accès au différents départements, demandé par la direction de Woodytoys. Par exemple, grâce au découpage de réseaux on peut bloquer l'accès au réseau de la direction pour l'atelier. 
