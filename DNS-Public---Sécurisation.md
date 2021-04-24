@@ -7,8 +7,9 @@ Le DNS Spoofing est une attaque de typê "Man in the Middle" ou bien "MitM". Com
 Différentes solutions se présentent contre le DNS spoofing. Certains de ces solutions sont simplement sécuriser l'accès au réseau du client ou le cryptage de l'échange des informations à l'aide d'HTTPS. Néanmoins, pour éviter le DNS Spoofing au niveau du serveur DNS même les prochaines solutions se présentent : 
 * Sécuriser le serveur sur lequelle se trouve le logiciel DNS.
 * Garder le serveur DNS à jour à l'aide de mises à jour régulières.
-* Activer le DNSSEC, une signature électronique qui affirme l'authenticité des réponses DNS.
-<br><br>
+* Activer le DNSSEC, une signature électronique qui affirme l'authenticité des réponses DNS.  
+
+<br>
 **Configuration (Tout dans le fichier named.conf.options)**<br>
 Génération des fichier pour le dnssec à l'aide des commandes suivantes
 <pre>
