@@ -9,8 +9,8 @@ Différentes solutions se présentent contre le DNS spoofing. Certains de ces so
 * Garder le serveur DNS à jour à l'aide de mises à jour régulières.
 * Activer le DNSSEC, une signature électronique qui affirme l'authenticité des réponses DNS.  
 
+**Configuration (Tout dans le fichier named.conf.options)**
 <br>
-**Configuration (Tout dans le fichier named.conf.options)**<br>
 Génération des fichier pour le dnssec à l'aide des commandes suivantes
 <pre>
 $ dnssec-keygen -a NSEC3RSASHA1 -b 2048 -n ZONE l2-2.ephec-ti.be
