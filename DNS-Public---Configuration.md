@@ -12,7 +12,6 @@ Installation du logiciel Bind à l’aide de la command « apt-get » et écri
 * **named.conf** : Fichier de configuration principal, c’est ici que tous les fichiers de configuration secondaires seront inclus.
 * **named.conf.default-zones** : Fichier contenant la configuration des zones par défaut (localhost, ...).
 * **named.conf.options** : Fichier qui contient les options du logiciel Bind.
-* **named.conf.local** : Fichier qui contient les informations primaires sur les zones sur lesquelles le serveur DNS fait authorité.
 * **named.conf.log** : Fichier qui contient les paramètrage des logs.
 Tous ces fichiers se trouvent dans le répertoire « /etc/bind/ » de cette façon si il y a un problème dans la configuration principale il ne faut pas rechercher les différents fichiers.
 <br><br>
