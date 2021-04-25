@@ -18,3 +18,6 @@ C'est sur cette réseau que les employers se trouveront. Le Réseau est protég�
 * **L'atelier** avec les ouvriers.  
 
 Ce réseau a été découpé pour permettre une meilleure gestion d'accès au différents départements, demandé par la direction de Woodytoys. Par exemple, grâce au découpage de réseaux on peut bloquer l'accès au réseau de la direction pour l'atelier. 
+
+## Prototype
+![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/schema_prototype.png)
