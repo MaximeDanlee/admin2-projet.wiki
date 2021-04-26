@@ -7,11 +7,11 @@ Le client demande un site web public pour les clients potentiels, un second site
 
 * configuration du site www.woodytoys.be
 * configuration du site b2b.woodytoys.be
-* configuration d'un serveur web php pour les pages web
+* configuration d'un service php pour les pages web
 * création de la bdd
 * configuration de la bdd 
 
-Le réseau interne sera hébergé avec PHP et pour la base de données MYSQL.
+Le réseau interne sera hébergé sur nginx et pour la base de données MYSQL.
 
 Pour la configuration des serveurs web nous auront un serveur Nginx, nous avons 2 répertoires contenant chacun les pages web des sites.
 Dans les fichiers config, nous configurerons la localisation des pages web.
@@ -70,70 +70,14 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 * installer ubuntu et nginx 
 * créer un fichier pour chaque site dans /etc/nginx/html
 * copier les fichiers html / css / ... dans le fichier du site
-* copier le fichier default.conf dans le fichier /etc/nginx/conf.d/default.conf
+* copier le fichier nginx.conf dans le fichier /etc/nginx/nginx.conf
 * création de la base de données
-* configurer apache :
-   * adresses et ports
 
 * installer et configurer le serveur MySQL
    * mettre/changer mot de passe
    * enlever l'accès anonyme
    * enlever l'accès root depuis d'autre utilisateur
 
-
-**Default.conf :**
-<pre> 
-server {
-   listen       80;
-   server_name  localhost;
-
-   #charset koi8-r;
-   #access_log  /var/log/nginx/log/host.access.log  main;
-
-   location / {
-       root   /etc/nginx/html/www;
-       index  index.html index.htm;
-   }
-
-   location /b2b/ {
-       root   /etc/nginx/html/B2B;
-       index  index.html index.htm;
-   }
-
-
-   #error_page  404              /404.html;
-
-   # redirect server error pages to the static page /50x.html
-   #
-   error_page   500 502 503 504  /50x.html;
-   location = /50x.html {
-       root   /usr/share/nginx/html;
-   }
-
-   # proxy the PHP scripts to Apache listening on 127.0.0.1:80
-   #
-   #location ~ \.php$ {
-   #    proxy_pass   http://127.0.0.1;
-   #}
-
-   # pass the PHP scripts to FastCGI server listening on 127.0.0.1:9000
-   #
-   #location ~ \.php$ {
-   #    root           html;
-   #    fastcgi_pass   127.0.0.1:9000;
-   #    fastcgi_index  index.php;
-   #    fastcgi_param  SCRIPT_FILENAME  /scripts$fastcgi_script_name;
-   #    include        fastcgi_params;
-   #}
-
-   # deny access to .htaccess files, if Apache's document root
-   # concurs with nginx's one
-   #
-   #location ~ /\.ht {
-   #    deny  all;
-   #}
-}
-~        </pre>
 
   
 
