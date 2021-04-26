@@ -11,13 +11,14 @@
 - [x] Création de la page html (www)
 - [x] Mise en place du serveur MySql
 - [x] Création de la base de données ainsi que les utilisateurs
+- [x] Https => voir sécurité
 
-Lien fichier de configuration :   
-[Nginx.conf](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/nginx.conf)  
-[Dockerfile](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/Dockerfile)  
-[b2b index.php/process.php](https://github.com/MaximeDanlee/admin2-projet/tree/main/web%20publique/B2B)  
-[www index.html](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/www/index.html)  
-[docker-compose](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/docker-compose.yml)  
+### Lien fichier de configuration :   
+[Nginx.conf](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/nginx.conf) => configuration principale des serveurs web 
+[Dockerfile](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/Dockerfile => mise en place du serveur nginx
+[b2b index.php/process.php](https://github.com/MaximeDanlee/admin2-projet/tree/main/web%20publique/B2B) => Page php formulaire
+[www index.html](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/www/index.html) => page statique
+[docker-compose](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/docker-compose.yml)  docker-compose des services
 
 
 
