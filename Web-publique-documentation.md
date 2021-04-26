@@ -43,6 +43,7 @@ sudo apt-get upgrade;
 Logs :  
 /var/log/nginx/error.log  
 etc/nginx/main_error.log  
-logs serveurs :
+  
+logs serveurs :  
 /etc/nginx/b2b_error.log  
 /etc/nginx/www_error.log  
