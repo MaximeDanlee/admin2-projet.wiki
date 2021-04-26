@@ -65,8 +65,10 @@ if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
 <br><br>
 ## Sources Importantes pour le HTTPS
 * https://pentacent.medium.com/nginx-and-lets-encrypt-with-docker-in-less-than-5-minutes-b4b8a60d3a71
-* https://www.cloudbooklet.com/how-to-install-nginx-and-lets-encrypt-with-docker-ubuntu-20-04/
-<br>
-Utiliser la combination des sources pour générer le certificat ssl et activer HTTPS sur nginX.
+* https://www.cloudbooklet.com/how-to-install-nginx-and-lets-encrypt-with-docker-ubuntu-20-04/  
+  
+
+Utiliser la combination des sources pour générer le certificat ssl et activer HTTPS sur nginX.  
+
 ## Pour créer et gérer les permissions de MySQL
 * https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql
