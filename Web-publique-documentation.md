@@ -28,10 +28,13 @@ Rajouter dans le Dockerfile
 
 <pre>
 ------------------------------------------
-location /nom du dossier/ {
+server {
+   server_name "nom du site web";
+   location /nom du dossier/ {
        root   /etc/nginx/html/nom du dossier;
        index  index.html index.htm index.php;
    }
+}
 ------------------------------------------
 </pre>
 
