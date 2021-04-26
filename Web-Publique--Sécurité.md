@@ -37,13 +37,11 @@ mysql> FLUSH PRIVILEGES;
 </pre>
 Ensuite, il faut configurer le site web à n'utiliser que cet utilisateur pour accéder à la base de données (principalement dans la page php du site)
 <pre>
-<?php
 $hostname='172.16.129.10';
 $user = "b2b";
-$password = "<password>";
+$password = "password";
 $database = "example_database";
 $table = "todo_list";
-?>
 </pre>
 
 ### Utilisation de paramètres pour l'accès à la base de données
