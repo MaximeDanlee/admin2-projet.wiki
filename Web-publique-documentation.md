@@ -35,6 +35,10 @@ location /nom du dossier/ {
 ------------------------------------------
 </pre>
 
+##  Mettre à jour:
+sudo apt-get update; 
+sudo apt-get upgrade;
+
 ##  Trouver erreur serveur Nginx:
 Logs : 
 /var/log/nginx/error.log
