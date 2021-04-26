@@ -42,7 +42,10 @@ additional-from-cache no;
 additional-from-auth no;
 </pre>
 
-## Sources
+# Sources
 * https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2
 * https://geekflare.com/dns-security-test/
 * https://www.internetsociety.org/resources/deploy360/2012/step-by-step-how-to-use-a-dnssec-ds-record-to-link-a-registar-to-a-dns-hosting-provider-4/
+
+## Pour mieux comprendre
+* https://www.cloudflare.com/dns/dnssec/how-dnssec-works/
