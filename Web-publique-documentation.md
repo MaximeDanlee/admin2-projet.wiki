@@ -40,7 +40,9 @@ sudo apt-get update;
 sudo apt-get upgrade;
 
 ##  Trouver erreur serveur Nginx:
-Logs : 
-/var/log/nginx/error.log
-/etc/nginx/b2b_error.log
-/etc/nginx/www_error.log
+Logs :  
+/var/log/nginx/error.log  
+etc/nginx/main_error.log  
+logs serveurs :
+/etc/nginx/b2b_error.log  
+/etc/nginx/www_error.log  
