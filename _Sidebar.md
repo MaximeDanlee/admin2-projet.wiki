@@ -10,7 +10,7 @@
 
 **Web Public**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Public)
-* [Configuration]()
+* [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Publique-Configuration)
 * [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-publique-documentation)
 * [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/Web-Publique--S%C3%A9curit%C3%A9)
 
