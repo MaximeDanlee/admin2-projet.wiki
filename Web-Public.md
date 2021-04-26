@@ -5,8 +5,8 @@ Le client "WoodyToys" souhaite avoir un site web vitrine avec l'adresse "www.woo
 ## Besoins techniques
 Le client demande un site web public pour les clients potentiels, un second site web pour ces revendeurs et un réseau interne pour ces employées permettant de gérer l'outil ERP depuis l'entreprise.
 
-* configuration du site www.woodytoys.be
-* configuration du site b2b.woodytoys.be
+* configuration du site b2b.l2-2.ephec-ti.be
+* configuration du site www.l2-2.ephec-ti.be
 * configuration d'un service php pour les pages web
 * création de la bdd
 * configuration de la bdd 
