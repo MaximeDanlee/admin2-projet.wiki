@@ -39,10 +39,10 @@ server {
 </pre>
 
 ##  Mettre à jour:
-sudo apt-get update;   
-sudo apt-get upgrade;  
-service nginx restart;  
-service php7.4-fpm restart;
+* apt-get update;   
+* apt-get upgrade;  
+* service nginx restart;  
+* service php7.4-fpm restart;
 
 ##  Trouver erreur serveur Nginx:
 Logs :  
