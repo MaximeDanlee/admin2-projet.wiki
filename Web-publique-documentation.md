@@ -38,6 +38,8 @@ location /nom du dossier/ {
 ##  Mettre à jour:
 sudo apt-get update;   
 sudo apt-get upgrade;
+service nginx restart
+service 
 
 ##  Trouver erreur serveur Nginx:
 Logs :  
