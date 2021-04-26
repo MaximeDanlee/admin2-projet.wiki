@@ -42,6 +42,14 @@ additional-from-cache no;
 additional-from-auth no;
 </pre>
 
+### Transfert de Zone
+Pour éviter qu'un autre serveur puisse répondre à des requêtes venant de cette zone il faut bloquer le transfert de zone. Bloquer le transfert de zone est fait pour éviter qu'un serveur dns malicieux essaye de rédiriger l'utilisateur vers un site insécure.  
+  
+**Configuration**  
+<pre>
+allow-transfer { none; };
+</pre>
+
 # Sources
 * https://www.digitalocean.com/community/tutorials/how-to-setup-dnssec-on-an-authoritative-bind-dns-server-2
 * https://geekflare.com/dns-security-test/
