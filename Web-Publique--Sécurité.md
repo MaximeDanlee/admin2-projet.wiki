@@ -2,7 +2,7 @@
 ## Potentiels vulnérabilités
 * Écoute des informations échangés entre le client et le serveur,
 * Injection d'SQL à l'aide de formulaires sur le site,
-* Accès au fichiers du site/base de données par des personnes non-authorisés,
+* Accès au fichiers du site/base de données par des personnes non-autorisés,
 * Attaques DDoS.
 
 ## Solutions trouvées
