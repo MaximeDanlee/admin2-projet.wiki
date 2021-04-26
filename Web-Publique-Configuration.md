@@ -13,7 +13,7 @@
 - [x] Création de la base de données ainsi que les utilisateurs
 - [x] Https => voir sécurité
 
-### Lien fichiers de configuration :   
+### Liens fichiers de configuration :   
 [Nginx.conf](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/nginx.conf) => configuration principale des serveurs web  
 [Dockerfile](https://github.com/MaximeDanlee/admin2-projet/blob/main/web%20publique/Dockerfile) => mise en place du serveur nginx  
 [b2b index.php/process.php](https://github.com/MaximeDanlee/admin2-projet/tree/main/web%20publique/B2B) => Page php formulaire  
