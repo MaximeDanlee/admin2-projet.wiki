@@ -72,6 +72,7 @@ source : (https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-n
 * copier les fichiers html / css / ... dans le fichier du site
 * copier le fichier nginx.conf dans le fichier /etc/nginx/nginx.conf
 * création de la base de données
+* Mise en place du service php
 
 * installer et configurer le serveur MySQL
    * mettre/changer mot de passe
