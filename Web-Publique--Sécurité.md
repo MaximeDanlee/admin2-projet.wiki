@@ -27,7 +27,24 @@ ssl_certificate_key /etc/nginx/ssl/live/l2-2.ephec-ti.be/privkey.pem;
 </pre>
 
 ### Utilisateur spécifique pour le serveur web
-Pour augmenter la sécurité au niveau de la abse de données, le serveur web disposera uniquement des droits dont il a besoin. Ces droits seront limités à uniquement la ou les bases de données dont il a besoin ainsi que les action qu'il a besoin de faire.
+Pour augmenter la sécurité au niveau de la abse de données, le serveur web disposera uniquement des droits dont il a besoin. Ces droits seront limités à uniquement la ou les bases de données dont il a besoin ainsi que les action qu'il a besoin de faire.  
+  
+Pour ce faire, il faut d'abord créer un utilistaeur avec mysql spécifiquement pour le site web
+<pre>
+mysql> CREATE USER 'b2b'@'172.16.129.4' IDENTIFIED BY '<password>';
+mysql> GRANT SELECT,INSERT,UPDATE ON example_database.* TO 'b2b'@'172.16.129.4';
+mysql> FLUSH PRIVILEGES;
+</pre>
+Ensuite, il faut configurer le site web à n'utiliser que cet utilisateur pour accéder à la base de données (principalement dans la page php du site)
+<pre>
+<?php
+$hostname='172.16.129.10';
+$user = "b2b";
+$password = "<password>";
+$database = "example_database";
+$table = "todo_list";
+?>
+</pre>
 
 ### Utilisation de paramètres pour l'accès à la base de données
 Dans le but d'éviter des attaques d'injection SQL les accès à la bases de données depuis le back-end se feront à l'aide de paramètres. Ceci est fait grâce à la fonction <pre>bind_params()</pre> présente dans le langage PHP. Cette fonction permet d'ajouter des paramètres à des scripts SQL. De cette façon, l'information du client n'aura aucun effet sur la procédure SQL et l'injection de SQL devient très difficile.<br>**Source**: https://geekflare.com/sql-injection-prevention-php/<br><br>
@@ -53,3 +70,5 @@ if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
 * https://www.cloudbooklet.com/how-to-install-nginx-and-lets-encrypt-with-docker-ubuntu-20-04/
 <br>
 Utiliser la combination des sources pour générer le certificat ssl et activer HTTPS sur nginX.
+## Pour créer et gérer les permissions de MySQL
+* https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql
