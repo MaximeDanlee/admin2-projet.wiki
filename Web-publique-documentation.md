@@ -38,8 +38,8 @@ location /nom du dossier/ {
 ##  Mettre à jour:
 sudo apt-get update;   
 sudo apt-get upgrade;
-service nginx restart
-service 
+service nginx restart;  
+service php7.4-fpm restart;
 
 ##  Trouver erreur serveur Nginx:
 Logs :  
