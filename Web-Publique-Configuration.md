@@ -1,4 +1,24 @@
 # Configuration
+## Organisation
+Les fichiers sont organisés de la façon suivante : 
+
+<pre>
+/
+|
+--etc
+    |
+    --nginx
+         |
+         | --html
+         |    |--B2B
+         |          | --index.php
+         |          | --process.php
+         |    |--wwww
+         |          | --index.html
+         | 
+         | --nginx.conf
+
+</pre>
 
 ### Différent site web :
 * b2b.l2-2.ephec-ti.be
