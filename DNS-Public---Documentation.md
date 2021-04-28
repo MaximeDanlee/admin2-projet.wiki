@@ -35,18 +35,21 @@ Dans ce fichier on retrouvera les différents ressource records que le service b
 
 ## Ajout, modification et suppression
 Dans le cas ou un nouveau serveur doit être ajouté et doit être accessible sur internet, il faut ajouter une ligne dans le fichier "/etc/bind/zones/db.tl2-2.ephec-ti.be". La ligne devra être composée de la façon suivante : 
-* "[NOM DU SERVEUR]  IN  [TYPE D'ADRESSE]  [ADRESSE IP]"
+
+```fichier_de_zone
+[NOM DU SERVEUR]  IN  [TYPE D'ADRESSE]  [ADRESSE IP]"
+```
 
 Si on veut ajouter une zone dont le serveur fait authorité, il suffit d'aller dans le fichier "/etc/bind/named.conf.local" et d'ajouter la zone sous la forme suivante : 
 
-<pre>
+```named.conf.local
 ------------------------------------------
 zone "nom.de.la.zone" {
     type master;
     file "chemin/vers/le/fichier/de/zone";
 };
 ------------------------------------------
-</pre>
+```
 
 Dans le fichier de zone, dans la section SOA on retrouve différents nombres. Ces nombres sont importants pour les serveurs qui utilisent les ressources de ce serveur. Pour les modifier il suffit de les modifier dans le fichier et de redémarrer le processus bind du serveur dns. Ces nombres représentent, dnas l'ordre, les éléments suivants : 
 1. Serial : indique quelle est la verion du fichier de zone,
@@ -62,10 +65,13 @@ Lorsqu'on ajoute, modifie ou supprime quelque chose, il est bien de redémarrer 
 
 ## Mises à jour
 Pour mettre à jour le système, entrez les commandes suivantes : 
-1. systemctl stop named
-2. apt update
-3. apt-get install --only-upgrade bind9
-4. systemctl start named
+
+```bash
+systemctl stop named
+apt update
+apt-get install --only-upgrade bind9
+systemctl start named
+```
 
 Lors d'une mise à jour du fichier de zone, il faut incrémenter le numéro de série de ce fichier. Pour faire cela, il suffit d'incrémenter, dans la section SOA du fichier, le nombre "serial". De cette façon, si d'autres serveurs utilisent les ressource records de ce serveur il seront mise à jour.
 
