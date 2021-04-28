@@ -63,11 +63,27 @@ Lorsqu'on ajoute, modifie ou supprime quelque chose, il est bien de redémarrer 
 ## Mises à jour
 Pour mettre à jour le système, entrez les commandes suivantes : 
 1. systemctl stop named
-2. apt-get update
-3. apt-get upgrade
+2. apt update
+3. apt-get install --only-upgrade bind9
 4. systemctl start named
 
 Lors d'une mise à jour du fichier de zone, il faut incrémenter le numéro de série de ce fichier. Pour faire cela, il suffit d'incrémenter, dans la section SOA du fichier, le nombre "serial". De cette façon, si d'autres serveurs utilisent les ressource records de ce serveur il seront mise à jour.
 
 ## Logs
 Tous les logs du serveur peuvent être retrouvés dans le fichier "/var/lib/bind/bind.log".
+
+## Erreurs fréquentes
+### Accessibilité du serveur
+Une erreure fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutioner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
+
+```text
+listen-on port 53 { any; };
+```
+
+### Fautes de frappe dans la configuration
+La majorité des erreurs viennent des fautes de frappe. Lorsque le service bind9 ne répond mais n'envoit pas de réponse sur la zone, vérifiez que le nom de zone et le fichier de la zone sont bien correctement spécifiés dans le fichier named.conf.local .  
+Si c'est le cas et que vous avez toujours des erreurs, regardez dans le fichier de zone et assurez vous que le nom de zone près de la directive '$ORIGIN' est correctement écrit.  
+  
+Si le service bind9 ne répond pas pour uniquement 1 ou 2 requêtes spécifiques, vérifiez que leur nom dans le fichier zone correspond bien au vrai nom et que il est le même partout.  
+  
+Faites également attention à l'alignement des différents éléments dans le fichier de zone. En effet, un mauvais alignement peut causer une mauvaise interprétation du service bind9 et donc causer des problèmes au niveau des réponses aux requêtes.
