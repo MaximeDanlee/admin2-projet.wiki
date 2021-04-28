@@ -62,6 +62,7 @@ if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
 * https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
 * https://www.howtoforge.com/tips-and-tricks-to-secure-your-nginx-web-server/#prevent-information-disclosure
 * https://certbot.eff.org/lets-encrypt/debianbuster-nginx
+* https://stackoverflow.com/questions/3354242/a-better-approach-than-storing-mysql-password-in-plain-text-in-config-file
 <br><br>
 ## Sources Importantes pour le HTTPS
 * https://pentacent.medium.com/nginx-and-lets-encrypt-with-docker-in-less-than-5-minutes-b4b8a60d3a71
