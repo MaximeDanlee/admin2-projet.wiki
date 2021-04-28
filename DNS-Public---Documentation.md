@@ -12,15 +12,26 @@ Les fichiers sont organisés de la façon suivante :
     --bind
          |
          --named.conf
-         --named.conf.default_zones
          --named.conf.local
          --named.conf.options
          --zones
                |
-               --db.tl2-2.ephec-ti.be
+               --db.l2-2.ephec-ti.be
 </pre>
 
-Les fichiers de configuration se trouvent donc dans le dossier "/etc/bind/" et les fichiers de zones se trouvent dans le dossier "/etc/bind/zones/".
+### Description des fichiers
+
+**named.conf**  
+Ce fichier est le point de connection entre tous les fichiers named.conf.* . Ceci veut dire que tous les fichiers named.conf.* seriont inclus dans ce fichier. Le fichier named.conf est le fichier de configuration principal par défaut de Bind9.  
+  
+**named.conf.local**  
+Ce fichier contient les informations et éventuellement quelques configurations des différents zones gérés par le serveur dns. Dans le cas de ce serveur en question on y retrouve uniquement les informations à propos de la zone l2-2.ephec-ti.be.  
+  
+**named.conf.options**  
+C'est dans ce fichier qu'on va mettre la configuration du service bind9. On y retrouve entre autres quelles machines sont autorisés à faire des requêtes, à quelles requêtes le service peut répondre et si la réponse du service peut contenir des informations supplémentaires.  
+  
+**db.tl2-2.ephec-ti.be**  
+Dans ce fichier on retrouvera les différents ressource records que le service bind utilisera pour répondre aux requêtes dns. Parmi les ressource records on retrouve les différents services de la zone (SOA, MX, NS) et les adresses ip correspondants au différents noms d'hôtes.
 
 ## Ajout, modification et suppression
 Dans le cas ou un nouveau serveur doit être ajouté et doit être accessible sur internet, il faut ajouter une ligne dans le fichier "/etc/bind/zones/db.tl2-2.ephec-ti.be". La ligne devra être composée de la façon suivante : 
