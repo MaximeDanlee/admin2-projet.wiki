@@ -19,6 +19,13 @@ Les fichiers sont organisés de la façon suivante :
 
 </pre>
 
+nginx.conf:  
+Ce fichier permet de mettre en place les différents sites web, indiquer sur quel port écoute le serveur, la location des pages index, les logs du serveur,  
+le nom du serveur, les différentes routes, les clés ssl, ...  
+  
+index.php/html:  
+Ces fichiers sont les pages principales du serveur, la page qui sera lancée en premier.
+
 ## Ajout, modification et suppression
 Dans le cas où il faut ajouter un site internet il faut : 
 Rajouter dans le Dockerfile 
