@@ -56,6 +56,35 @@ nom du serveur (ex: www, b2b, ...)      IN      A	135.125.101.226
 * service nginx restart;  
 * service php7.4-fpm restart;
 
+1. Faire un backup de la config  
+$ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup  
+2. Installer les dépendances  
+$ sudo apt-get install software-properties-common python-software-properties  
+3. Ajouter le référentiel pour la version stable de Nginx  
+$ sudo add-apt-repository ppa:nginx/stable
+4. Maintenant on upgrade
+$ sudo apt-get update
+5. On installe Nginx
+$ sudo apt-get install nginx
+
+Après nginx demande si on veut garder l'ancienne config
+<pre>
+Configuration file '/etc/nginx/nginx.conf'
+ ==> Modified (by you or by a script) since installation.
+ ==> Package distributor has shipped an updated version.
+   What would you like to do about it ?  Your options are:
+    Y or I  : install the package maintainer's version
+    N or O  : keep your currently-installed version
+      D     : show the differences between the versions
+      Z     : start a shell to examine the situation
+ The default action is to keep your current version.
+*** nginx.conf (Y/I/N/O/D/Z) [default=N] ?
+
+</pre>
+Mettre oui
+
+[source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
+
 ##  Trouver erreur serveur Nginx:
 Logs :  
 /var/log/nginx/error.log  
