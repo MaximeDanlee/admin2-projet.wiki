@@ -45,6 +45,11 @@ server {
 ------------------------------------------
 </pre>
 
+<pre>
+nom du servur (ex: www, b2b, ...)      IN      A		135.125.101.226
+</pre> 
+
+
 ##  Mettre à jour:
 * apt-get update;   
 * apt-get upgrade;  
