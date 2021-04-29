@@ -77,7 +77,7 @@ Configuration file '/etc/nginx/nginx.conf'
 *** nginx.conf (Y/I/N/O/D/Z) [default=N] ?
 
 </pre>
-7. Mettre oui  
+7. Mettre oui pour utiliser l'ancienne config
 
 [source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
 
