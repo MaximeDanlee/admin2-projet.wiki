@@ -46,7 +46,7 @@ server {
 </pre>
 
 <pre>
-nom du servur (ex: www, b2b, ...)      IN      A		135.125.101.226
+nom du serveur (ex: www, b2b, ...)      IN      A	135.125.101.226
 </pre> 
 
 
