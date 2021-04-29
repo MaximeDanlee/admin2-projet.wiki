@@ -50,11 +50,7 @@ nom du serveur (ex: www, b2b, ...)      IN      A	135.125.101.226
 </pre> 
 
 
-##  Mettre à jour:
-* apt-get update;   
-* apt-get upgrade;  
-* service nginx restart;  
-* service php7.4-fpm restart;
+##  Mettre à jour Nginx:
 
 1. Faire un backup de la config  
 $ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup  
