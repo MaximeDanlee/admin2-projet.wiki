@@ -82,14 +82,18 @@ Configuration file '/etc/nginx/nginx.conf'
 [source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
 
 ##  Trouver erreur serveur Nginx:
-Logs :  
+### Logs :  
+Il y a différent type de message dans les logs: débogage , info , avis , avertissement , erreur (il s'agit des logs par défaut ), critique , alerte ou émergence .
+Il peut y avoir des logs pour une erreur au lancement du service, un accès interdit, un fichier introuvable, ...
+
+main logs (erreurs en rapport avec les serveurs nginx et les serveurs https) : 
 /var/log/nginx/error.log  
 /etc/nginx/main_error.log  
 
 (exemple: 2021/04/29 13:17:00 [error] 161#161: *433 access forbidden by rule, client: 45.155.205.84, server: l2-2.ephec-ti.be, request: "POST /Autodiscover/Autodiscover.xml HTTP/1.1", host: "135.125.101.226:80")
 
-  
-logs serveurs :  
+
+logs serveurs (erreurs en rapport avec les serveurs b2b et www) :  
 /etc/nginx/b2b_error.log  
 /etc/nginx/www_error.log  
 
