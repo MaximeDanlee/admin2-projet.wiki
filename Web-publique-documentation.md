@@ -61,13 +61,13 @@ $ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
 2. Installer les dépendances  
 $ sudo apt-get install software-properties-common python-software-properties  
 3. Ajouter le référentiel pour la version stable de Nginx  
-$ sudo add-apt-repository ppa:nginx/stable
-4. Maintenant on upgrade
-$ sudo apt-get update
-5. On installe Nginx
-$ sudo apt-get install nginx
+$ sudo add-apt-repository ppa:nginx/stable  
+4. Maintenant on upgrade  
+$ sudo apt-get update  
+5. On installe Nginx  
+$ sudo apt-get install nginx  
 
-Après nginx demande si on veut garder l'ancienne config
+6. Après nginx demande si on veut garder l'ancienne config  
 <pre>
 Configuration file '/etc/nginx/nginx.conf'
  ==> Modified (by you or by a script) since installation.
@@ -81,7 +81,7 @@ Configuration file '/etc/nginx/nginx.conf'
 *** nginx.conf (Y/I/N/O/D/Z) [default=N] ?
 
 </pre>
-Mettre oui
+7. Mettre oui  
 
 [source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
 
