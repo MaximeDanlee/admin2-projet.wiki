@@ -28,10 +28,10 @@ Ces fichiers sont les pages principales du serveur, la page qui sera lancée en 
 
 ## Ajout, modification et suppression
 Dans le cas où il faut ajouter un site internet il faut : 
-Rajouter dans le Dockerfile 
-* la création du dossier qui contiendra les fichiers html, css, ... (RUN mkdir etc/nginx/html/nom du fichier)
-* copier les fichiers html dans le dossier (COPY ./nom du fichier/index.html /etc/nginx/html/nom du fichier/index.html)
+* Créer le dossier qui contiendra les fichiers html, css, ... (mkdir etc/nginx/html/nom du fichier)
+* Placer les fichiers html dans le dossier (/etc/nginx/html/nom du fichier/index.html)
 * rajouter un serveur dans le fichier etc/nginx/nginx.conf
+* rajouter un RR dans le serveur dns
 
 <pre>
 ------------------------------------------
