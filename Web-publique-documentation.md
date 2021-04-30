@@ -100,10 +100,10 @@ logs serveurs (erreurs en rapport avec les serveurs b2b et www) :
 (exemple : 2021/04/29 12:08:10 [error] 155#155: *414 "/etc/nginx/html/www/owa/index.html" is not found (2: No such file or directory), client: 139.162.231.247, server: wwww.l2-2.ephec-ti.be, request: "GET /owa/ HTTP/1.1", host: "135.125.101.226"
 2021/04/29 13:16:59 [error] 161#161: *422 open() "/etc/nginx/html/www/solr/admin/info/system" failed (2: No such file or directory), client: 45.155.205.84, server: wwww.l2-2.ephec-ti.be, request: "GET /solr/admin/info/system?wt=json HTTP/1.1", host: "135.125.101.226", referrer: "http://135.125.101.226:80/solr/admin/info/system?wt=json")
 
-##  Erreurs fréquentes
+##  Erreurs fréquentes  
 1. Oublie du lancement du service Nginx  
-  Solution: service nginx restart
-2. Oublie du lancement du service Php
-  Solution: service php7.4-fpm restart
-3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)
- Solution: vi nginx.conf => modification du fichier
+  Solution: service nginx restart  
+2. Oublie du lancement du service Php  
+  Solution: service php7.4-fpm restart  
+3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)  
+ Solution: vi nginx.conf => modification du fichier  
