@@ -124,12 +124,25 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
   "named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern"
 
 4. Lancer un navigateur et taper www.woodytoys.intern/
-5. Vérifier d'abord que tous les services sont lancés (voir commandes démarrage de service)
-5.1 Ensuite vérifier les logs
-Logs :
-- /var/log/nginx 
-- /var/log/php
+5. Vérifier d'abord que tous les services sont lancés (voir commandes démarrage de service)  
+5.1 Ensuite vérifier les logs  
+Logs :    
+- /var/log/nginx  
+- /var/log/php  
 - /var/log/mysql  
+
+logs nginx:  
+
+Il y a différent type de message dans les logs: débogage , info , avis , avertissement , erreur (il s'agit des logs par défaut ), critique , alerte ou émergence . Il peut y avoir des logs pour une erreur au lancement du service, un accès interdit, un fichier introuvable, ...  
+ 
+main logs (erreurs en rapport avec les serveurs nginx et les serveurs https) :
+/var/log/nginx/error.log  
+/etc/nginx/main_error.log  
+
+logs serveurs (erreurs en rapport avec les serveurs b2b et www) :  
+/etc/nginx/error.log  
+
+
 Pour le serveur Mysql :  
 Vérifier que vous autorisez les connexions à distance dans le fichier ("/etc/mysql/mysql.conf.d/mysqld.cnf", bind adress : 0.0.0.0)  
 Pour le serveur nginx:   
