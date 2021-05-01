@@ -84,18 +84,18 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 
 ## Test des services commandes :
 ### Résolveur:
-- named-checkconf /etc/bind/named.conf
+- named-checkconf /etc/bind/named.conf  
   Permet de vérifier le fichier named.conf  
 ### SOA:
-- named-checkconf /etc/bind/named.conf
+- named-checkconf /etc/bind/named.conf  
   Permet de vérifier le fichier named.conf  
-- named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern  
+- named-checkzone woodytoys.intern /etc/bind/master/woodytoys.intern   
   Permet de vérifier le fichier de zone  
 ### Web:
-- nginx -t
-  permet de vérifier l'état du service nginx  
-- php-fpm7.4 -t 
-  permet de vérifier l'état du service nginx  
+- nginx -t  
+  permet de vérifier l'état du service nginx   
+- php-fpm7.4 -t  
+  permet de vérifier l'état du service nginx    
   
 ## Démarrage des services , commandes : 
 ### Résolveur:
