@@ -148,3 +148,16 @@ Vérifier que vous autorisez les connexions à distance dans le fichier ("/etc/m
 Pour le serveur nginx:   
 Vérifier le fichier "/etc/nginx/nginx.conf"  
 
+##  Erreurs fréquentes  
+1. Oubli du lancement du service Nginx  
+  Solution: service nginx restart  
+2. Oubli du lancement du service Php  
+  Solution: service php7.4-fpm restart  
+3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)  
+ Solution: vi nginx.conf => modification du fichier 
+
+Autre erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
+
+```text
+listen-on port 53 { any; };
+```
