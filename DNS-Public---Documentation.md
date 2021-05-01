@@ -80,7 +80,7 @@ Tous les logs du serveur peuvent être retrouvés dans le fichier "/var/lib/bind
 
 ## Erreurs fréquentes
 ### Accessibilité du serveur
-Une erreure fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutioner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
+Une erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
 
 ```text
 listen-on port 53 { any; };
