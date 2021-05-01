@@ -64,7 +64,7 @@ Dans le cas où il faut ajouter un site internet il faut :
 * Créer le dossier qui contiendra les fichiers html, css, ... (mkdir etc/nginx/html/nom du fichier)
 * Placer les fichiers html dans le dossier (/etc/nginx/html/nom du fichier/index.html)
 * rajouter un serveur dans le fichier etc/nginx/nginx.conf
-* rajouter un RR dans le serveur dns
+* rajouter un RR dans le soa
 
 <pre>
 ------------------------------------------
@@ -79,7 +79,7 @@ server {
 </pre>
 
 <pre>
-nom du serveur (ex: www, b2b, ...)      IN      A	135.125.101.226
+nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 </pre> 
 
 ## Test des services commandes :
