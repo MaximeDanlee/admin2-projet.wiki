@@ -1,4 +1,8 @@
-# Test des services commandes :
+# Documentation
+
+
+
+## Test des services commandes :
 ### Résolveur:
 - named-checkconf /etc/bind/named.conf
   Permet de vérifier le fichier named.conf  
@@ -13,7 +17,7 @@
 - php-fpm7.4 -t 
   permet de vérifier l'état du service nginx  
   
-# Démarrage des services , commandes : 
+## Démarrage des services , commandes : 
 ### Résolveur:
 - named -c /etc/bind/named.conf -g 
 ### SOA:
@@ -24,14 +28,14 @@
 ### Mysql : 
 - service mysql start
 
-# Ajout d'un nouvelle utilisateur Mysql :
+## Ajout d'un nouvelle utilisateur Mysql :
 - CREATE USER 'example_user'@'adresse_ip_user' IDENTIFIED WITH mysql_native_password BY 'password';
 - GRANT ALL ON example_database.* TO 'example_user'@'adresse_ip_user';
 
-# Ajout d'une nouvelle page Web : 
+## Ajout d'une nouvelle page Web : 
 - Copier/coller dans le répertoire du site "/etc/nginx/html/nom_du_site/"
 
-# Troubleshooting
+## Troubleshooting
 1. D'abord vérifier si l'on peut ping chaque serveur avec la commande **ping**.
 2. Tester la commande "dig www.woodytoys.intern" avec l'host
 3. Si cela ne fonctionne pas test la commande dig @172.16.128.2 www.woodytoys.intern"  
