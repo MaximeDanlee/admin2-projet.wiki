@@ -32,6 +32,7 @@ Dans le cas où il faut ajouter un site internet il faut :
 * Placer les fichiers html dans le dossier (/etc/nginx/html/nom du fichier/index.html)
 * rajouter un serveur dans le fichier etc/nginx/nginx.conf
 * rajouter un RR dans le serveur dns
+* ajouter un nouvel utilisateur dans la base de données
 
 <pre>
 ------------------------------------------
@@ -49,6 +50,9 @@ server {
 nom du serveur (ex: www, b2b, ...)      IN      A	135.125.101.226
 </pre> 
 
+### Ajout d'un nouvelle utilisateur Mysql :
+- CREATE USER 'example_user'@'adresse_ip_user' IDENTIFIED WITH mysql_native_password BY 'password';
+- GRANT ALL ON example_database.* TO 'example_user'@'adresse_ip_user';
 
 ##  Mettre à jour Nginx:
 
