@@ -1,1 +1,1 @@
-test
+les configurations sont <href https://github.com/MaximeDanlee/admin2-projet/tree/main/mail>ici </href>
