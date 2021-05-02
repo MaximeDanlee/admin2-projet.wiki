@@ -1,4 +1,4 @@
-Les configurations sont https://github.com/MaximeDanlee/admin2-projet/tree/main/mail
+Les configurations: https://github.com/MaximeDanlee/admin2-projet/tree/main/mail
 
 ## Etat d'avancement
 
