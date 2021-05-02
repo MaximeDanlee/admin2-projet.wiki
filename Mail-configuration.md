@@ -1,1 +1,1 @@
-Les configurations sont <href https://github.com/MaximeDanlee/admin2-projet/tree/main/mail>
+Les configurations sont https://github.com/MaximeDanlee/admin2-projet/tree/main/mail
