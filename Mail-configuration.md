@@ -2,7 +2,7 @@ Les configurations sont https://github.com/MaximeDanlee/admin2-projet/tree/main/
 
 ## Etat d'avancement
 
-[x] - configuration dovecot.conf
+- [x] configuration dovecot.conf
 [x] - configuration auth
 [x] - configuration mail
 [x] - configuration master
