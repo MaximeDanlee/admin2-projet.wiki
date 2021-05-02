@@ -9,8 +9,6 @@ Les configurations sont https://github.com/MaximeDanlee/admin2-projet/tree/main/
 - [] configuration ssl
 - [] serveur SMTP
 - [] Configurer le SOA externe pour les mails
-
-
 - [] L’adresse contact@wtX.ephec-ti.be existe
 - [] adresses mails pour les employés
 - [] adresses sont consultables depuis le serveur
