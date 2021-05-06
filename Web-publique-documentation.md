@@ -105,6 +105,13 @@ logs serveurs (erreurs en rapport avec les serveurs b2b et www) :
 2021/04/29 13:16:59 [error] 161#161: *422 open() "/etc/nginx/html/www/solr/admin/info/system" failed (2: No such file or directory), client: 45.155.205.84, server: wwww.l2-2.ephec-ti.be, request: "GET /solr/admin/info/system?wt=json HTTP/1.1", host: "135.125.101.226", referrer: "http://135.125.101.226:80/solr/admin/info/system?wt=json")
 
 ##  Erreurs fréquentes  
+Il est possible que vous n'arriviez pas à vous connecter au site web  
+exemple: Failed to connect to erp.woodytoys.intern port 80: Connection refused
+
+vérifier si tous les services sont lancés
+* service --status-all  
+
+Solution :  
 1. Oubli du lancement du service Nginx  
   Solution: service nginx restart  
 2. Oubli du lancement du service Php  
