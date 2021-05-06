@@ -204,12 +204,30 @@ logs de php :
 
 ##  Erreurs fréquentes  
 ### Nginx :
+Il est possible que vous n'arriviez pas à vous connecter au site web  
+exemple: Failed to connect to https://b2b.l2-2.ephec-ti.be/ port 443: Connection refused
+
+vérifier si tous les services sont lancés
+* service --status-all  
+
+Solution : 
 1. Oubli du lancement du service Nginx  
   Solution: service nginx restart  
 2. Oubli du lancement du service Php  
   Solution: service php7.4-fpm restart  
 3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)  
  Solution: vi nginx.conf => modification du fichier 
+<pre>
+------------------------------------------
+server {
+   server_name "nom du site web";
+   location /nom du dossier/ {
+       root   /etc/nginx/html/nom du dossier;
+       index  index.html index.htm index.php;
+   }
+}
+------------------------------------------
+</pre>
 
 Dans le navigateur, nous pouvons rencontrer l'erreur **404 Not Found**, il se peut qu'il y ait un problème avec le fichier de configuration. Pour vérifier cela, il faut ouvrir le fichier nginx.conf et vérifiez si le site utilise le chemin correct pour le dossier racine. Par example:
 
