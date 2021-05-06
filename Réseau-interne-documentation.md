@@ -164,7 +164,7 @@ Configuration file '/etc/nginx/nginx.conf'
 ## Troubleshooting
 1. D'abord vérifier si l'on peut ping chaque serveur avec la commande **ping**.
 2. Tester la commande "dig www.woodytoys.intern" avec l'host
-3. Si cela ne fonctionne pas test la commande dig @172.16.128.2 www.woodytoys.intern"  
+3. Si cela ne fonctionne pas, tester la commande dig @172.16.128.2 www.woodytoys.intern"  
 3.1 Si cela fonctionne le problème vient du résolveur, il faut donc vérifier les forwards du résolveur avec la commande:  
   "named-checkconf /etc/bind/named.conf"   
 3.2 Si cela fonctionne pas le problème vient du SOA, il faut donc vérifier le named.conf et le fichier de zone avec les commandes:   
@@ -174,27 +174,18 @@ Configuration file '/etc/nginx/nginx.conf'
 4. Lancer un navigateur et taper www.woodytoys.intern/
 5. Vérifier d'abord que tous les services sont lancés (voir commandes démarrage de service)  
 5.1 Ensuite vérifier les logs  
-Logs :    
-- /var/log/nginx  
-- /var/log/php  
-- /var/log/mysql  
-
-logs nginx:  
 
 Il y a différent type de message dans les logs: débogage , info , avis , avertissement , erreur (il s'agit des logs par défaut ), critique , alerte ou émergence . Il peut y avoir des logs pour une erreur au lancement du service, un accès interdit, un fichier introuvable, ...  
- 
-main logs (erreurs en rapport avec les serveurs nginx et les serveurs https) :
-/var/log/nginx/error.log  
-/etc/nginx/main_error.log  
 
-logs serveurs (erreurs en rapport avec les serveurs b2b et www) :  
-/etc/nginx/error.log  
-
-
+### Fichiers à vérifier : 
 Pour le serveur Mysql :  
 Vérifier que vous autorisez les connexions à distance dans le fichier ("/etc/mysql/mysql.conf.d/mysqld.cnf", bind adress : 0.0.0.0)  
+
 Pour le serveur nginx:   
 Vérifier le fichier "/etc/nginx/nginx.conf"  
+
+Pour le SOA et résolveur: 
+vérifier le fichier "/etc/bind/named.conf" et le fichier de zone pour le SOA.
 
 ## Logs: 
 Logs de bind :  
@@ -204,6 +195,12 @@ logs de nginx:
 * /var/log/nginx  
 * /etc/nginx/main_error.log
 * /etc/nginx/error.log
+
+Logs de Mysql: 
+* /var/log/mysql
+
+logs de php : 
+* /var/log/php
 
 ##  Erreurs fréquentes  
 ### Nginx :
