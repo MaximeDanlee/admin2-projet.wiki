@@ -216,7 +216,8 @@ Solution :
 2. Oubli du lancement du service Php  
   Solution: service php7.4-fpm restart  
 3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)  
- Solution: vi nginx.conf => modification du fichier 
+ Solution: vi nginx.conf => modification du fichier  
+Dans le navigateur, nous pouvons rencontrer l'erreur **404 Not Found**, il se peut qu'il y ait un problème avec le fichier de configuration. Pour vérifier cela, il faut ouvrir le fichier nginx.conf et vérifiez si le site utilise le chemin correct pour le dossier racine.
 <pre>
 ------------------------------------------
 server {
@@ -228,10 +229,6 @@ server {
 }
 ------------------------------------------
 </pre>
-
-Dans le navigateur, nous pouvons rencontrer l'erreur **404 Not Found**, il se peut qu'il y ait un problème avec le fichier de configuration. Pour vérifier cela, il faut ouvrir le fichier nginx.conf et vérifiez si le site utilise le chemin correct pour le dossier racine. Par example:
-
-location / { root /etc/nginx/html/nomdusite; }
 
 NGINX donne **error 500** lorsqu'il y a une erreur côté serveur qui empêche NGINX de renvoyer une réponse correcte. Cela peut être dû à de nombreuses raisons différentes telles qu'un script défectueux, des fichiers manquants référencés par le code, des autorisations de fichier inadéquates, etc. Le mieux pour résoudre ce problème est de redémarrer le service, si ça ne va toujours pas il faut aller voir les logs nginx (/var/log/nginx)
 
