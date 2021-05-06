@@ -111,3 +111,10 @@ logs serveurs (erreurs en rapport avec les serveurs b2b et www) :
   Solution: service php7.4-fpm restart  
 3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)  
  Solution: vi nginx.conf => modification du fichier  
+
+Dans le navigateur, nous pouvons rencontrer l'erreur 404 Not Found,  il se peut qu'il y ait un problème avec le fichier de configuration. Pour vérifier cela, il faut ouvrir le fichier nginx.conf et vérifiez si le site utilise le chemin correct pour le dossier racine. Par example:
+
+location / {
+    root /etc/nginx/html/yourwebsite;
+}
+
