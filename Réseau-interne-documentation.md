@@ -206,6 +206,7 @@ logs de nginx:
 * /etc/nginx/error.log
 
 ##  Erreurs fréquentes  
+### Nginx :
 1. Oubli du lancement du service Nginx  
   Solution: service nginx restart  
 2. Oubli du lancement du service Php  
@@ -213,6 +214,13 @@ logs de nginx:
 3. Faute de frappe dans le fichier nginx.conf (pour la location des fichiers index ou le nom du serveur)  
  Solution: vi nginx.conf => modification du fichier 
 
+Dans le navigateur, nous pouvons rencontrer l'erreur **404 Not Found**, il se peut qu'il y ait un problème avec le fichier de configuration. Pour vérifier cela, il faut ouvrir le fichier nginx.conf et vérifiez si le site utilise le chemin correct pour le dossier racine. Par example:
+
+location / { root /etc/nginx/html/yourwebsite; }
+
+NGINX donne **error 500** lorsqu'il y a une erreur côté serveur qui empêche NGINX de renvoyer une réponse correcte. Cela peut être dû à de nombreuses raisons différentes telles qu'un script défectueux, des fichiers manquants référencés par le code, des autorisations de fichier inadéquates, etc. Le mieux pour résoudre ce problème est de redémarrer le service, si ça ne va toujours pas il faut aller voir les logs nginx (/var/log/nginx)
+
+### Bind: 
 Autre erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
 
 ```text
