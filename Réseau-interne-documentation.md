@@ -88,7 +88,7 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 - GRANT ALL ON example_database.* TO 'example_user'@'adresse_ip_user';
 
 ### Ajout d'un nouveau poste utilisateur :
-Mise en place du serveur dns pour le nouveau poste:
+Mise en place du serveur dns pour le nouveau poste:  
 --dns 172.16.128.3
 
 ## Mise à jour de bind
