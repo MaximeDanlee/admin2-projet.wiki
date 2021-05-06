@@ -91,7 +91,19 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 Mise en place du serveur dns pour le nouveau poste:
 --dns 172.16.128.3
 
-##  Mettre à jour Nginx:
+## Mise à jour de bind
+Pour mettre à jour le système, entrez les commandes suivantes : 
+
+```bash
+systemctl stop named
+apt update
+apt-get install --only-upgrade bind9
+systemctl start named
+```
+
+Lors d'une mise à jour du fichier de zone, il faut incrémenter le numéro de série de ce fichier. Pour faire cela, il suffit d'incrémenter, dans la section SOA du fichier, le nombre "serial". De cette façon, si d'autres serveurs utilisent les ressource records de ce serveur il seront mise à jour.
+
+## Mise à jour de Nginx:
 
 1. Faire un backup de la config  
 $ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup  
