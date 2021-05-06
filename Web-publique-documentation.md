@@ -106,7 +106,7 @@ logs serveurs (erreurs en rapport avec les serveurs b2b et www) :
 
 ##  Erreurs fréquentes  
 Il est possible que vous n'arriviez pas à vous connecter au site web  
-exemple: Failed to connect to erp.woodytoys.intern port 80: Connection refused
+exemple: Failed to connect to https://b2b.l2-2.ephec-ti.be/ port 443: Connection refused
 
 vérifier si tous les services sont lancés
 * service --status-all  
