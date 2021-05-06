@@ -91,6 +91,38 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 Mise en place du serveur dns pour le nouveau poste:
 --dns 172.16.128.3
 
+##  Mettre à jour Nginx:
+
+1. Faire un backup de la config  
+$ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup  
+2. Installer les dépendances  
+$ sudo apt-get install software-properties-common python-software-properties  
+3. Ajouter le référentiel pour la version stable de Nginx  
+$ sudo add-apt-repository ppa:nginx/stable  
+4. Maintenant on upgrade  
+$ sudo apt-get update  
+5. On installe Nginx  
+$ sudo apt-get install nginx  
+
+6. Après nginx demande si on veut garder l'ancienne config  
+<pre>
+Configuration file '/etc/nginx/nginx.conf'
+ ==> Modified (by you or by a script) since installation.
+ ==> Package distributor has shipped an updated version.
+   What would you like to do about it ?  Your options are:
+    Y or I  : install the package maintainer's version
+    N or O  : keep your currently-installed version
+      D     : show the differences between the versions
+      Z     : start a shell to examine the situation
+ The default action is to keep your current version.
+*** nginx.conf (Y/I/N/O/D/Z) [default=N] ?
+
+</pre>
+7. Mettre oui pour utiliser l'ancienne config
+
+[source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
+
+
 ## Test des services commandes :
 ### Résolveur:
 - named-checkconf /etc/bind/named.conf  
