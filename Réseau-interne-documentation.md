@@ -196,6 +196,15 @@ Vérifier que vous autorisez les connexions à distance dans le fichier ("/etc/m
 Pour le serveur nginx:   
 Vérifier le fichier "/etc/nginx/nginx.conf"  
 
+## Logs: 
+Logs de bind :  
+* "/var/lib/bind/bind.log"  
+  
+logs de nginx: 
+* /var/log/nginx  
+* /etc/nginx/main_error.log
+* /etc/nginx/error.log
+
 ##  Erreurs fréquentes  
 1. Oubli du lancement du service Nginx  
   Solution: service nginx restart  
