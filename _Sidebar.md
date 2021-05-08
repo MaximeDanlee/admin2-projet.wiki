@@ -25,3 +25,9 @@
 * [Configuration]()
 * [Documentation]()
 * [Securité]()
+
+**Prototype**
+* [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Prototype)
+* [Configuration]()
+* [Documentation]()
+* [Securité]()
