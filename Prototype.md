@@ -44,3 +44,8 @@ Ce réseau a été découpé pour permettre une meilleure gestion d'accès au di
 ## Prototype
 **!!! Attention !!!** le réseau commerciaux, comptabilité, atelier, ainsi que des utilisateurs supplémentaires ne s'y trouve pas car un version premium de Lucidchart est nécessaire pour rajouter de nouveaux éléments.
 ![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/schema_prototype.png)
+
+### Explication: 
+Dans le vps 5 réseaux vont être créés:  
+**Le réseau interne** pour l'erp, le soa de la zone, le résolveur et la base de données. Tous ces services ont une adresse ip 172.16.128. et un port uniquement ouvert sur docker, pas sur le vps.  
+**Le réseau public (DMZ) ** pour le web public, le mail, le VOIP, le ns, le service php pour le web et le certbot pour _https_. Tous ces services ont une adresse ip 172.16.129. La base de données s'y trouve aussi avec une deuxième adresse ip 172.16.129.10 pour que le site b2b.l2-2.ephe-ti.be ait accès à la base de données.
