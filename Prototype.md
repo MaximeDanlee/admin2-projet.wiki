@@ -20,7 +20,10 @@ Tous les services sont représentés sur le vps de Miguel Antoons car une seule 
 > bdd : 172.16.128.10  
   
 **Réseau-local** : 172.16.0.0/17   
-> 
+> Direction : 172.16.1.0/24  
+> Commerciaux : 172.16.2.0/24  
+> Comptabilité : 172.16.3.0/24  
+> Atelier : 172.16.4.0/24  
 
 
 ### Zone DMZ, tl2-2.ephec-ti.be.
