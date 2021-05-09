@@ -1,4 +1,21 @@
-# Analyse du prototype 
+# Analyse du prototype
+ 
+### VPS 
+Tous les services sont représentés sur le vps de Miguel Antoons car une seule adresse ip publique doit être utilisée.
+* vps-90d0e21e.vps.ovh.net
+* 135.125.101.226
+
+**Subnet : **
+DMZ : 172.16.129.0/24  
+> ns : 172.16.129.1:53
+> mail : 712.16.129.2:587
+> www : 172.16.129.4:443
+> b2b : 172.16.129.4:443
+> Voip : 172.16.129.5:5060
+Réseau-interne : 172.16.128.0/24  
+Réseau-local : 172.16.0.0/17  
+> 
+
 
 ### Zone DMZ, tl2-2.ephec-ti.be.
 La zone DMZ est installé dans un réseau différent du reste, un réseau qui est accessible directement depuis internet. Ceci a été décidé dans le but de protéger les réseaux internes de toute communication venant de l'extérieur. De cette façon, tous les services qui doivent être accessible depuis internet  seront placés dans ce réseau. On retrouvera donc les services suivants dans la zone DMZ : DNS, web, Mail et voip.
