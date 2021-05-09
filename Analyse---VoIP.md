@@ -23,9 +23,9 @@ Pour ce faire, plusieurs logiciels se présentent tels que **Asterisk**, **Elast
 | **Application Mobile**|Android - _oui_<br>IOS - _prévu_|Android - _oui_<br>IOS - _oui_|Android - _oui_<br>IOS - _oui_|
 | **Interface Graphique en-ligne** |oui|oui|oui|
 | **Réputation** |Très bonne, connu comme la solution par défaut pour le VoIP. Très capable|Réputé pour être un logiciel avec plein de fonctionnalités et diponibilité large d'intégration avec d'autres applications (office365, ...)|Logiciel simple et fléxible pour tout type s d'entreprise. Permet de s'intégrer avec plein d'autres logiciels (office365, Google Workspace, Slack, ...). Utilisé par des grandes marques tels que Orange, BMW, ...|
-| **Popularité** | | | |
-| **Documentation** | | | |
-| **Aide en Ligne** | | | |
+| **Popularité** |Très populaire, selon leur site : 2000000 téléchargements chaque année, 1000000 serveurs actifs avec Asterisk|Pas très connu, mais grandit pas à pas|Populaire auprès des grandes sociétés tels que BMW, Orange, Canal+, ...|
+| **Documentation** |Documentation très complète sur leur site|Documentation assez limitée mais disponible sur leur site|Documentation très complète avec tutoriels|
+| **Aide en Ligne** |Aide en ligne riche puisque c'est un logiciel open source t il y a donc une grande communauté|Aide en ligne limité à cause de la popularité limitée|Aide en ligne faite par eu même riche. Communauté limité. Callcenter disponible pour leurs clients 24h/7jours|
 
 ## Sources
 * http://asteriskmobile.com/#
@@ -36,4 +36,6 @@ Pour ce faire, plusieurs logiciels se présentent tels que **Asterisk**, **Elast
 * https://reviews.financesonline.com/p/asterisk/
 * https://community.spiceworks.com/products/46692-elastix
 * https://sourceforge.net/projects/elastix/
-* https://www.ringcentral.com/office/plansandpricing.html
+* https://www.ringcentral.com/
+* https://en.wikipedia.org/wiki/Elastix
+* https://developers.ringcentral.com/
