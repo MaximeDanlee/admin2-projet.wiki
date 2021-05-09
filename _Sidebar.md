@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/MaximeDanlee/admin2-projet/wiki)
+* [Schéma](https://github.com/MaximeDanlee/admin2-projet/wiki)
 
 **DNS Public**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public)
