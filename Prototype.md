@@ -5,8 +5,8 @@ Tous les services sont représentés sur le vps de Miguel Antoons car une seule 
 * vps-90d0e21e.vps.ovh.net
 * 135.125.101.226
 
-**Subnet : **
-DMZ : 172.16.129.0/24  
+### Subnet : 
+**DMZ** : 172.16.129.0/24  
 > ns : 172.16.129.1:53
 > mail : 712.16.129.2:587
 > www : 172.16.129.4:443
