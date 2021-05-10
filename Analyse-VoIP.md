@@ -51,3 +51,4 @@ Pour limiter les coûts pour la société Woodytoys, ensemble avec la direction 
 * https://www.ringcentral.com/
 * https://en.wikipedia.org/wiki/Elastix
 * https://developers.ringcentral.com/
+* https://en.teknikmark.com/1680-installing-and-configuring-asterisk-telephony-in-linux-ubuntu
