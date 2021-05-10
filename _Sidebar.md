@@ -27,7 +27,7 @@
 * [Securité]()
 
 **VoIP**
-* [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Analyse---VoIP)
+* [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Analyse-VoIP)
 * [Configuration]()
 * [Documentation]()
 * [Securité]()
