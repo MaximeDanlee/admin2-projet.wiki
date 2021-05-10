@@ -27,6 +27,18 @@ Pour ce faire, plusieurs logiciels se présentent tels que **Asterisk**, **Elast
 | **Documentation** |Documentation très complète sur leur site|Documentation assez limitée mais disponible sur leur site|Documentation très complète avec tutoriels|
 | **Aide en Ligne** |Aide en ligne riche puisque c'est un logiciel open source t il y a donc une grande communauté|Aide en ligne limité à cause de la popularité limitée|Aide en ligne faite par eu même riche. Communauté limité. Callcenter disponible pour leurs clients 24h/7jours|
 
+### Choix Final
+Pour limiter les coûts pour la société Woodytoys, ensemble avec la direction nous avons opté pour le logiciel _Asterisk_. C'est une solution simple qui permet de configurer gratuitement et entièrement un serveur VoIP en fonction de ses besoins. De plus, étant très populaire, Asterisk propose beaucoup d'aide en ligne, ce qui est un très grand avantage lors de la configuration du serveur. Enfin, _Asterisk_ est un logiciel réputé pour sa fiabilité et sa facilité de configuration dans le domaine du VoIP.
+
+## Étapes de Configuration
+* Ajout d'un serveur dans la zone DMZ,
+* Installation d'Asterisk sur le serveur VoIP,
+* Configuration d'Asterisk pour un serveur VoIP basique mais fonctionelle,
+* Création d'un plan d'adressage pour la société Woodytoys,
+* Mise en Oeuvre du plan d'adressage sur Asterisk,
+* Gestion des droits pour les différents départments sur Asterisk.
+
+
 ## Sources
 * http://asteriskmobile.com/#
 * https://www.asterisk.org/
