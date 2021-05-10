@@ -48,7 +48,18 @@ $table = "todo_list";
 **Mots de Passe**  
   
 
-Pour éviter d'exposer le mot de passe de la base de données sur github, au lieu de mettre le mot de passe directement dans le fichier _process.php_ on l'extrait d'un fichier _mysql.ini_. Ce fichier ne sera bien évidemment pas push sur le GitHub, mais sera simplement écrit directement sur le serveur. De cette façon, l'interpréteur php va extraire le mot de passe de se fichier et le mot de passe ne sera ni accessible depuis GitHub, ni accessible lorsque, en cas d'erreur le serveur commence à publier des fichier php.
+Pour éviter d'exposer le mot de passe de la base de données sur github, au lieu de mettre le mot de passe directement dans le fichier _process.php_ on l'extrait d'un fichier _mysql.ini_. Ce fichier ne sera bien évidemment pas push sur le GitHub, mais sera simplement écrit directement sur le serveur. De cette façon, l'interpréteur php va extraire le mot de passe de se fichier et le mot de passe ne sera ni accessible depuis GitHub, ni accessible lorsque, en cas d'erreur le serveur commence à publier des fichier php.  
+´´´php
+        
+	// parse mysql.ini for creditials
+	$mysql_config = parse_ini_file('mysql.ini');
+
+	//mysql credentials
+	$mysql_host = $mysql_config['host'];
+	$mysql_username = $mysql_config['username'];
+	$mysql_password = $mysql_config['password'];
+	$mysql_database = $mysql_config['database'];
+´´´
 
 ### Utilisation de paramètres pour l'accès à la base de données
 Dans le but d'éviter des attaques d'injection SQL les accès à la bases de données depuis le back-end se feront à l'aide de paramètres. Ceci est fait grâce à la fonction <pre>bind_params()</pre> présente dans le langage PHP. Cette fonction permet d'ajouter des paramètres à des scripts SQL. De cette façon, l'information du client n'aura aucun effet sur la procédure SQL et l'injection de SQL devient très difficile.<br>**Source**: https://geekflare.com/sql-injection-prevention-php/<br><br>
