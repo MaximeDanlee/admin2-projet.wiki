@@ -97,7 +97,7 @@ nameserver 172.16.128.3
 options ndots:0
 ```
 
-## Mise à jour de bind
+## Mise à jour de bind (résolveur, soa)
 Pour mettre à jour le système, entrez les commandes suivantes : 
 
 ```bash
