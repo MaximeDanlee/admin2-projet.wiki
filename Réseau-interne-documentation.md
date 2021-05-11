@@ -65,7 +65,7 @@ Dans le cas où il faut ajouter un site internet il faut :
 * Placer les fichiers html dans le dossier (/etc/nginx/html/nom du fichier/index.html)
 * rajouter un serveur dans le fichier etc/nginx/nginx.conf
 * rajouter un RR dans le soa
-* Créer un nouvel utilisateur dans la base de données
+* Créer un nouvel utilisateur dans la base de données (si des permissions spécifiques veulent être appliquées sur le nouveau site web)
 
 <pre>
 ------------------------------------------
@@ -89,7 +89,13 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 
 ### Ajout d'un nouveau poste utilisateur :
 Mise en place du serveur dns pour le nouveau poste:  
---dns 172.16.128.3
+- Aller dans le fichier /etc/resolv.conf
+- ensuite remplacer après nameserver l'adresse ip local par l'adresse ip du dns.
+```bash
+search openstacklocal
+nameserver 172.16.128.3
+options ndots:0
+```
 
 ## Mise à jour de bind
 Pour mettre à jour le système, entrez les commandes suivantes : 
