@@ -245,8 +245,15 @@ server {
 NGINX donne **error 500** lorsqu'il y a une erreur côté serveur qui empêche NGINX de renvoyer une réponse correcte. Cela peut être dû à de nombreuses raisons différentes telles qu'un script défectueux, des fichiers manquants référencés par le code, des autorisations de fichier inadéquates, etc. Le mieux pour résoudre ce problème est de redémarrer le service, si ça ne va toujours pas il faut aller voir les logs nginx (/var/log/nginx)
 
 ### Bind: 
-Autre erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
+Erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne (error :  connection timed out; no servers could be reached
+). Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
 
 ```text
 listen-on port 53 { any; };
+```
+Autre erreur fréquente est l'oubli d'autoriser le réseau à faire une requête dans le serveur ( error : REFUSED). Pour solutionner cette erreur il faut ajouter l'adresse ip du réseau dans le fichier named.conf.options : 
+```text
+allow-query {
+        	172.16.0.0/16;
+        };
 ```
