@@ -140,6 +140,11 @@ Configuration file '/etc/nginx/nginx.conf'
 
 [source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
 
+## Mise à jour des postes utilisateurs:
+1. Ouvrez un Terminal.
+2. Entrez ensuite la commande suivante : sudo apt update. Entrez votre mot de passe utilisateur et validez.
+3. Pour commencer la mise à jour de votre système Ubuntu, rentrez ensuite la commande sudo apt upgrade.
+4. Une confirmation peut être nécessaire pour le téléchargement des nouveaux paquets. Appuyez sur la touche “o” de votre clavier, puis sur Entrée.
 
 ## Test des services commandes :
 ### Résolveur:
