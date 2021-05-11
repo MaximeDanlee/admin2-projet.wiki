@@ -90,7 +90,7 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 ### Ajout d'un nouveau poste utilisateur :
 Mise en place du serveur dns pour le nouveau poste:  
 - Aller dans le fichier /etc/resolv.conf
-- ensuite remplacer après nameserver l'adresse ip local par l'adresse ip du dns.
+- ensuite remplacer l'adresse ip local par l'adresse ip du dns.
 ```bash
 search openstacklocal
 nameserver 172.16.128.3
