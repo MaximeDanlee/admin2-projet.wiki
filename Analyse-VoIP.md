@@ -31,6 +31,8 @@ Pour ce faire, plusieurs logiciels se présentent tels que **Asterisk**, **Elast
 Pour limiter les coûts pour la société Woodytoys, ensemble avec la direction nous avons opté pour le logiciel _Asterisk_. C'est une solution simple qui permet de configurer gratuitement et entièrement un serveur VoIP en fonction de ses besoins. De plus, étant très populaire, Asterisk propose beaucoup d'aide en ligne, ce qui est un très grand avantage lors de la configuration du serveur. Enfin, _Asterisk_ est un logiciel réputé pour sa fiabilité et sa facilité de configuration dans le domaine du VoIP.
 
 ## Plan de Numérotation
+Tous les employés doivent disposer d'une boîte vocale. L'adresse de contact pour les clients est contact@woodytoys.be et les appels sur cette adress doivent être rédirigés vers le téléphone de la secrétaire.  
+
 | _Départment_          | Numéro SIP           | Disponible depuis l'extérieur?         | Peut apeller vers l'extérieur?          | Réstrictions supplémentaires       | Commentaires      |
 | :------------------ | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
 |**Secrétaire** |100|oui, via l'adresse contact@woodytoys.be|oui|non|-|
@@ -61,3 +63,5 @@ Pour limiter les coûts pour la société Woodytoys, ensemble avec la direction 
 * https://en.wikipedia.org/wiki/Elastix
 * https://developers.ringcentral.com/
 * https://en.teknikmark.com/1680-installing-and-configuring-asterisk-telephony-in-linux-ubuntu
+* https://www.voip-info.org/asterisk-dialplan-patterns/
+* https://www.redhat.com/sysadmin/asterisk-dialplan
