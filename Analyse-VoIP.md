@@ -32,6 +32,7 @@ Pour limiter les coûts pour la société Woodytoys, ensemble avec la direction 
 
 ## Plan de Numérotation
 Tous les employés doivent disposer d'une boîte vocale. L'adresse de contact pour les clients est contact@woodytoys.be et les appels sur cette adress doivent être rédirigés vers le téléphone de la secrétaire.  
+  
 
 | _Départment_          | Numéro SIP           | Disponible depuis l'extérieur?         | Peut apeller vers l'extérieur?          | Réstrictions supplémentaires       | Commentaires      |
 | :------------------ | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
