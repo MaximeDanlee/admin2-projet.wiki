@@ -30,6 +30,15 @@ Pour ce faire, plusieurs logiciels se présentent tels que **Asterisk**, **Elast
 ### Choix Final
 Pour limiter les coûts pour la société Woodytoys, ensemble avec la direction nous avons opté pour le logiciel _Asterisk_. C'est une solution simple qui permet de configurer gratuitement et entièrement un serveur VoIP en fonction de ses besoins. De plus, étant très populaire, Asterisk propose beaucoup d'aide en ligne, ce qui est un très grand avantage lors de la configuration du serveur. Enfin, _Asterisk_ est un logiciel réputé pour sa fiabilité et sa facilité de configuration dans le domaine du VoIP.
 
+## Plan de Numérotation
+| _Départment_          | Numéro SIP           | Disponible depuis l'extérieur?         | Peut apeller vers l'extérieur?          | Réstrictions supplémentaires       | Commentaires      |
+| :------------------ | :--------------: | :--------------: | :--------------: | :--------------: | :--------------: |
+|**Secrétaire** |100|oui, via l'adresse contact@woodytoys.be|oui|non|-|
+|**Directeur**|101|oui, mais tous les appels passent par la secrétaire|oui|non|-|
+|**Commerciaux**|200xxx|oui|oui|Ne peuvent pas joindre le directeur|Seul département dont les employés disposent d'un téléphone VoIP portable|
+|**Comptables**|300x|oui|oui|Ne peut pas joindre le directeur|Besoin de 3 numéros : un qui permet de joinre le premier contable disponible, 2 autres (1 par bureau)|
+|**Ouvriers**|400|non|non|non|Peut appeler qu'en interne|
+
 ## Étapes de Configuration
 * Ajout d'un serveur dans la zone DMZ,
 * Installation d'Asterisk sur le serveur VoIP,
