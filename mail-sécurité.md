@@ -52,7 +52,7 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
 * **Proxy SMTP** permet de filtrer les mails contre le spam et les virus. Configurer les mécanismes ad-hoc pour ne pas être considéré comme émetteur de spam.
 
 ## Configuration des contre-mesures
-## Chiffrement des emails
+### Chiffrement des emails
 1. éditez /etc/postfix/main.cf
 <pre>
 # TLS parameters
@@ -208,7 +208,7 @@ mail._domainkey 10800 IN TXT "v=DKIM1; k=rsa; p=lacleprubliquequiestlongue"
 
 Vous pouvez retrouver les sources [ici](https://maximepiazzola.wordpress.com/2017/05/15/configurer-un-serveur-mail-avec-spf-et-dkim/) et [ici](https://www.malekal.com/postfix-spf-dkim/)
 
-## Configuration DMARC : 
+### Configuration DMARC : 
 1. On ajoute dans le DNS : 
 <pre>
 _dmarc TXT ( "v=DMARC1;p=quarantine;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@l2-2.ephec-ti.be;ruf=mailto:dmarc@l2-2.ephec-ti.be;rf=afrf" )
