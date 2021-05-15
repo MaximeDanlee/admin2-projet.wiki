@@ -1,7 +1,18 @@
 # Analyse du prototype
  
 ## VPS 
-Tous les services sont représentés sur le vps de Miguel Antoons car une seule adresse ip publique doit être utilisée.
+Tous les services sont représentés sur le VPS de Miguel Antoons car une seule adresse ip publique doit être utilisée. Tous les services public sur le vps utilisent un port différent. Par exemple le web interne et le web public utilisent chacun le port 443 mais uniquement le web public utilise le port 443 du VPS.
+
+Exemple ns: 
+<pre>
+ns                      IN      A       				135.125.101.226
+@                       IN      A       				135.125.101.226
+www                     IN      A       				135.125.101.226
+b2b                     IN      A       				135.125.101.226
+mail 			IN	A					135.125.101.226
+voip			IN	A					135.125.101.226
+</pre>
+
 * vps-90d0e21e.vps.ovh.net
 * 135.125.101.226
 
