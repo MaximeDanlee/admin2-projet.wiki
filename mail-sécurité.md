@@ -53,5 +53,54 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
 
 ## Configuration des contre-mesures
 ### SPF configuration :  
-Record SPF dans le dns  : 
+Record SPF dans le dns  :   
 ```@           IN          TXT           "v=spf1 ip4:135.125.101.226 ~all" ```
+
+### DKIM configuration : 
+1. On commence par installer le package opendkim
+``` apt-get install opendkim opendkim-tools spamass-milter ```  
+  
+2. Éditez le fichier /etc/opendkim.conf à la fin, ajoutez les éléments suivants :
+<pre>
+AutoRestart             Yes
+AutoRestartRate         10/1h
+UMask                   002
+Syslog                  yes
+SyslogSuccess           Yes
+LogWhy                  Yes
+
+Canonicalization        relaxed/simple
+
+ExternalIgnoreList      refile:/etc/opendkim/TrustedHosts
+InternalHosts           refile:/etc/opendkim/TrustedHosts
+KeyTable                refile:/etc/opendkim/KeyTable
+SigningTable            refile:/etc/opendkim/SigningTable
+
+Mode                    sv
+PidFile                 /var/run/opendkim/opendkim.pid
+SignatureAlgorithm      rsa-sha256
+
+UserID                  opendkim:opendkim
+
+Socket                  inet:12301@localhost
+</pre>
+explication :  
+<pre>
+AutoRestart: Redémarre le filtre en cas de plantage.
+AutoRestartRate: Indique le ratio de redémarrage minimum et maximum. Si le nombre de redémarrage est plus rapide que ce ratio, ce dernier va être arreté.
+UMask: indique les permissions et ID utilisateur/groupe.
+Syslog, SyslogSuccess, *LogWhy: activé les log syslog
+Canonicalization: méthode canonical de signature des messages,
+simple : autorise aucune modification
+relaxed : autorise des modificiations mineures comme changer les espaces.
+relaxed/simple : L'en-tête du mail utilisera la méthode relaxed et le corps du message utilisera la méthode simple.
+ExternalIgnoreList: la liste des des hôtes par lequel les mails peuvent passer sans signatures.
+InternalHosts: liste des hôtes à ne pas vérifier et signer : signature sans vérification.
+KeyTable: Le chemin des tables de clés de signatures.
+SigningTable: Liste des tables de signatures pour lequels seront basés les champs from des mails.
+Mode: declares operating modes; in this case the milter acts as a signer (s) and a verifier (v)
+PidFile: Le fichier PID (process identification number)
+SignatureAlgorithm:  indique l'algorithme de signatures à utiliser
+UserID: Le UserID du processus opendkim
+Socket: Le socket d'écoute de opendkim. Postfix va envoyer les messages à opendkim pour les vérification et signatures à travers ce socket.
+</pre>
