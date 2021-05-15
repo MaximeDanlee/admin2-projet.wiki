@@ -52,6 +52,28 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
 * **Proxy SMTP** permet de filtrer les mails contre le spam et les virus. Configurer les mécanismes ad-hoc pour ne pas être considéré comme émetteur de spam.
 
 ## Configuration des contre-mesures
+## Chiffrement des emails
+1. éditez /etc/postfix/main.cf
+<pre>
+# TLS parameters
+smtpd_tls_security_level = may
+smtpd_tls_auth_only = no
+smtpd_tls_key_file = /etc/letsencrypt/live/vps.adminpasbete.fr/privkey.pem
+smtpd_tls_cert_file = /etc/letsencrypt/live/vps.adminpasbete.fr/fullchain.pem
+smtpd_tls_CAfile = /etc/letsencrypt/live/vps.adminpasbete.fr/cert.pem
+smtpd_tls_session_cache_database = btree:${data_directory}/smtpd_scache
+smtp_tls_session_cache_database = btree:${data_directory}/smtp_scache
+# on active TLS pour les connexions sortantes
+# Sur un postfix anterieur a 2.3, c'est smtp_use_tls = yes
+smtp_tls_security_level = may
+smtp_tls_key_file = /etc/letsencrypt/live/vps.adminpasbete.fr/privkey.pem
+smtp_tls_cert_file = /etc/letsencrypt/live/vps.adminpasbete.fr/fullchain.pem
+smtp_tls_CAfile = /etc/letsencrypt/live/vps.adminpasbete.fr/cert.pem
+smtp_tls_note_starttls_offer = yes
+smtp_tls_enforce_peername = no
+</pre>
+source : [ici](https://www.adminmalin.fr/chiffrement-des-emails-sortant-postfix/)
+
 ### SPF configuration :  
 Record SPF dans le dns  :   
 ```@           IN          TXT           "v=spf1 ip4:135.125.101.226 ~all" ```
@@ -184,24 +206,64 @@ mail._domainkey 10800 IN TXT "v=DKIM1; k=rsa; p=lacleprubliquequiestlongue"
 
 Vous pouvez retrouver les sources [ici](https://maximepiazzola.wordpress.com/2017/05/15/configurer-un-serveur-mail-avec-spf-et-dkim/) et [ici](https://www.malekal.com/postfix-spf-dkim/)
 
-## Chiffrement des emails
-1. éditez /etc/postfix/main.cf
+## Configuration DMARC : 
+1. On ajoute dans le DNS : 
 <pre>
-# TLS parameters
-smtpd_tls_security_level = may
-smtpd_tls_auth_only = no
-smtpd_tls_key_file = /etc/letsencrypt/live/vps.adminpasbete.fr/privkey.pem
-smtpd_tls_cert_file = /etc/letsencrypt/live/vps.adminpasbete.fr/fullchain.pem
-smtpd_tls_CAfile = /etc/letsencrypt/live/vps.adminpasbete.fr/cert.pem
-smtpd_tls_session_cache_database = btree:${data_directory}/smtpd_scache
-smtp_tls_session_cache_database = btree:${data_directory}/smtp_scache
-# on active TLS pour les connexions sortantes
-# Sur un postfix anterieur a 2.3, c'est smtp_use_tls = yes
-smtp_tls_security_level = may
-smtp_tls_key_file = /etc/letsencrypt/live/vps.adminpasbete.fr/privkey.pem
-smtp_tls_cert_file = /etc/letsencrypt/live/vps.adminpasbete.fr/fullchain.pem
-smtp_tls_CAfile = /etc/letsencrypt/live/vps.adminpasbete.fr/cert.pem
-smtp_tls_note_starttls_offer = yes
-smtp_tls_enforce_peername = no
+_dmarc TXT ( "v=DMARC1;p=quarantine;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@l2-2.ephec-ti.be;ruf=mailto:dmarc@l2-2.ephec-ti.be;rf=afrf" )
+_dmarc.skyminds.net TXT ( "v=DMARC1;p=quarantine;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@l2-2.ephec-ti.be;ruf=mailto:dmarc@l2-2.ephec-ti.be;rf=afrf" )
+</pre>
+  
+2. Installer opendmarc dans Postfix : 
+``` apt install opendmarc ```
+
+3. On édite ensuite le fichier de configuration /etc/opendmarc.conf:
+<pre>
+ AuthservID mail.example.com
+    PidFile /var/run/opendmarc.pid #Debian default
+    RejectFailures false
+    Syslog true
+    TrustedAuthservIDs mail.example.com,mail2.example.com
+    UMask 0002
+    UserID opendmarc:opendmarc
+    IgnoreHosts /etc/opendmarc/ignore.hosts
+    HistoryFile /var/run/opendmarc/opendmarc.dat
+    #for testing:
+    SoftwareHeader true
+</pre>
+Explication : 
+<pre>
+AuthservID: mettez l’hostname de votre serveur (mail.example.com)
+PidFile: chemin du fichier PID
+RejectFailures: true or false. Si la valeur est true alors tous les messages qui ne passeront pas la vérification DMARC seront rejetés. Je préfère avoir les messages donc je garde la valeur à false.
+Syslog: true or false. Active les logs ou non.
+TrustedAuthservIDs: ces AuthservIDs sont considérés comme nécessitant la validation DMARC. Utile lorsque plusieurs serveurs MX sont présents et qu’ils n’ont pas tous besoin d’être validés par DMARC.
+UMask: du fichier PID et du fichier de socket.
+UserID: utilisateur et groupe qui gère le service dmarc.
+IgnoreHosts: chemin du fichier d’exclusion.
+HistoryFile: chemin du fichier d’historique. Nécessaire pour envoyer des rapports à d’autres organisations.
+SoftwareHeader: ajoute un entête “Dmarc-Filter” avec la version opendmarc à chaque email traité. Utile pour la phase de test.
 </pre>
 
+4. On crée maintenant le fichier d’exclusion :
+<pre>
+mkdir /etc/opendmarc/
+nano /etc/opendmarc/ignore.hosts
+</pre>
+
+5. on y ajoute la liste des réseaux et domaines de confiance : 
+<pre>
+localhost
+10.0.0.0/24
+172.16.0.0/24
+</pre>
+
+6. On configure maintenant le fichier /etc/default/opendmarc avec une directive SOCKET:
+``` SOCKET="inet:54321@localhost" ```
+
+7. On demande à ce qu’opendmarc soit lancé au démarrage du serveur :
+``` systemctl enable opendmarc ```
+
+8. On démarre opendmarc :
+``` service opendmarc start ```
+
+source : [ici](https://www.skyminds.net/serveur-dedie-ajouter-lauthentification-dmarc-a-postfix-et-bind/#:~:text=Ajout%20d'un%20enregistrement%20DMARC,-En%20pr%C3%A9%2Drequis&text=Il%20existe%20un%20assistant%20en,DMARC%20adapt%C3%A9%20%C3%A0%20vos%20besoins.&text=N'oubliez%20pas%20de%20resigner,zone%20si%20vous%20utilisez%20DNSSEC.)
