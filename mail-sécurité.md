@@ -1,12 +1,12 @@
 # Sécurité du service mail
 ## Risques de sécurité
-L'email spoofing :  
+### L'email spoofing :  
 Il s’agit d’une technique d’usurpation d’identité qui consiste à envoyer des messages en se faisant passer pour quelqu’un d’autre. L’objectif des fraudeurs est de tromper le destinataire de l’e-mail en lui faisant croire que l’expéditeur est quelqu’un de confiance.  
   
-Le spam :  
+### Le spam :  
 il s'agit de la réception d'email pas voulu, ces mails sont souvent envoyés en grand nombre à des fins publicitaires.
 
-Interception d'email :  
+### Interception d'email :  
 Certaines personnes peuvent intercepter les emails et lire leurs contenus sans notre autorisation.
 
 
