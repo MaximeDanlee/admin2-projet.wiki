@@ -77,6 +77,8 @@ source : [ici](https://www.adminmalin.fr/chiffrement-des-emails-sortant-postfix/
 ### SPF configuration :  
 Record SPF dans le dns  :   
 ```@           IN          TXT           "v=spf1 ip4:135.125.101.226 ~all" ```
+Ceci indique que seul le serveur 135.125.101.226 peut envoyer des emails pour ce domaine  
+source : [ici ](https://www.malekal.com/postfix-spf-dkim/)
 
 ### DKIM configuration : 
 1. On commence par installer le package opendkim  
