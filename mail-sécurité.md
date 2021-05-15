@@ -164,8 +164,19 @@ mail._domainkey.domaine.comdomaine.com:mail:/etc/opendkim/keys/domaine.com/mail.
 4. chown opendkim:opendkim mail.private
 5. cat /etc/opendkim/keys/domaine.com/mail.txt
 </pre>
-
-10. Une fois les configuration terminé, redémarrer les service Opendkim et Postfix à l’aide des commandes :
+  
+10. On va ajouter les clés publics au DNS:  
+a. cat /etc/opendkim/keys/domaine.com/mail.txt (La clé publique se trouve dans le paramètre p)
+<pre>
+mail._domainkey IN      TXT     ( "v=DKIM1; k=rsa; "
+          "p=lacleprubliquequiestlongue" )  ; ----- DKIM key mail for malekal.com
+</pre>
+ 
+b. déclaration DNS
+<pre>
+mail._domainkey 10800 IN TXT "v=DKIM1; k=rsa; p=lacleprubliquequiestlongue"
+</pre>
+11. Une fois les configuration terminé, redémarrer les service Opendkim et Postfix à l’aide des commandes :
 <pre>
 * /etc/init.d/opendkim restart
 * /etc/init.d/postfix restart
