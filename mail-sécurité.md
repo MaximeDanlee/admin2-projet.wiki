@@ -18,7 +18,7 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
   
 3. L’enregistrement **DMARC** (Domain-based Message Authentication, Reporting and Conformance).  
   
-4. **Reverse DNS** : permet de vérifier si d'adresse IP vient bien du domaine de l'expéditeur.  
+4. **Reverse DNS**.  
   
 5. **Le S/MIME** (Secure/Multipurpose Internet Mail Extensions).
   
