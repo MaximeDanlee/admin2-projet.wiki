@@ -57,7 +57,7 @@ Record SPF dans le dns  :
 ```@           IN          TXT           "v=spf1 ip4:135.125.101.226 ~all" ```
 
 ### DKIM configuration : 
-1. On commence par installer le package opendkim
+1. On commence par installer le package opendkim  
 ``` apt-get install opendkim opendkim-tools spamass-milter ```  
   
 2. Éditez le fichier /etc/opendkim.conf à la fin, ajoutez les éléments suivants :
@@ -104,3 +104,71 @@ SignatureAlgorithm:  indique l'algorithme de signatures à utiliser
 UserID: Le UserID du processus opendkim
 Socket: Le socket d'écoute de opendkim. Postfix va envoyer les messages à opendkim pour les vérification et signatures à travers ce socket.
 </pre>
+
+3. Éditez le fichier /etc/default/opendkim à la fin, ajoutez cette ligne pour indiquer quel port utilisera OpenDKIM à postfix :
+<pre>
+SOCKET="inet:12301@localhost"
+</pre>
+  
+4. Éditez le fichier /etc/postfix/main.cf et vérifier la configarution:
+<pre>
+myhostname = l2-2.ephec-ti.be
+alias_maps = hash:/etc/aliases
+alias_database = hash:/etc/aliases
+myorigin = /etc/mailname
+mydestination = spf-dkim-sio.ovh, vps402861.ovh.net, localhost.ovh.net, localho$
+relayhost =
+mynetworks = 127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128
+mailbox_command = procmail -a « $EXTENSION »
+mailbox_size_limit = 0
+recipient_delimiter = +
+inet_interfaces = all
+socket= inet:12301@localhost
+milter_protocol = 2
+milter_default_action = accept
+smtpd_milters = inet:localhost:12301
+non_smtpd_milters = inet:localhost:12301
+</pre>
+
+5. Nous allons maintenant créer le dossier « opendkim » qui contiendra les hôtes de confiance « TrustedHosts », « KeyTable », « SigningTable » : 
+<pre>
+mkdir /etc/opendkim  
+mkdir /etc/opendkim/keys
+</pre>  
+  
+6. Éditez le fichier /etc/opendkim/TrustedHosts:
+<pre>
+127.0.0.1
+localhost
+192.168.0.1/24
+
+*.l2-2.ephec-ti.be
+</pre>
+
+7. Éditez le fichier /etc/opendkim/KeyTable pour indiquer à OpenDKIM quel fichier clef doit être utilisé pour notre domaine:
+<pre>
+mail._domainkey.domaine.comdomaine.com:mail:/etc/opendkim/keys/domaine.com/mail.private
+</pre>
+
+8. Éditez le fichier /etc/opendkim/SigningTable pour assurer la liaison de chaque adresse e-mail vers son domaine correspondant:
+<pre>
+*@domaine.com mail._domainkey.domaine.com
+</pre>
+
+9. Nous allons maintenant générer la paire de clef DKIM grâce aux commandes suivantes :
+<pre>
+1. cd /etc/opendkim/keys
+2. mkdir domaine.com
+3. cd domaine.com
+3. opendkim-genkey -s mail -d domaine.com
+4. chown opendkim:opendkim mail.private
+5. cat /etc/opendkim/keys/domaine.com/mail.txt
+</pre>
+
+10. Une fois les configuration terminé, redémarrer les service Opendkim et Postfix à l’aide des commandes :
+<pre>
+* /etc/init.d/opendkim restart
+* /etc/init.d/postfix restart
+</pre>
+
+Vous pouvez retrouver les sources [ici](https://maximepiazzola.wordpress.com/2017/05/15/configurer-un-serveur-mail-avec-spf-et-dkim/) et [ici](https://www.malekal.com/postfix-spf-dkim/)
