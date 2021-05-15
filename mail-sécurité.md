@@ -32,9 +32,9 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
 5. L’enregistrement **DMARC**
 
 ### Interception d'email : 
-1. S/MIME
+1. **S/MIME**
   
-2. PGP
+2. **PGP**
 
 ## Explication des contre-mesures
 * **SPF** « Sender Policy Framework » : est un mécanisme permettant d’éviter l’usurpation d’identité de l’expéditeur en associant le domaine et l'adresse IP source. (une sorte de white list)  
