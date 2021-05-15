@@ -52,3 +52,6 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
 * **Proxy SMTP** permet de filtrer les mails contre le spam et les virus. Configurer les mécanismes ad-hoc pour ne pas être considéré comme émetteur de spam.
 
 ## Configuration des contre-mesures
+### SPF configuration :  
+Record SPF dans le dns  : 
+```@           IN          TXT           "v=spf1 ip4:135.125.101.226 ~all" ```
