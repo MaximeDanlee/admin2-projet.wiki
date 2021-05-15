@@ -183,3 +183,25 @@ mail._domainkey 10800 IN TXT "v=DKIM1; k=rsa; p=lacleprubliquequiestlongue"
 </pre>
 
 Vous pouvez retrouver les sources [ici](https://maximepiazzola.wordpress.com/2017/05/15/configurer-un-serveur-mail-avec-spf-et-dkim/) et [ici](https://www.malekal.com/postfix-spf-dkim/)
+
+## Chiffrement des emails
+1. éditez /etc/postfix/main.cf
+<pre>
+# TLS parameters
+smtpd_tls_security_level = may
+smtpd_tls_auth_only = no
+smtpd_tls_key_file = /etc/letsencrypt/live/vps.adminpasbete.fr/privkey.pem
+smtpd_tls_cert_file = /etc/letsencrypt/live/vps.adminpasbete.fr/fullchain.pem
+smtpd_tls_CAfile = /etc/letsencrypt/live/vps.adminpasbete.fr/cert.pem
+smtpd_tls_session_cache_database = btree:${data_directory}/smtpd_scache
+smtp_tls_session_cache_database = btree:${data_directory}/smtp_scache
+# on active TLS pour les connexions sortantes
+# Sur un postfix anterieur a 2.3, c'est smtp_use_tls = yes
+smtp_tls_security_level = may
+smtp_tls_key_file = /etc/letsencrypt/live/vps.adminpasbete.fr/privkey.pem
+smtp_tls_cert_file = /etc/letsencrypt/live/vps.adminpasbete.fr/fullchain.pem
+smtp_tls_CAfile = /etc/letsencrypt/live/vps.adminpasbete.fr/cert.pem
+smtp_tls_note_starttls_offer = yes
+smtp_tls_enforce_peername = no
+</pre>
+
