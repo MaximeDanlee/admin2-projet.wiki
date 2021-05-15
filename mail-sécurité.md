@@ -20,6 +20,8 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
   
 4. **Reverse DNS**.  
 
+Grâce à ces protocoles l'authentification des expéditeurs et des domaines seront vérifiés et donc l'usurpation d'identité sera sera moindre ou même nulle.
+
 ### Le Spam :  
 1. **Proxy SMTP**  
   
@@ -31,10 +33,14 @@ Certaines personnes peuvent intercepter les emails et lire leurs contenus sans n
   
 5. L’enregistrement **DMARC**
 
+En plus de SPF, DKIM, DMARC et le reverse DNS, le proxy SMTP va filtrer les mails avant d'arriver au serveur mail.
+
 ### Interception d'email : 
 1. **S/MIME**
   
 2. **PGP**
+
+S/MIME et PGP permettent de chiffrer les mails.
 
 ## Explication des contre-mesures
 * **SPF** « Sender Policy Framework » : est un mécanisme permettant d’éviter l’usurpation d’identité de l’expéditeur en associant le domaine et l'adresse IP source. (une sorte de white list)  
