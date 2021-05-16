@@ -47,7 +47,7 @@ Au fil du projedt, l'organisation du groupe a très peu changé si ce n'est que 
 * **Sécurité:** Devashish Basnet
 
 
-### Changments au Milieu du Projet
+## Changments au Milieu du Projet
 
 ### DNS public
 
