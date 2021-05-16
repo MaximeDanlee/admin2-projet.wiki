@@ -6,70 +6,70 @@
 
 ### Configuration
 
-**Responsable : ** Miguel Antoons  
-**État : **Testé, validé, fonctionnel.
+**Responsable :**  Miguel Antoons  
+**État :** Testé, validé, fonctionnel.
 
 ### Sécurité
 
-**Responsable : ** Miguel Antoons  
+**Responsable :** Miguel Antoons  
 **État :** Testé, validé, fonctionnel.
 
 ## Web Public
 
 ### Configuration
 
-**Responsable : **Maxime Danlee
-**État : **Testé, validé, fonctionnel.
+**Responsable :** Maxime Danlee
+**État :** Testé, validé, fonctionnel.
 
 ### Sécurité
 
-**Responsable : **Antoons Miguel  
-**État : **Testé, validé, fonctionnel.
+**Responsable :** Antoons Miguel  
+**État :** Testé, validé, fonctionnel.
 
 ## Services Internes
 
 ### Configuration
 
-**Responsable : **Maxime Danlee
-**État : **Testé, fonctionnel, en attente de validation.
+**Responsable :** Maxime Danlee
+**État :** Testé, fonctionnel, en attente de validation.
 
 ### Sécurité
 
-**Responsable : **Devashish Basnet
-**État : **Pas commencé.
+**Responsable :** Devashish Basnet
+**État :** Pas commencé.
 
 ## Mail
 
 ### Configuration
 
-**Responable : **Devashish Basnet  
-**État : **En cours de développement, tests en local fonctionnel.
+**Responable :** Devashish Basnet  
+**État :** En cours de développement, tests en local fonctionnel.
 
 ### Sécurité
 
-**Responsable : **Maxime Danlee  
-**État : **En attente de la finalisation de la configuration.
+**Responsable :** Maxime Danlee  
+**État :** En attente de la finalisation de la configuration.
 
 ## VoIP
 
 ### Configuration
 
-**Responsable : **Devashish Basnet  
-**État : **Pas commencé.
+**Responsable :** Devashish Basnet  
+**État :** Pas commencé.
 
 ### Sécurité
 
-**Responsable : **Maxime Danlee  
-**État : **En attente de la finalisation de la configuration.
+**Responsable :** Maxime Danlee  
+**État :** En attente de la finalisation de la configuration.
 
 ## Prototype
 
-### Configuration
+### Configuration 
 
-**Responable : **Miguel Antoons  
-**État : **En cours de finaliation.
+**Responable :** Miguel Antoons  
+**État :** En cours de finaliation.
 
 ### Sécurité
 
-**Responsable : **Devashish Basnet  
-**État : **En attente de la finalisation de la configuration.
+**Responsable :** Devashish Basnet  
+**État :** En attente de la finalisation de la configuration.
