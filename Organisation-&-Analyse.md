@@ -14,35 +14,35 @@ Au fil du projedt, l'organisation du groupe a très peu changé si ce n'est que 
 ### Web Public
 
 * **Analyse :** Devahish Basnet
-* **Configuration :** Maxime Danlee
+* **Configuration :** Devahish Basnet
 * **Documentation :** Maxime Danlee
 * **Sécurité :** Miguel Antoons
 
 ### Réseau interne 
 
-* **Analyse:** Devasish Basnet
-* **Configuration:** Maxime Danlee
-* **Documentation:** Maxime Danlee
-* **Sécurité:** Miguel Antoons
+* **Analyse :** Maxime Danlee
+* **Configuration :** Maxime Danlee
+* **Documentation :** Miguel Antoons
+* **Sécurité :** Devasish Basnet
 
 ### Mail
 
-* **Analyse:** Maxime Danlee
-* **Configuration:** Devashish Basnet
+* **Analyse:** Miguel Antoons
+* **Configuration:** Miguel Antoons
 * **Documentation:** Devashish Basnet
-* **Sécurité:** Miguel Antoons
+* **Sécurité:** Maxime Danlee
 
 ### VoIP
 
-* **Analyse :** Miguel Antoons
+* **Analyse :** Devashish Basnet
 * **Configuration :** Devashish Basnet
-* **Documentation :** Devashish Basnet
-* **Sécurité :** Maxime Danlee
+* **Documentation :** Maxime Danlee
+* **Sécurité :** Miguel Antoons
 
 ### Prototype
 
 * **Analyse :** Maxime Danlee
-* **Configuration :** Miguel Antoons
+* **Configuration :** Maxime Danlee
 * **Documentation :** Miguel Antoons
 * **Sécurité:** Devashish Basnet
 
