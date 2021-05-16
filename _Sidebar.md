@@ -1,6 +1,11 @@
 **Wiki**
 
 * [Schéma](https://github.com/MaximeDanlee/admin2-projet/wiki)
+* [Bonnes Pratiques](https://github.com/MaximeDanlee/admin2-projet/wiki/Bonnes-Pratiques-de-Configuration)
+* [Développement](https://github.com/MaximeDanlee/admin2-projet/wiki/D%C3%A9veloppement-du-Prototype)
+* [Organisation](https://github.com/MaximeDanlee/admin2-projet/wiki/Organisation-&-Analyse)
+* [Structure Wiki](https://github.com/MaximeDanlee/admin2-projet/wiki/Wiki)
+* [Avancement](https://github.com/MaximeDanlee/admin2-projet/wiki/%C3%89tat-d'Avancement)
 
 **DNS Public**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public)
