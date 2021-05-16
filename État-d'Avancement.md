@@ -12,7 +12,7 @@
 ### Sécurité
 
 **Responsable :** Miguel Antoons  
-**État :** > Testé, validé, fonctionnel.
+**État :** Testé, validé, fonctionnel.
 
 ## Web Public
 
