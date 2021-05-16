@@ -1,6 +1,10 @@
 # Organisation & Analyse
 
-Au fil du projedt, l'organisation du groupe a très peu changé si ce n'est que l'attribution des différentes tâches. En effet, à cause d'un mauvais respect de consignes on a du changer l'attribution des différentes tâches des services au milieu du projet. Mis à part ce malentendu, le projet c'est très bien déroulé avec l'organisation actuelle. Des réunions sont régulièrments organisés et lorsqu'une personne a du mal on essaye de trouver une solution ensemble.
+Au fil du projet, l'organisation du groupe a très peu changé si ce n'est que l'attribution des différentes tâches. En effet, à cause d'un mauvais respect de consignes on a du changer l'attribution des différentes tâches des services au milieu du projet. Mis à part ce malentendu, le projet c'est très bien déroulé avec l'organisation actuelle. Des réunions sont régulièrments organisés et lorsqu'une personne a du mal on essaye de trouver une solution ensemble.  
+  
+Le projet s'éffectuait service par service, on essaye d'abord de terminaer un service avant d'en commencer un autre. Cette façon de travailler permet d'avoir un changement de ce qu'on fait tout au long du projet. Ceci évite également que le projet devient démotivant puisqu'on voit que les services se terminent et donc que le projet avance. Ceci a été tenu tout au long du projet.
+
+Toutes les services se trouvent sur un seul VPS. On a décidé ainsi pour cause de facilité. En effet, travailler sur un VPS permet d'avoir un meilleure supervision des différents services puisqu'on les a tous sous l'oeil. Mais ça permet également d'éviter de perdre du temps en changenant toujours de VPS. Enfin, ça facilite la configuration des différents réseaux Docker et comment ils intéragissent entre eux.
 
 ## Organisation au Début
 
