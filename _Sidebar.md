@@ -39,6 +39,6 @@
 
 **Prototype**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Prototype)
-* [Configuration]()
+* [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/Prototype-Configuration)
 * [Documentation]()
 * [Securité]()
