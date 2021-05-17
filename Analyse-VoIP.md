@@ -79,3 +79,4 @@ La boîte vocale de chaque employé sera disponible lorsqu'ils ne répondent pas
 * https://en.teknikmark.com/1680-installing-and-configuring-asterisk-telephony-in-linux-ubuntu
 * https://www.voip-info.org/asterisk-dialplan-patterns/
 * https://www.redhat.com/sysadmin/asterisk-dialplan
+* https://ixnfo.com/en/setting-up-voicemail-in-asterisk.html 
