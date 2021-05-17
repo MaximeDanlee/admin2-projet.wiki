@@ -35,7 +35,7 @@
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Analyse-VoIP)
 * [Configuration]()
 * [Documentation]()
-* [Securité]()
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/VOIP-s%C3%A9curit%C3%A9)
 
 **Prototype**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Prototype)
