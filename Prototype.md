@@ -1,7 +1,7 @@
 # Analyse du prototype
  
 ## VPS 
-Tous les services sont représentés sur le VPS de Miguel Antoons car une seule adresse ip publique peut être utilisée. Tous les services public sur le vps utilisent un port différent. Par exemple le web interne et le web public utilisent chacun le port 443 mais uniquement le web public utilise le port 443 du VPS donc il n'y a aucune obligation d'utiliser plusieurs VPS. (Attention tout cela est possible grâce à docker sans lui plusieurs VPS serait nécessaire).
+Tous les services sont représentés sur le VPS de Miguel Antoons car un seul VPS peut être utilisé. Tous les services public sur le vps utilisent un port différent. Par exemple le web interne et le web public utilisent chacun le port 443 mais uniquement le web public utilise le port 443 du VPS donc il n'y a aucune obligation d'utiliser plusieurs VPS. (Attention tout cela est possible grâce à docker sans lui plusieurs VPS serait nécessaire).
 
 Exemple ns: 
 <pre>
