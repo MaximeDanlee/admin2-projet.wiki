@@ -23,14 +23,14 @@ Nous pensons que tous nos services seront transposables. Chaque service se situe
 
 2. Pour le web-public et le web-interne il faut changer la configuration pour le service php car nous utilisons le nom du container docker pour accéder au service. Sans docker le service php peut être installé en local et donc à la place du nom du container mettre le chemin du fichier ("/var/run/php5-fpm.sock")
 
-
-# on indique que faire dans le cas ou une page php doit être affiché
+<pre>
+on indique que faire dans le cas ou une page php doit être affiché
         location ~ \.php$ {
             limit_except GET HEAD POST { deny all; }
             include snippets/fastcgi-php.conf;
             fastcgi_pass php:9000;  <-  "/var/run/php5-fpm.sock"
         } 
-
+</pre>
 
 ## Subnet : 
 **DMZ** : 172.16.129.0/24  
