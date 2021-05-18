@@ -57,10 +57,10 @@ S/MIME et PGP permettent de chiffrer les mails.
 
 * **Proxy SMTP** permet de filtrer les mails contre le spam et les virus. Configurer les mécanismes ad-hoc pour ne pas être considéré comme émetteur de spam.
 
-## Contre-mesures implémentées
-[x] SPF : les RR ont été ajouté dans le dns
-[ ] DKIM : Comme le service n'a pas encore été mis en place il m'est impossible de l'implémenter
-[x] DMARC : Les RR ont été enregistré dans le DNS.
+## Contre-mesures implémentées  
+- [x] SPF : les RR ont été ajouté dans le dns  
+- [ ] DKIM : Comme le service n'a pas encore été mis en place il m'est impossible de l'implémenter  
+- [x] DMARC : Les RR ont été enregistré dans le DNS.  
 
 ## Configuration des contre-mesures
 ### Chiffrement des emails
