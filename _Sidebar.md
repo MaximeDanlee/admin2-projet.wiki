@@ -28,7 +28,7 @@
 **Mail**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Mail)
 * [Configuration]()
-* [Documentation]()
+* [Documentation](https://github.com/MaximeDanlee/admin2-projet/wiki/Mail-documentation)
 * [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/mail-s%C3%A9curit%C3%A9)
 
 **VoIP**
