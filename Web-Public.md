@@ -27,7 +27,7 @@ Contrairement à Apache, Nginx est moins gourmand en consommation de mémoire et
 | **Aide en ligne** | Beacoup d'aide en ligne, qui ça soit sur des forums ou des tutoriels | Grâce à sa monté de popularité, aide en ligne fort disponible et souvent très pertinent. Expéreince personelle très positive avec l'aide en ligne. |
 | **Facilité de Configuration** | Facile à configurer, même si on configure en profondeur | Assez simple à configurer mais peut devenir compliqué quand on doit commencer à développer des modules. |
 
-## Solution choisie
+### Solution choisie
 La solution pour laquelle nous avons optée sera la solution Nginx.
 Nginx est réputé pour ses performances et sa faible consommation mémoire. Cela vient de son architecture : au lieu de dédier un processus ou un thread pour traiter chaque requête, il utilise un modèle événementiel. Cela lui permet notamment de tenir un grand nombre de connexions simultanées sans voir sa consommation mémoire s'envoler, des sites populaire comme github, wordpress l'ont choisi pour cette raison.
 Il est aussi l'un des serveurs web les plus populaire, qui permet de gérer un site web sécurisé sans trop de problèmes.
