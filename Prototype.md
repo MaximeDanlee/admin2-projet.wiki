@@ -63,3 +63,6 @@ Dans le VPS 5 réseaux vont être créés:
 * **Le réseau interne** pour l'erp, le soa de la zone, le résolveur et la base de données. Tous ces services ont une adresse ip 172.16.128. et un port uniquement ouvert sur docker, pas sur le VPS.  
 * **Le réseau public (DMZ)** pour le web public, le mail, le VOIP, le ns, le service php pour le web et le certbot pour _https_. Tous ces services ont une adresse ip 172.16.129. La base de données s'y trouve aussi avec une deuxième adresse ip 172.16.129.10 pour que le site b2b.l2-2.ephe-ti.be ait accès à la base de données. 80% des services dans ce réseau seront accessible depuis internet, c'est pour cela que l'on peut voir que les conteneurs docker sont liés aux ports du VPS.
 * Et pour finir **le réseau local** avec les différents réseaux _direction_, _commerciaux_, _comptables_ et _atelier_ qui sont dans des réseaux différents pour mieux contrôler leurs accès.
+
+La machine "certbot" est service certbot qui permet de maintenir  le certificat ssl à jour.  
+La machine "php" est un service php pour permettre à Nginx d'interpréter des pages php.
