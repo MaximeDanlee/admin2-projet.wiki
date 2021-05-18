@@ -65,7 +65,7 @@ Dans le cas où il faut ajouter un site internet il faut :
 * Placer les fichiers html dans le dossier (/etc/nginx/html/nom du fichier/index.html)
 * rajouter un serveur dans le fichier etc/nginx/nginx.conf
 * rajouter un RR dans le soa
-* Créer un nouvel utilisateur dans la base de données
+* Créer un nouvel utilisateur dans la base de données (si des permissions spécifiques veulent être appliquées sur le nouveau site web)
 
 <pre>
 ------------------------------------------
@@ -89,9 +89,16 @@ nom du serveur (ex: www, erp, ...)      IN      A	172.16.128.4
 
 ### Ajout d'un nouveau poste utilisateur :
 Mise en place du serveur dns pour le nouveau poste:  
---dns 172.16.128.3
+- Aller dans le fichier /etc/resolv.conf
+- ensuite remplacer l'adresse ip local par l'adresse ip du dns.
+```bash
+search openstacklocal
+nameserver 172.16.128.3
+options ndots:0
+```
 
-## Mise à jour de bind
+## Mise à jour 
+### _**de bind (résolveur, soa) :**_  
 Pour mettre à jour le système, entrez les commandes suivantes : 
 
 ```bash
@@ -103,7 +110,7 @@ systemctl start named
 
 Lors d'une mise à jour du fichier de zone, il faut incrémenter le numéro de série de ce fichier. Pour faire cela, il suffit d'incrémenter, dans la section SOA du fichier, le nombre "serial". De cette façon, si d'autres serveurs utilisent les ressource records de ce serveur il seront mise à jour.
 
-## Mise à jour de Nginx:
+### _**de Nginx:**_
 
 1. Faire un backup de la config  
 $ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup  
@@ -134,6 +141,11 @@ Configuration file '/etc/nginx/nginx.conf'
 
 [source : https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87](https://medium.com/@soban1193/upgrading-nginx-to-the-latest-version-on-ubuntu-c0ad9116cf87)
 
+### _**des postes utilisateurs:**_
+1. Ouvrez un Terminal.
+2. Entrez ensuite la commande suivante : sudo apt update. Entrez votre mot de passe utilisateur et validez.
+3. Pour commencer la mise à jour de votre système Ubuntu, rentrez ensuite la commande sudo apt upgrade.
+4. Une confirmation peut être nécessaire pour le téléchargement des nouveaux paquets. Appuyez sur la touche “o” de votre clavier, puis sur Entrée.
 
 ## Test des services commandes :
 ### Résolveur:
@@ -233,8 +245,15 @@ server {
 NGINX donne **error 500** lorsqu'il y a une erreur côté serveur qui empêche NGINX de renvoyer une réponse correcte. Cela peut être dû à de nombreuses raisons différentes telles qu'un script défectueux, des fichiers manquants référencés par le code, des autorisations de fichier inadéquates, etc. Le mieux pour résoudre ce problème est de redémarrer le service, si ça ne va toujours pas il faut aller voir les logs nginx (/var/log/nginx)
 
 ### Bind: 
-Autre erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne. Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
+Erreur fréquente est l'oubli de rendre le service bind9 accessible en ligne (error :  connection timed out; no servers could be reached
+). Pour solutionner cette erreur il suffit d'ajouter la ligne suivante dans le fichier named.conf.options : 
 
 ```text
 listen-on port 53 { any; };
+```
+Autre erreur fréquente est l'oubli d'autoriser le réseau à faire une requête dans le serveur ( error : REFUSED). Pour solutionner cette erreur il faut ajouter l'adresse ip du réseau dans le fichier named.conf.options : 
+```text
+allow-query {
+        	172.16.0.0/16;
+        };
 ```

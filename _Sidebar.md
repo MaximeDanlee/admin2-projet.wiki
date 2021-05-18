@@ -1,6 +1,11 @@
 **Wiki**
 
 * [Schéma](https://github.com/MaximeDanlee/admin2-projet/wiki)
+* [Bonnes Pratiques](https://github.com/MaximeDanlee/admin2-projet/wiki/Bonnes-Pratiques-de-Configuration)
+* [Développement](https://github.com/MaximeDanlee/admin2-projet/wiki/D%C3%A9veloppement-du-Prototype)
+* [Organisation](https://github.com/MaximeDanlee/admin2-projet/wiki/Organisation-&-Analyse)
+* [Structure Wiki](https://github.com/MaximeDanlee/admin2-projet/wiki/Wiki)
+* [Avancement](https://github.com/MaximeDanlee/admin2-projet/wiki/%C3%89tat-d'Avancement)
 
 **DNS Public**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/DNS-Public)
@@ -24,16 +29,16 @@
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Mail)
 * [Configuration]()
 * [Documentation]()
-* [Securité]()
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/mail-s%C3%A9curit%C3%A9)
 
 **VoIP**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Analyse-VoIP)
 * [Configuration]()
 * [Documentation]()
-* [Securité]()
+* [Securité](https://github.com/MaximeDanlee/admin2-projet/wiki/VOIP-s%C3%A9curit%C3%A9)
 
 **Prototype**
 * [Analyse](https://github.com/MaximeDanlee/admin2-projet/wiki/Prototype)
-* [Configuration]()
+* [Configuration](https://github.com/MaximeDanlee/admin2-projet/wiki/Prototype-Configuration)
 * [Documentation]()
 * [Securité]()

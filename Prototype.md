@@ -1,9 +1,23 @@
 # Analyse du prototype
  
 ## VPS 
-Tous les services sont représentés sur le vps de Miguel Antoons car une seule adresse ip publique doit être utilisée.
+Tous les services sont représentés sur le VPS de Miguel Antoons car une seule adresse ip publique peut être utilisée. Tous les services public sur le vps utilisent un port différent. Par exemple le web interne et le web public utilisent chacun le port 443 mais uniquement le web public utilise le port 443 du VPS donc il n'y a aucune obligation d'utiliser plusieurs VPS. (Attention tout cela est possible grâce à docker sans lui plusieurs VPS serait nécessaire).
+
+Exemple ns: 
+<pre>
+ns                      IN      A       				135.125.101.226
+@                       IN      A       				135.125.101.226
+www                     IN      A       				135.125.101.226
+b2b                     IN      A       				135.125.101.226
+mail 			IN	A					135.125.101.226
+voip			IN	A					135.125.101.226
+</pre>
+
 * vps-90d0e21e.vps.ovh.net
 * 135.125.101.226
+
+## Configurations transposables ?
+Nous pensons que tous nos services seront transposables. Chaque service se situe dans un dossier spécifique sur notre GitHub avec les différents fichiers de configuration et README.md (qui comporte les explications). Il peut y avoir des petits problèmes de compatibilité au début car nous avons utilisé docker contrairement au client. Donc l'ouverture des ports, la mise en place d'un dns pour les utilisateurs, ... ne fonctionne pas de la même manière. Mais sinon les fichiers de configuration restent les mêmes.
 
 ## Subnet : 
 **DMZ** : 172.16.129.0/24  
@@ -42,7 +56,6 @@ C'est sur ce réseau que les employés se trouveront. Le Réseau est protégé p
 Ce réseau a été découpé pour permettre une meilleure gestion d'accès au différents départements, demandé par la direction de Woodytoys. Par exemple, grâce au découpage de réseaux on peut bloquer l'accès au réseau de la direction pour l'atelier. 
 
 ## Prototype
-**!!! Attention !!!** le réseau commerciaux, comptabilité, atelier, ainsi que des utilisateurs supplémentaires ne s'y trouve pas car une version premium de Lucidchart est nécessaire pour rajouter de nouveaux éléments.
 ![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/schema_prototype.png)
 
 ### Explication: 
@@ -50,3 +63,6 @@ Dans le VPS 5 réseaux vont être créés:
 * **Le réseau interne** pour l'erp, le soa de la zone, le résolveur et la base de données. Tous ces services ont une adresse ip 172.16.128. et un port uniquement ouvert sur docker, pas sur le VPS.  
 * **Le réseau public (DMZ)** pour le web public, le mail, le VOIP, le ns, le service php pour le web et le certbot pour _https_. Tous ces services ont une adresse ip 172.16.129. La base de données s'y trouve aussi avec une deuxième adresse ip 172.16.129.10 pour que le site b2b.l2-2.ephe-ti.be ait accès à la base de données. 80% des services dans ce réseau seront accessible depuis internet, c'est pour cela que l'on peut voir que les conteneurs docker sont liés aux ports du VPS.
 * Et pour finir **le réseau local** avec les différents réseaux _direction_, _commerciaux_, _comptables_ et _atelier_ qui sont dans des réseaux différents pour mieux contrôler leurs accès.
+
+La machine "certbot" est service qui permet de maintenir  le certificat ssl à jour.  
+La machine "php" est un service qui permet à Nginx d'interpréter des pages php.
