@@ -19,6 +19,19 @@ voip			IN	A					135.125.101.226
 ## Configurations transposables ?
 Nous pensons que tous nos services seront transposables. Chaque service se situe dans un dossier spécifique sur notre GitHub avec les différents fichiers de configuration et README.md (qui comporte les explications). Il peut y avoir des petits problèmes de compatibilité au début car nous avons utilisé docker contrairement au client. Donc l'ouverture des ports, la mise en place d'un dns pour les utilisateurs, ... ne fonctionne pas de la même manière. Mais sinon les fichiers de configuration restent les mêmes.
 
+1. Pour la mise en place d'un dns pour l'utilisateur, la commande docker run avec le paramètre --dns permettait d'indiquer le dns du container or en situation réel la mise en place d'un dns se fait dans le fichier "/etc/resolv.conf"
+
+2. Pour le web-public et le web-interne il faut changer la configuration pour le service php car nous utilisons le nom du container docker pour accéder au service. Sans docker le service php peut être installé en local et donc à la place du nom du container mettre le chemin du fichier ("/var/run/php5-fpm.sock")
+
+<pre> 
+# on indique que faire dans le cas ou une page php doit être affiché
+        location ~ \.php$ {
+            limit_except GET HEAD POST { deny all; }
+            include snippets/fastcgi-php.conf;
+            fastcgi_pass php:9000;  <----  "/var/run/php5-fpm.sock"
+        } 
+</pre>
+
 ## Subnet : 
 **DMZ** : 172.16.129.0/24  
 > ns : 172.16.129.1:53  
