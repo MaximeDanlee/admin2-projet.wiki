@@ -28,7 +28,7 @@ Nous pensons que tous nos services seront transposables. Chaque service se situe
         location ~ \.php$ {
             limit_except GET HEAD POST { deny all; }
             include snippets/fastcgi-php.conf;
-            fastcgi_pass php:9000;  <----  "/var/run/php5-fpm.sock"
+            fastcgi_pass php:9000;  <-  "/var/run/php5-fpm.sock"
         } 
 </pre>
 
