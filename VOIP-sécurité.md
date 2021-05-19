@@ -7,7 +7,7 @@
   
 source [ici ](https://datanews.levif.be/ict/actualite/7-menaces-pour-voip/article-normal-298855.html?cookie_check=1621434766)  
 # Contre-mesures
-1. Détournement de données d'enregistrement : Chiffrage SIP avec TLS
+1. Détournement de données d'enregistrement : Chiffrage SIP avec TLS et RTP avec SRTP
 2. Voice-service theft : Appliquer une sécurité de base sur notre configuration SIP  et Filtrer l'authentification SIP par adresse IP  
 3. Attaques de type 'denial of Service (DoS)' ou SPAM : fail2ban  
 
@@ -15,7 +15,14 @@ source : [ici ](https://www.provya.net/?d=2019/05/14/15/14/04-asterisk-securiser
 
 
 # Contre-mesures mises en place
-
+- [ ] Filtrer l'authentification SIP par adresse IP  
+- [ ] Appliquer une sécurité de base sur notre configuration SIP
+- [ ] fail2ban
+- [ ] Création d'un "jail"
+- [ ] Chiffrage SIP avec TLS
+- [ ] Chiffrement RTP avec SRTP
+  
+Aucun car le service VOIP n'a pas été mis en place.
 
 # Contre-mesures configuration
 
