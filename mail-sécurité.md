@@ -66,10 +66,11 @@ Site pour tester les RR SPF du dns : [https://www.dmarcanalyzer.com/fr/spf-4/che
 - [ ] DKIM : Comme le service n'a pas encore été mis en place il m'est impossible de l'implémenter  
   
 - [x] DMARC : Les RR ont été enregistré dans le DNS.  
+Voici le site pour tester les RR DMARc : [https://dmarcian.com/dmarc-inspector/](https://dmarcian.com/dmarc-inspector/)
 <pre>
 _dmarc TXT ( "v=DMARC1;p=quarantine;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@l2-2.ephec-ti.be;ruf=mailto:dmarc@l2-2.ephec-ti.be;rf=afrf" )
 </pre>
-https://www.dmarc.com/rapport
+![test DMARC](images/DMARC-test.PNG)
 
 ## Configuration des contre-mesures
 ### Chiffrement des emails
