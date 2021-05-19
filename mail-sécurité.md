@@ -59,8 +59,17 @@ S/MIME et PGP permettent de chiffrer les mails.
 
 ## Contre-mesures implémentées  
 - [x] SPF : les RR ont été ajouté dans le dns  
+```@           IN          TXT           "v=spf1 ip4:135.125.101.226 ~all" ```  
+Site pour tester les RR SPF du dns : [https://www.dmarcanalyzer.com/fr/spf-4/checker/](https://www.dmarcanalyzer.com/fr/spf-4/checker/)  
+![test SPF](images/SPF-test.PNG)  
+  
 - [ ] DKIM : Comme le service n'a pas encore été mis en place il m'est impossible de l'implémenter  
+  
 - [x] DMARC : Les RR ont été enregistré dans le DNS.  
+<pre>
+_dmarc TXT ( "v=DMARC1;p=quarantine;sp=quarantine;pct=100;adkim=r;aspf=r;fo=1;ri=86400;rua=mailto:dmarc@l2-2.ephec-ti.be;ruf=mailto:dmarc@l2-2.ephec-ti.be;rf=afrf" )
+</pre>
+
 
 ## Configuration des contre-mesures
 ### Chiffrement des emails
