@@ -7,8 +7,8 @@
   
 source [ici ](https://datanews.levif.be/ict/actualite/7-menaces-pour-voip/article-normal-298855.html?cookie_check=1621434766)  
 # Contre-mesures
-1. Détournement de données d'enregistrement : Filtrer l'authentification SIP par adresse IP  
-2. Voice-service theft : Appliquer une sécurité de base sur notre configuration SIP  
+1. Détournement de données d'enregistrement : Chiffrage SIP avec TLS
+2. Voice-service theft : Appliquer une sécurité de base sur notre configuration SIP  et Filtrer l'authentification SIP par adresse IP  
 3. Attaques de type 'denial of Service (DoS)' ou SPAM : fail2ban  
 
 source : [ici ](https://www.provya.net/?d=2019/05/14/15/14/04-asterisk-securiser-efficacement-et-simplement-son-serveur-avec-iptables-et-fail2ban) et [ici ](https://blog.malandra.be/comment-configurer-fail2ban-pour-votre-serveur-asterisk/)
@@ -78,9 +78,106 @@ maxretry = 3 : le nombre de tentatives de connexions à partir de laquelle notre
 bantime = 360m : la durée de bannissement. Ici, 360 minutes, soit 6 heures. Si vous souhaitez bannir une adresse IP plus d'une journée, il vous faudra personnaliser la valeur de "dbpurgeage" du fichier fail2ban.conf
 ```
 
+## 4. Chiffrage SIP avec TLS
+Pour sécuriser les appels, il nous faut chiffrer deux choses :  
 
+* Le flux SIP (la signalisation)  
+* Le flux RTP (la voix)  
 
+1. Créer un dossier qui contiendra les clés.  
+```mkdir /etc/asterisk/keys```  
+  
+2. se déplacer dans le fichier cd /usr/src/asterisk/asterisk-12.0.0/contrib/scripts/ et lancer le script qui permet de créer les clés  
+```
+a. cd /usr/src/asterisk/asterisk-12.0.0/contrib/scripts/
+b. ./ast_tls_cert -C asterisk.networklab.com -O "NetworkLab" -d /etc/asterisk/keys
+```  
+  
+3. Ensuite il faut créer les clés et les certificats pour les clients :   
+```
+./ast_tls_cert -m client -c /etc/asterisk/keys/ca.crt -k /etc/asterisk/keys/ca.key -C phone101.networklab.com -O "NetworkLab" -d /etc/asterisk/keys -o 101
+```   
+```
+Voici le détail des options :
 
+m : indique qu’il faut créer un certificat client
+c : permet de spécifier le chemin vers le certificat de l’autorité de certificat
+k : permet de spécifier le chemin vers la clé privée de l’autorité de certificat
+C : permet de spécifier le nom d’hôte du poste du client. Il est possible de spécifier une IP.
+O : permet de définir le nom de l’organisation
+d : permet de spécifier le dossier de sortie
+o : permet de choisir le nom de la clé à créer
+```  
+  
+4. Ensuite, il faut configurer Asterisk pour autoriser l’utilisation de TLS dans le fichier "sip.conf".
+```
+[general]
+tlsenable=yes
+tlsbindaddr=0.0.0.0
+tlscertfile=/etc/asterisk/keys/asterisk.pem
+tlscafile=/etc/asterisk/keys/ca.crt
+tlscipher=ALL
+tlsclientmethod=tlsv1
+```
+  
+5. et pour finir il faut autoriser les clients à utiliser TLS dans le fichier "users.conf".
+```
+[101](default_template)
+fullname = Alain Aldric
+username = aaldric
+secret=password
+mailbox = 101
+context=dept_1
+transport=tls
+```
 
-source : [ici](https://www.provya.net/?d=2019/05/14/15/14/04-asterisk-securiser-efficacement-et-simplement-son-serveur-avec-iptables-et-fail2ban)
+## 5. Chiffrement RTP avec SRTP
+Permet de chiffrer le flux audio.  
+  
+1.  Télécharger la librairie SRTP sur le site (http://srtp.sourceforge.net/download.html)
+```
+cd /usr/src/ 
+wget http://srtp.sourceforge.net/srtp-1.4.2.tgz 
+tar -xvzf srtp-1.4.2.tgz 
+rm srtp-1.4.2.tgz
+```  
+   
+2. ensuite on installe  
+```
+cd srtp 
+./configure CFLAGS=-fPIC --prefix=/usr 
+make 
+make install
+```
+   
+3. Il faut réinstaller Asterisk pour qu'il prenne en charge SRTP
+```
+cd /usr/src/asterisk/asterisk-12.0.0/
+make clean 
+./configure
+make
+make install
+```
+  
+4. Ensuite, charger le module SRTP dans Asterisk
+```
+asterisk –rv
+module load res_srtp.so
+```
+  
+5. A présent, il faut forcer l’utilisation de SRTP sur les clients voulus. Pour cela, ajouter la ligne encryption=yes chez les utilisateurs concernés dans users.conf.
+```
+[101](default_template)
+fullname = Alain Aldric
+username = aaldric
+secret=password
+mailbox = 101
+context=dept_1
+transport=tls
+encryption=yes
+```
+
+6. ensuite il faut configurer SRTP sur les postes clients.
+
+source : [ici](https://www.provya.net/?d=2019/05/14/15/14/04-asterisk-securiser-efficacement-et-simplement-son-serveur-avec-iptables-et-fail2ban) et [ici ](https://www.networklab.fr/chiffrement-des-appels/)
 
