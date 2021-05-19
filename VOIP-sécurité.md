@@ -7,9 +7,15 @@
   
 source [ici ](https://datanews.levif.be/ict/actualite/7-menaces-pour-voip/article-normal-298855.html?cookie_check=1621434766)  
 # Contre-mesures
-1. Détournement de données d'enregistrement : Chiffrage SIP avec TLS et RTP avec SRTP
-2. Voice-service theft : Appliquer une sécurité de base sur notre configuration SIP  et Filtrer l'authentification SIP par adresse IP  
-3. Attaques de type 'denial of Service (DoS)' ou SPAM : fail2ban  
+1. Détournement de données d'enregistrement  
+Solution : Chiffrage SIP avec TLS et RTP avec SRTP qui permet de chiffrer le flux audio et d'établir une connexion sécurisée.  
+   
+2. Voice-service theft  
+solution : Appliquer une sécurité de base sur notre configuration SIP  et Filtrer l'authentification SIP par adresse IP   
+   
+3. Attaques de type 'denial of Service (DoS)' ou SPAM  
+solution : fail2ban, il permet de détecter les tentatives à répétition d’identification
+Il peut être utilisé pour protéger plusieurs services/protocoles, et le plus souvent pour ssh, apache, asterisk.
 
 source : [ici ](https://www.provya.net/?d=2019/05/14/15/14/04-asterisk-securiser-efficacement-et-simplement-son-serveur-avec-iptables-et-fail2ban) et [ici ](https://blog.malandra.be/comment-configurer-fail2ban-pour-votre-serveur-asterisk/)
 
