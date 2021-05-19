@@ -55,7 +55,7 @@ useradd -d /home/<nom> -g <groupe> <nom>
 
 Une fois cette commande lancé, le programme demandera plusieurs informations à propos de cet utilisateur, completez les informations ou laissez les vide.
 
-La deuxième façon d'ajouter un utilisateur est souvent utilisé lorsqu'on ne veut pas ajouter un utilisateur système comme le fait la premère façon. Pour ce faire, il faut ajouter la ligne suivante dans le fichier /etc/postfix/vmailbox.
+La deuxième façon d'ajouter un utilisateur est souvent utilisé lorsqu'on ne veut pas ajouter un utilisateur système comme le fait la première façon. Pour ce faire, il faut ajouter la ligne suivante dans le fichier /etc/postfix/vmailbox.
 
 ```postfix
 <utilisteur>@<nom de domaine>   chemin/vers/la/boite/mail
@@ -84,9 +84,28 @@ Pour modifier un utilisateur ajouté avec la deuxième façon, il faut simplemen
 
 ## Mise à Jour de PostFix
 
+Pour mettre à jour le logiciel PostFix, entrez un par un les commandes suivantes.
+
+```bash
+postfix stop
+apt update
+apt install --only-upgrade postfix
+postfix start
+```
+
+L'accès à l'utilisateur root est très probablement demandé.
+  
+Lors d'une mise à jour des fichiers de configurations du service postfix, il est impératif de lancer la commande postfix reload pour appliquer ces changements.
+
 ## Logs
 
+Tous les logs peuvent être trouvés dans le fichier /var/log/mail.log.
+
 ## Erreurs Fréquentes
+
+### Chroot master.cf
+
+Une erreur fréquente est d'activer le chroot dans le fichier master.cf sans passer par les étapes pour créer un environnement chroot. Ceci produit plusieurs erreurs puisque le demon PostFix n'a pas tous les fichier dont il a besoin. Pour solutionner ce problème il suffit simplement de désactiver le chroot dans le fichier master.cf, pour la pluspart des serveur mail le chroot n'est pas nécessaire. Si vous avez besoin d'un environnement chroot consultez le lien suivant : <http://www.postfix.org/BASIC_CONFIGURATION_README.html#chroot_setup>.
 
 ### Commentaires
 
@@ -104,3 +123,5 @@ Les espaces en début de ligne sont utilisés pour indiquer que la ligne de conf
 * <https://www.howtoforge.com/community/threads/setup-mailaccount.2/>
 * <https://www.howtogeek.com/656549/how-to-delete-a-user-on-linux-and-remove-every-trace/>
 * <https://www.itzgeek.com/how-tos/linux/how-to-modify-user-accounts-in-linux-using-usermod-command.html>
+* <https://www.linux.com/training-tutorials/how-set-virtual-domains-and-virtual-users-postfix/>
+* <http://www.postfix.org/DEBUG_README.html>
