@@ -9,10 +9,13 @@ Les différents fichier de configurations sont modifiables uniquement par l'util
 ```text
 /  
 └── etc  
-    └── postfix
-            ├── main.cf
-            ├── master.cf
-            ├── vmailbox
+    ├── postfix
+    |       ├── main.cf
+    |       ├── master.cf
+    |       └── vmailbox
+    |
+    └── dovecot
+            └── dovecot.conf
 ```
 
 ### main.cf
@@ -27,6 +30,10 @@ C'est ce fichier que le demon PostFix va utiliser pour sa configuration. Il y es
 
 Dans ce fichier, on retrouve une liste de comptes utilisateurs ainsi que l'emplacement de leur mails dans le serveur. Ce fichier est utilisé lorsqu'on veut ajouter un utilisateur pour le mail sans ajouter un compte système sur le serveur mail.
 
+### dovecot.conf
+
+Dans le dossier /etc/dovecot on retrouve uniquement le fichier dovecot.conf . Il arrive parfois qu'on retrouve en plus de ce fichier, un dossier conf.d avec les différents fichiers de configuration qui seront alors inclus dans le fichier dovecot.conf . Dovecot est le logiciel responsable des protocols POP3 et IMAP. C'est le fichier dovecot.conf qui est le fichier de configuration principale de Dovecot. Ceci veut dire que quand le service Dovecot démarre, c'est le premier fichier qu'il va lire pour sa configuration.
+
 ## Ajouter, Modifier ou Suprimmer
 
 À chaque modification de PostFix il est impératif de lancer la commande suivante.
@@ -35,15 +42,34 @@ Dans ce fichier, on retrouve une liste de comptes utilisateurs ainsi que l'empla
 postfix reload
 ```
 
+Ceci vaut également pour des modifications de Dovecot, la seul différence est la commande a taper. On la trouve ci-dessous.
+
+```bash
+systemctl start dovecot
+```
+
 ### Configuration
 
+**PostFix**  
 Pour modifier la configuration il suffit d'abord d'ouvrir le fichier main.cf . La configuration est composé de plusieurs ensembles clé-valeur. Ces ensembles se présentent de la façon suivante :
 
 ```postfix
 clé = valeur
 ```
 
-Pour écrire une valeur sur plusieurs lignes, il suffit de rajouter un espace à chaque ligne successive faisant partie de la ligne précédente. Pour ajouter un commentaire il faut utiliser le caractère "#".
+Pour écrire une valeur sur plusieurs lignes, il suffit de rajouter un espace à chaque ligne successive faisant partie de la ligne précédente. Pour ajouter un commentaire il faut utiliser le caractère "#".  
+  
+**Dovecot**  
+L'organisation de la configuration Dovecot est très similaire. En effet, il s'agit également d'une structure clé valeur. La seule différence est que pour les directives où il y a potentiellement besoin d'indiquer plusieurs valeurs, il est nécessaire de mettre des accolade comme l'exemple ci-dessous le montre.
+
+```dovecot
+plugin {
+  autocreate = Trash
+  autocreate2 = Sent
+  autosubscribe = Trash
+  autosubscribe2 = Sent
+}
+```
 
 ### Utilisateurs
 
@@ -82,7 +108,9 @@ Pour la documentation complète de la commande usermod :
   
 Pour modifier un utilisateur ajouté avec la deuxième façon, il faut simplement retrouver la ligne de configuration de cet utilisateur dans le fichier /etc/psotfix/vmailbox et modifier les éléments à modifier.
 
-## Mise à Jour de PostFix
+## Mises à Jour
+
+### PostFix
 
 Pour mettre à jour le logiciel PostFix, entrez un par un les commandes suivantes.
 
@@ -97,11 +125,30 @@ L'accès à l'utilisateur root est très probablement demandé.
   
 Lors d'une mise à jour des fichiers de configurations du service postfix, il est impératif de lancer la commande postfix reload pour appliquer ces changements.
 
+### Dovecot
+
+Pour mettre à jour le logiciel Dovecot, entrez un par un les commandes suivantes.
+
+```bash
+systemctl stop dovecot
+apt update
+apt install --only-upgrade dovecot-core dovecot-pop3d dovecot-imapd
+systemctl start dovecot
+```
+
+L'accès à l'utilisateur root est très probablement demandé.  
+  
+Lors d'une mise à jour des fichiers de configurations du service dovecot, il est impératif de lancer la commande systemctl restart dovecot pour appliquer ces changements.
+
 ## Logs
 
-Tous les logs peuvent être trouvés dans le fichier /var/log/mail.log.
+Tous les logs peuvent être trouvés dans le fichier /var/log/mail.log. Pour des erreurs de Dovecot, veuillez consulter le fichier de log /var/log/mail.err. Dans le cas d'un problème au démarrage de Dovecot, consulter le fichier de log /var/log/upstart/dovecot.log.
 
 ## Erreurs Fréquentes
+
+### Fermeture de Caractères de Délimitation
+
+Cette partie s'applique pour les configurations et en particluier la configuration de Dovecot. Il faut donc bien vérifier que chaque accolade, guillement ou paranthèse d'ouverture soit suivie du même caractère fermant. Ceci peut causer beaucoup de problèmes, en particulier si les configurations sont écrites en console et non dans un éditeur de code. Vérifiez également qu'il n'y a pas de directives qui sont mal placés dans le fichier de configuration.
 
 ### Chroot master.cf
 
@@ -125,3 +172,7 @@ Les espaces en début de ligne sont utilisés pour indiquer que la ligne de conf
 * <https://www.itzgeek.com/how-tos/linux/how-to-modify-user-accounts-in-linux-using-usermod-command.html>
 * <https://www.linux.com/training-tutorials/how-set-virtual-domains-and-virtual-users-postfix/>
 * <http://www.postfix.org/DEBUG_README.html>
+* <https://www.digitalocean.com/community/tutorials/how-to-set-up-a-postfix-e-mail-server-with-dovecot>
+* <https://www.digitalocean.com/community/tutorials/how-to-set-up-a-postfix-email-server-with-dovecot-dynamic-maildirs-and-lmtp>
+* <https://websiteforstudents.com/how-to-install-and-configure-dovecot-on-ubuntu-18-04-16-04/>
+* <https://www.linode.com/docs/guides/troubleshooting-problems-with-postfix-dovecot-and-mysql/>
