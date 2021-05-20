@@ -68,7 +68,7 @@ C'est sur ce réseau que les employés se trouveront. Le Réseau est protégé p
 Ce réseau a été découpé pour permettre une meilleure gestion d'accès au différents départements, demandé par la direction de Woodytoys. Par exemple, grâce au découpage de réseaux on peut bloquer l'accès au réseau de la direction pour l'atelier. 
 
 ## Prototype
-![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/schéma-prototype.png)
+![Schéma : ](https://github.com/MaximeDanlee/admin2-projet/wiki/images/schema-prototype.png)
 
 ### Explication: 
 Dans le VPS 5 réseaux vont être créés:  
