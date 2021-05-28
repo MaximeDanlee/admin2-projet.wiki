@@ -1,6 +1,6 @@
 # État d'avancement des différents services
 
-**Dernière Mise à Jour** : 16 May 2021
+**Dernière Mise à Jour** : 28 Mai 2021
 
 ## DNS Public
 
