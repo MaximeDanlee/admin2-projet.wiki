@@ -31,7 +31,7 @@
 ### Configuration
 
 **Responsable :** Maxime Danlee  
-**État :** Testé, fonctionnel, en attente de validation.
+**État :** Testé, fonctionnel, fonctionnel.
 
 ### Sécurité
 
