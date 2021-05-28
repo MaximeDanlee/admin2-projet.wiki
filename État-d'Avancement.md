@@ -48,7 +48,7 @@
 ### Sécurité
 
 **Responsable :** Maxime Danlee  
-**État :** En attente de la finalisation de la configuration.
+**État :** Testé, validé, fonctionnel.
 
 ## VoIP
 
@@ -60,16 +60,16 @@
 ### Sécurité
 
 **Responsable :** Maxime Danlee  
-**État :** En attente de la finalisation de la configuration.
+**État :** Testé, validé, fonctionnel.
 
 ## Prototype
 
 ### Configuration 
 
 **Responable :** Miguel Antoons  
-**État :** En cours de finaliation.
+**État :** Testé, validé, fonctionnel.
 
 ### Sécurité
 
 **Responsable :** Devashish Basnet  
-**État :** En attente de la finalisation de la configuration.
+**État :** Pas commencé.
